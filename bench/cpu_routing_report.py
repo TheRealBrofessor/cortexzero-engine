@@ -17,6 +17,17 @@ from bench.run_bench import outcome, score  # noqa: E402
 import yaml  # noqa: E402
 
 
+def verify_lemonade_checkpoint(models_endpoint: dict, alias: str, checkpoint: str) -> dict:
+    """Return the unique benchmarked model only when alias and checkpoint both match."""
+    aliases = {alias, alias.removeprefix("user.")}
+    matches = [model for model in models_endpoint.get("data", [])
+               if model.get("id") in aliases and model.get("checkpoint") == checkpoint]
+    if len(matches) != 1:
+        raise ValueError(f"expected exactly one Lemonade model matching alias {alias} and checkpoint {checkpoint}; "
+                         f"found {len(matches)}")
+    return matches[0]
+
+
 def extract_configuration(path: Path, configuration: str) -> dict:
     """Extract one logical configuration and recompute its declared metrics."""
     data = json.loads(path.read_text())
@@ -132,8 +143,8 @@ def _error_lines(configurations: dict) -> list[str]:
     return lines
 
 
-def _render_report(new: dict, regression: dict, disagreements: list[dict], metadata: dict,
-                   run_url: str, commit: str, new_hash: str, regression_hash: str) -> str:
+def _render_report(new: dict, regression: dict, disagreements: list[dict], regression_disagreements: list[dict],
+                   metadata: dict, run_url: str, commit: str, new_hash: str, regression_hash: str) -> str:
     lines = [
         "# CPU routing extension benchmark",
         "",
@@ -183,11 +194,26 @@ def _render_report(new: dict, regression: dict, disagreements: list[dict], metad
             lines.append(f"| {d['id']} | {d['category']} | {'/'.join(d['expect'])} | {d['lemonade']} | {d['ollama']} |")
     else:
         lines.append("No normalized-outcome disagreements.")
+    lines.extend([
+        "",
+        "## Lemonade/Ollama disagreements (original regression cases)",
+        "",
+    ])
+    if regression_disagreements:
+        lines.extend([
+            "| Case ID | Category | Expected | Lemonade | Ollama |",
+            "| --- | --- | --- | --- | --- |",
+        ])
+        for d in regression_disagreements:
+            lines.append(f"| {d['id']} | {d['category']} | {'/'.join(d['expect'])} | {d['lemonade']} | {d['ollama']} |")
+    else:
+        lines.append("No normalized-outcome disagreements.")
     lines.extend(["", ""])
     lines.extend(_error_lines(new))
     runner = metadata.get("runner", {})
     lemonade = metadata.get("lemonade", {})
     ollama = metadata.get("ollama", {})
+    ollama_details = ollama.get("show_details", {})
     settings = metadata.get("settings", {})
     lines.extend([
         "",
@@ -195,6 +221,9 @@ def _render_report(new: dict, regression: dict, disagreements: list[dict], metad
         "",
         f"- Unit tests: **{metadata.get('pytest_summary', 'not recorded')}**.",
         f"- Checkpoint requested for both backends: `{metadata.get('checkpoint', 'not recorded')}`.",
+        f"- Lemonade endpoint checkpoint: **{'verified' if lemonade.get('endpoint_checkpoint_verified') else 'not verified'}**.",
+        f"- Ollama identity: {ollama_details.get('family', 'not recorded')} / "
+        f"{ollama_details.get('parameter_size', 'not recorded')} / {ollama_details.get('quantization_level', 'not recorded')}.",
         f"- Lemonade: package `{lemonade.get('package_version', 'not recorded')}`, CLI `{lemonade.get('cli_version', 'not recorded')}`, "
         f"alias `{lemonade.get('alias', 'not recorded')}`, recipe/device `{lemonade.get('recipe', 'not recorded')}/{lemonade.get('device', 'not recorded')}`.",
         f"- Ollama: version `{ollama.get('version', 'not recorded')}`, API `{ollama.get('api_version', 'not recorded')}`, "
@@ -251,6 +280,8 @@ def publish_results(run_dir: Path, new_cases: Path, regression_cases: Path, outp
         result[suite] = configurations
     result["disagreements"] = backend_disagreements(
         result["new"]["lemonade"]["rows"], result["new"]["ollama"]["rows"])
+    result["regression_disagreements"] = backend_disagreements(
+        result["regression"]["lemonade"]["rows"], result["regression"]["ollama"]["rows"])
     check_errors = []
     for suite in ("new", "regression"):
         for name, configuration in result[suite].items():
@@ -282,8 +313,8 @@ def publish_results(run_dir: Path, new_cases: Path, regression_cases: Path, outp
         if source.exists():
             shutil.copyfile(source, output_dir / f"cpu-routing-v1-{filename}")
     report_path.write_text(_render_report(
-        result["new"], result["regression"], result["disagreements"], metadata,
-        run_url, commit, new_hash, regression_hash))
+        result["new"], result["regression"], result["disagreements"], result["regression_disagreements"],
+        metadata, run_url, commit, new_hash, regression_hash))
     return result
 
 

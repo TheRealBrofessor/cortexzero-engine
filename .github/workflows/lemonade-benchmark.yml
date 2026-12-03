@@ -114,6 +114,7 @@ jobs:
           import os
           import platform
           from pathlib import Path
+          from bench.cpu_routing_report import verify_lemonade_checkpoint
           from czengine import router
 
           out = Path('benchmark-output')
@@ -131,8 +132,14 @@ jobs:
               matches = tags['models']
           digest = matches[0].get('digest', 'not recorded') if matches else 'not recorded'
           show = data('ollama-show.json')
+          endpoint_model = verify_lemonade_checkpoint(
+              data('lemonade-models.json'), os.environ['LEMONADE_MODEL'], os.environ['CHECKPOINT'])
+          endpoint_checkpoint_verified = True
+          if os.environ['OLLAMA_MODEL'] not in show.get('modelfile', ''):
+              raise SystemExit('Ollama modelfile did not verify the requested Hugging Face checkpoint')
+          if show.get('details', {}).get('quantization_level') != 'Q4_K_M':
+              raise SystemExit('Ollama did not report Q4_K_M quantization')
           pytest_lines = [line for line in text('pytest.txt').splitlines() if line.strip()]
-          listing = text('lemonade-models.txt')
           metadata = {
               'checkpoint': os.environ['CHECKPOINT'],
               'python': platform.python_version(),
@@ -154,7 +161,8 @@ jobs:
                   'url': os.environ['LEMONADE_URL'],
                   'recipe': 'llamacpp',
                   'device': 'cpu',
-                  'listing_contains_requested_checkpoint': os.environ['CHECKPOINT'] in listing,
+                  'endpoint_checkpoint_verified': endpoint_checkpoint_verified,
+                  'recipe_options': endpoint_model.get('recipe_options', {}),
                   'models_endpoint': data('lemonade-models.json'),
               },
               'ollama': {
@@ -172,6 +180,8 @@ jobs:
                   'prompt': 'shared router_prompt with offered branch IDs plus none and ask',
                   'lemonade_api': 'OpenAI /v1/chat/completions; max_tokens=32; response_format json_object + enum schema',
                   'ollama_api': 'Ollama /api/chat; num_predict=32; format=enum schema; keep_alive=30m; stream=false',
+                  'unmodified_decoding_defaults': 'Neither client overrides top_p or top_k; backend/checkpoint defaults can differ.',
+                  'ollama_checkpoint_parameters': show.get('parameters', 'not recorded'),
                   'warmup': 'one validated model request before each measured case file; excluded from rows',
                   'router_thresholds': {
                       'HIGH': router.HIGH, 'MARGIN': router.MARGIN, 'LOW': router.LOW,

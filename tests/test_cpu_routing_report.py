@@ -2,6 +2,8 @@
 import hashlib
 import json
 
+import pytest
+
 from bench.run_bench import score
 
 
@@ -105,8 +107,10 @@ def test_publish_results_writes_raw_configurations_and_measured_report(tmp_path)
         "checkpoint": "ggml-org/gemma-3-1b-it-GGUF:Q4_K_M",
         "pytest_summary": "70 passed, 9 skipped",
         "runner": {"os": "Linux", "arch": "X64", "cpu_model": "Test CPU", "logical_cpus": 4},
-        "lemonade": {"package_version": "1.0", "alias": "model-alias", "device": "cpu"},
-        "ollama": {"version": "2.0", "alias": "model-alias", "digest": "sha256:abc"},
+        "lemonade": {"package_version": "1.0", "alias": "model-alias", "device": "cpu",
+                     "endpoint_checkpoint_verified": True},
+        "ollama": {"version": "2.0", "alias": "model-alias", "digest": "sha256:abc",
+                   "show_details": {"family": "gemma3", "parameter_size": "1,000M", "quantization_level": "Q4_K_M"}},
         "settings": {"temperature": 0, "seed": 42, "max_tokens": 32},
     }
     (run_dir / "environment.json").write_text(json.dumps(metadata))
@@ -125,6 +129,7 @@ def test_publish_results_writes_raw_configurations_and_measured_report(tmp_path)
     )
     assert result["new"]["lemonade"]["summary"]["correct"] == 1
     assert [d["id"] for d in result["disagreements"]] == ["one", "two"]
+    assert [d["id"] for d in result["regression_disagreements"]] == ["old"]
     for suite in ("cpu-routing-v1", "cpu-regression"):
         for config in ("index", "lemonade", "ollama"):
             assert (output_dir / f"{suite}-{config}.json").exists()
@@ -132,5 +137,21 @@ def test_publish_results_writes_raw_configurations_and_measured_report(tmp_path)
     assert "https://example.test/run/1" in report
     assert "1/2" in report and "1/1" in report
     assert "ggml-org/gemma-3-1b-it-GGUF:Q4_K_M" in report
+    assert "Lemonade endpoint checkpoint: **verified**" in report
+    assert "Ollama identity: gemma3 / 1,000M / Q4_K_M" in report
     assert "70 passed, 9 skipped" in report
-    assert "| one |" in report and "| two |" in report
+    assert "| one |" in report and "| two |" in report and "| old |" in report
+
+
+def test_lemonade_checkpoint_verification_requires_the_unique_target_alias():
+    from bench.cpu_routing_report import verify_lemonade_checkpoint
+
+    checkpoint = "ggml-org/gemma-3-1b-it-GGUF:Q4_K_M"
+    target = {"id": "CortexZero-Gemma", "checkpoint": checkpoint, "recipe_options": {"device": "cpu"}}
+    endpoint = {"data": [{"id": "Another-Model", "checkpoint": checkpoint}, target]}
+    assert verify_lemonade_checkpoint(endpoint, "user.CortexZero-Gemma", checkpoint) == target
+
+    with pytest.raises(ValueError, match="exactly one"):
+        verify_lemonade_checkpoint(endpoint, "user.Missing-Model", checkpoint)
+    with pytest.raises(ValueError, match="exactly one"):
+        verify_lemonade_checkpoint({"data": [target, dict(target)]}, "user.CortexZero-Gemma", checkpoint)
