@@ -44,6 +44,31 @@ jobs:
           if not result["model_calls"] or result["model_failed"]:
               raise SystemExit(f"Model routing failed: {result}")
           PY
+      - name: Compare Ollama on the same Gemma checkpoint
+        env:
+          MODEL: hf.co/ggml-org/gemma-3-1b-it-GGUF:Q4_K_M
+        run: |
+          curl --fail --silent --show-error --location https://ollama.com/install.sh -o "$RUNNER_TEMP/install-ollama.sh"
+          sh "$RUNNER_TEMP/install-ollama.sh"
+          if ! curl -fsS http://127.0.0.1:11434/api/version; then
+            ollama serve > "$RUNNER_TEMP/ollama.log" 2>&1 &
+            for attempt in {1..30}; do
+              curl -fsS http://127.0.0.1:11434/api/version && break
+              sleep 1
+            done
+          fi
+          ollama pull "$MODEL"
+          python bench/run_bench.py bench/cases-dev4.yaml --models "$MODEL" --out benchmark-output/ollama
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          path, = Path("benchmark-output/ollama").glob("*.json")
+          result = json.loads(path.read_text())["results"][os.environ["MODEL"]]["summary"]
+          if not result["model_calls"] or result["model_failed"]:
+              raise SystemExit(f"Model routing failed: {result}")
+          PY
       - uses: actions/upload-artifact@v4
         if: always()
         with:
