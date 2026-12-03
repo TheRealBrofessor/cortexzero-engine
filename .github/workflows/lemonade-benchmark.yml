@@ -2,16 +2,27 @@ name: Lemonade CPU benchmark
 
 on:
   push:
-    branches: [codex/lemonade-benchmark]
+    branches: [codex/lemonade-benchmark, bench/cpu-routing-extension]
+    paths-ignore:
+      - bench/scored/**
+      - bench/CPU_ROUTING_EXTENSION_RESULTS.md
   workflow_dispatch:
 
 permissions:
   contents: read
 
+env:
+  CHECKPOINT: ggml-org/gemma-3-1b-it-GGUF:Q4_K_M
+  LEMONADE_MODEL: user.CortexZero-Gemma
+  LEMONADE_URL: http://127.0.0.1:13305
+  OLLAMA_MODEL: hf.co/ggml-org/gemma-3-1b-it-GGUF:Q4_K_M
+  FROZEN_CASES_SHA256: 5b11adf1c96ee950fbe9c42be96e26f853e3e6f0736d2dd186eb9d475e62d4a2
+  CUDA_VISIBLE_DEVICES: ""
+
 jobs:
   routing:
     runs-on: ubuntu-24.04
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -19,34 +30,54 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -e . pytest
       - run: sudo apt-get update && sudo apt-get install -y wamerican
-      - run: python -m pytest -q
+      - name: Run unit tests and retain their actual summary
+        run: |
+          set -o pipefail
+          mkdir -p benchmark-output
+          python -m pytest -q | tee benchmark-output/pytest.txt
+      - name: Validate frozen and legacy case files before routing
+        run: |
+          python - <<'PY'
+          import hashlib
+          import os
+          from collections import Counter
+          from pathlib import Path
+          import yaml
+
+          new_path = Path('bench/cases-cpu-routing-v1.yaml')
+          new = yaml.safe_load(new_path.read_text())
+          legacy = yaml.safe_load(Path('bench/cases-dev4.yaml').read_text())
+          assert len(new) == 30 and len(legacy) == 97
+          assert len({c['id'] for c in new}) == 30
+          assert Counter(c['category'] for c in new) == {
+              'ambiguous': 10, 'out-of-scope': 10, 'typo-heavy': 10}
+          digest = hashlib.sha256(new_path.read_bytes()).hexdigest()
+          assert digest == os.environ['FROZEN_CASES_SHA256'], digest
+          print(f'Frozen cases: 30 (10/10/10), SHA-256 {digest}; legacy regression cases: 97')
+          PY
+      - name: Measure canonical index-only results
+        run: |
+          python bench/run_bench.py bench/cases-cpu-routing-v1.yaml --out benchmark-output/new/index
+          python bench/run_bench.py bench/cases-dev4.yaml --out benchmark-output/regression/index
       - name: Install Lemonade
         run: |
           sudo add-apt-repository -y ppa:lemonade-team/stable
           sudo apt-get install -y lemonade-server
-          dpkg-query -W lemonade-server
-      - name: Run live CPU routing benchmark
-        env:
-          MODEL: user.CortexZero-Gemma
-          URL: http://127.0.0.1:13305
+          mkdir -p benchmark-output
+          dpkg-query -W -f='${Version}\n' lemonade-server > benchmark-output/lemonade-package-version.txt
+          lemonade --version > benchmark-output/lemonade-cli-version.txt 2>&1
+      - name: Run Lemonade CPU routing on new and regression cases
         run: |
-          lemonade pull "$MODEL" --checkpoint main ggml-org/gemma-3-1b-it-GGUF:Q4_K_M --recipe llamacpp
-          lemonade load "$MODEL" --llamacpp cpu
+          set -euo pipefail
+          lemonade pull "$LEMONADE_MODEL" --checkpoint main "$CHECKPOINT" --recipe llamacpp
+          lemonade load "$LEMONADE_MODEL" --llamacpp cpu
+          lemonade list | tee benchmark-output/lemonade-models.txt
+          curl --fail --silent --show-error "$LEMONADE_URL/v1/models" | tee benchmark-output/lemonade-models.json
+          python bench/run_bench.py bench/cases-cpu-routing-v1.yaml --backend openai \
+            --url "$LEMONADE_URL" --models "$LEMONADE_MODEL" --out benchmark-output/new/lemonade
           python bench/run_bench.py bench/cases-dev4.yaml --backend openai \
-            --url "$URL" --models "$MODEL" --out benchmark-output
-          python - <<'PY'
-          import json
-          import os
-          from pathlib import Path
-
-          path, = Path("benchmark-output").glob("*.json")
-          result = json.loads(path.read_text())["results"][os.environ["MODEL"]]["summary"]
-          if not result["model_calls"] or result["model_failed"]:
-              raise SystemExit(f"Model routing failed: {result}")
-          PY
-      - name: Compare Ollama on the same Gemma checkpoint
-        env:
-          MODEL: hf.co/ggml-org/gemma-3-1b-it-GGUF:Q4_K_M
+            --url "$LEMONADE_URL" --models "$LEMONADE_MODEL" --out benchmark-output/regression/lemonade
+      - name: Install Ollama
         run: |
           curl --fail --silent --show-error --location https://ollama.com/install.sh -o "$RUNNER_TEMP/install-ollama.sh"
           sh "$RUNNER_TEMP/install-ollama.sh"
@@ -57,20 +88,128 @@ jobs:
               sleep 1
             done
           fi
-          ollama pull "$MODEL"
-          python bench/run_bench.py bench/cases-dev4.yaml --models "$MODEL" --out benchmark-output/ollama
+          ollama --version > benchmark-output/ollama-version.txt 2>&1
+          curl --fail --silent --show-error http://127.0.0.1:11434/api/version > benchmark-output/ollama-api-version.json
+      - name: Run Ollama on the same Gemma checkpoint
+        run: |
+          set -euo pipefail
+          ollama pull "$OLLAMA_MODEL"
+          python - <<'PY' > "$RUNNER_TEMP/ollama-show-request.json"
+          import json
+          import os
+          print(json.dumps({'model': os.environ['OLLAMA_MODEL']}))
+          PY
+          curl --fail --silent --show-error http://127.0.0.1:11434/api/show \
+            -H 'Content-Type: application/json' --data-binary @"$RUNNER_TEMP/ollama-show-request.json" \
+            > benchmark-output/ollama-show.json
+          curl --fail --silent --show-error http://127.0.0.1:11434/api/tags > benchmark-output/ollama-tags.json
+          python bench/run_bench.py bench/cases-cpu-routing-v1.yaml \
+            --models "$OLLAMA_MODEL" --out benchmark-output/new/ollama
+          python bench/run_bench.py bench/cases-dev4.yaml \
+            --models "$OLLAMA_MODEL" --out benchmark-output/regression/ollama
+      - name: Record actual backend, runner, checkpoint, and decoding evidence
+        run: |
           python - <<'PY'
           import json
           import os
+          import platform
           from pathlib import Path
+          from bench.cpu_routing_report import verify_lemonade_checkpoint
+          from czengine import router
 
-          path, = Path("benchmark-output/ollama").glob("*.json")
-          result = json.loads(path.read_text())["results"][os.environ["MODEL"]]["summary"]
-          if not result["model_calls"] or result["model_failed"]:
-              raise SystemExit(f"Model routing failed: {result}")
+          out = Path('benchmark-output')
+          text = lambda name: (out / name).read_text().strip()
+          data = lambda name: json.loads((out / name).read_text())
+          cpu_model = 'not recorded'
+          for line in Path('/proc/cpuinfo').read_text().splitlines():
+              if line.startswith('model name'):
+                  cpu_model = line.split(':', 1)[1].strip()
+                  break
+          tags = data('ollama-tags.json')
+          aliases = {os.environ['OLLAMA_MODEL'], os.environ['OLLAMA_MODEL'].removeprefix('hf.co/')}
+          matches = [m for m in tags.get('models', []) if m.get('model') in aliases or m.get('name') in aliases]
+          if not matches and len(tags.get('models', [])) == 1:
+              matches = tags['models']
+          digest = matches[0].get('digest', 'not recorded') if matches else 'not recorded'
+          show = data('ollama-show.json')
+          endpoint_model = verify_lemonade_checkpoint(
+              data('lemonade-models.json'), os.environ['LEMONADE_MODEL'], os.environ['CHECKPOINT'])
+          endpoint_checkpoint_verified = True
+          if os.environ['OLLAMA_MODEL'] not in show.get('modelfile', ''):
+              raise SystemExit('Ollama modelfile did not verify the requested Hugging Face checkpoint')
+          if show.get('details', {}).get('quantization_level') != 'Q4_K_M':
+              raise SystemExit('Ollama did not report Q4_K_M quantization')
+          pytest_lines = [line for line in text('pytest.txt').splitlines() if line.strip()]
+          metadata = {
+              'checkpoint': os.environ['CHECKPOINT'],
+              'python': platform.python_version(),
+              'pytest_summary': pytest_lines[-1] if pytest_lines else 'not recorded',
+              'runner': {
+                  'name': os.environ.get('RUNNER_NAME', 'not recorded'),
+                  'os': os.environ.get('RUNNER_OS', platform.system()),
+                  'arch': os.environ.get('RUNNER_ARCH', platform.machine()),
+                  'platform': platform.platform(),
+                  'cpu_model': cpu_model,
+                  'logical_cpus': os.cpu_count(),
+                  'memory_gib': round(os.sysconf('SC_PAGE_SIZE') * os.sysconf('SC_PHYS_PAGES') / 1024**3, 2),
+                  'cuda_visible_devices': os.environ.get('CUDA_VISIBLE_DEVICES'),
+              },
+              'lemonade': {
+                  'package_version': text('lemonade-package-version.txt'),
+                  'cli_version': text('lemonade-cli-version.txt'),
+                  'alias': os.environ['LEMONADE_MODEL'],
+                  'url': os.environ['LEMONADE_URL'],
+                  'recipe': 'llamacpp',
+                  'device': 'cpu',
+                  'endpoint_checkpoint_verified': endpoint_checkpoint_verified,
+                  'recipe_options': endpoint_model.get('recipe_options', {}),
+                  'models_endpoint': data('lemonade-models.json'),
+              },
+              'ollama': {
+                  'version': text('ollama-version.txt'),
+                  'api_version': data('ollama-api-version.json').get('version', 'not recorded'),
+                  'alias': os.environ['OLLAMA_MODEL'],
+                  'digest': digest,
+                  'show_details': show.get('details', {}),
+              },
+              'settings': {
+                  'temperature': 0,
+                  'seed': 42,
+                  'max_output_tokens': 32,
+                  'timeout_seconds': 60,
+                  'prompt': 'shared router_prompt with offered branch IDs plus none and ask',
+                  'lemonade_api': 'OpenAI /v1/chat/completions; max_tokens=32; response_format json_object + enum schema',
+                  'ollama_api': 'Ollama /api/chat; num_predict=32; format=enum schema; keep_alive=30m; stream=false',
+                  'unmodified_decoding_defaults': 'Neither client overrides top_p or top_k; backend/checkpoint defaults can differ.',
+                  'ollama_checkpoint_parameters': show.get('parameters', 'not recorded'),
+                  'warmup': 'one validated model request before each measured case file; excluded from rows',
+                  'router_thresholds': {
+                      'HIGH': router.HIGH, 'MARGIN': router.MARGIN, 'LOW': router.LOW,
+                      'K': router.K, 'ACCEPT': router.ACCEPT, 'NEAR_MARGIN': router.NEAR_MARGIN,
+                      'LEAD': router.LEAD,
+                  },
+              },
+          }
+          (out / 'environment.json').write_text(json.dumps(metadata, indent=2, ensure_ascii=False))
+          print(json.dumps(metadata, indent=2, ensure_ascii=False))
           PY
+      - name: Validate and render all measured results
+        run: |
+          RUN_URL="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          TESTED_COMMIT="$(git rev-parse HEAD)"
+          python bench/cpu_routing_report.py \
+            --run-dir benchmark-output \
+            --run-url "$RUN_URL" \
+            --commit "$TESTED_COMMIT" \
+            --frozen-sha256 "$FROZEN_CASES_SHA256"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: lemonade-cpu-routing
-          path: benchmark-output/
+          name: cpu-routing-extension-${{ github.run_id }}
+          if-no-files-found: error
+          path: |
+            benchmark-output/
+            bench/scored/cpu-routing-v1-*.json
+            bench/scored/cpu-routing-v1-*.txt
+            bench/scored/cpu-regression-*.json
+            bench/CPU_ROUTING_EXTENSION_RESULTS.md

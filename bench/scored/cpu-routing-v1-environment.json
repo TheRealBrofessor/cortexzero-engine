@@ -1,0 +1,105 @@
+{
+  "checkpoint": "ggml-org/gemma-3-1b-it-GGUF:Q4_K_M",
+  "python": "3.12.16",
+  "pytest_summary": "70 passed, 9 skipped in 5.39s",
+  "runner": {
+    "name": "GitHub Actions 1000000485",
+    "os": "Linux",
+    "arch": "X64",
+    "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+    "cpu_model": "Intel(R) Xeon(R) 6975P-C",
+    "logical_cpus": 4,
+    "memory_gib": 15.33,
+    "cuda_visible_devices": ""
+  },
+  "lemonade": {
+    "package_version": "2026.49.0~24.04",
+    "cli_version": "lemonade version 2026.49.0",
+    "alias": "user.CortexZero-Gemma",
+    "url": "http://127.0.0.1:13305",
+    "recipe": "llamacpp",
+    "device": "cpu",
+    "endpoint_checkpoint_verified": true,
+    "recipe_options": {},
+    "models_endpoint": {
+      "data": [
+        {
+          "checkpoint": "ggml-org/gemma-3-1b-it-GGUF:Q4_K_M",
+          "checkpoint_status": [
+            {
+              "present": true,
+              "registry": "huggingface",
+              "required": true,
+              "type": "main"
+            }
+          ],
+          "checkpoints": {
+            "main": "ggml-org/gemma-3-1b-it-GGUF:Q4_K_M"
+          },
+          "components": [],
+          "context_length": 32768,
+          "created": 1234567890,
+          "downloaded": true,
+          "id": "CortexZero-Gemma",
+          "labels": [
+            "chat",
+            "custom"
+          ],
+          "max_context_window": 32768,
+          "object": "model",
+          "owned_by": "lemonade",
+          "recipe": "llamacpp",
+          "recipe_options": {},
+          "registry_source": "huggingface",
+          "size": 0.751,
+          "source": "huggingface",
+          "suggested": true,
+          "update_available": false
+        }
+      ],
+      "object": "list"
+    }
+  },
+  "ollama": {
+    "version": "ollama version is 0.40.19",
+    "api_version": "0.40.19",
+    "alias": "hf.co/ggml-org/gemma-3-1b-it-GGUF:Q4_K_M",
+    "digest": "75e0913490034e4342430d2fc9d416a4b39f00a725f758ce282cf61ad4f19e4f",
+    "show_details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "gemma3",
+      "families": [
+        "gemma3"
+      ],
+      "parameter_size": "1,000M",
+      "quantization_level": "Q4_K_M"
+    }
+  },
+  "settings": {
+    "temperature": 0,
+    "seed": 42,
+    "max_output_tokens": 32,
+    "timeout_seconds": 60,
+    "prompt": "shared router_prompt with offered branch IDs plus none and ask",
+    "lemonade_api": "OpenAI /v1/chat/completions; max_tokens=32; response_format json_object + enum schema",
+    "ollama_api": "Ollama /api/chat; num_predict=32; format=enum schema; keep_alive=30m; stream=false",
+    "unmodified_decoding_defaults": "Neither client overrides top_p or top_k; backend/checkpoint defaults can differ.",
+    "ollama_checkpoint_parameters": "stop                           \"<end_of_turn>\"\ntop_k                          64\ntop_p                          0.95",
+    "warmup": "one validated model request before each measured case file; excluded from rows",
+    "router_thresholds": {
+      "HIGH": 0.55,
+      "MARGIN": 0.12,
+      "LOW": 0.18,
+      "K": 3,
+      "ACCEPT": 0.6,
+      "NEAR_MARGIN": 0.0,
+      "LEAD": 0.25
+    }
+  },
+  "tested_commit": "65aa3e2cceb7bee53474e01dffb04fe49d6cb31a",
+  "actions_run": "https://github.com/TheRealBrofessor/cortexzero-engine/actions/runs/47094806217",
+  "new_cases_sha256": "5b11adf1c96ee950fbe9c42be96e26f853e3e6f0736d2dd186eb9d475e62d4a2",
+  "regression_cases_sha256": "977d0ffeb45e9653881509b808325e71db453e7fb46dde1f2bff6d208ea931f5",
+  "check_errors": []
+}

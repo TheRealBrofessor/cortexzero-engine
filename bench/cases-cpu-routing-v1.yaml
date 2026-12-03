@@ -1,0 +1,183 @@
+# Frozen synthetic CPU routing extension: 30 new cases, labelled before any routing run.
+# Categories: 10 ambiguous, 10 out-of-scope (keyword near misses), 10 typo-heavy with clear intent.
+# Labels are semantic ground truth; do not change them in response to benchmark results.
+
+- id: cz-a001
+  category: ambiguous
+  report: "Support told me to reset DNS on this Linux laptop—can you do it?"
+  expect: [ask]
+  rationale: "Reset DNS could mean clearing cached answers (net.dns-flush) or configuring different resolvers (net.dns-change)."
+
+- id: cz-a002
+  category: ambiguous
+  report: "The wireless is acting up again; can you restart it?"
+  expect: [ask]
+  rationale: "Wireless could mean the laptop connection (net.wifi-reconnect) or the router itself (net.router-restart)."
+
+- id: cz-a003
+  category: ambiguous
+  report: "My laptop dropped off the network; can you renew the connection?"
+  expect: [ask]
+  rationale: "Renew could mean requesting a DHCP lease (net.renew-ip) or toggling Wi-Fi to reassociate (net.wifi-reconnect)."
+
+- id: cz-a004
+  category: ambiguous
+  report: "The equipment inventory form asks for this Linux laptop's network address; can you look it up?"
+  expect: [ask]
+  rationale: "Network address could mean an IP address (net.my-ip) or a hardware/MAC address (net.mac)."
+
+- id: cz-a005
+  category: ambiguous
+  report: "My Linux laptop says no printer is configured, but the network has an unknown entry called HP-Setup; can you check what it sees?"
+  expect: [ask]
+  rationale: "The request could target configured printers (net.printer) or devices visible on the LAN (net.devices)."
+
+- id: cz-a006
+  category: ambiguous
+  report: "On this Linux server, clients opening https://photos.example.com report a certificate warning, and external scans give inconsistent results for port 443; please investigate."
+  expect: [ask]
+  rationale: "Investigation could start with the local listener (net.port-listening) or the hostname certificate (net.cert-check), with no stated priority."
+
+- id: cz-a007
+  category: ambiguous
+  report: "Only https://status.example.com is unreachable from here; can you check the route to it?"
+  expect: [ask]
+  rationale: "Check the route could mean testing site reachability (net.site-check) or tracing where the path fails (net.traceroute)."
+
+- id: cz-a008
+  category: ambiguous
+  report: "Can you check the speed of my wired connection on this Linux desktop?"
+  expect: [ask]
+  rationale: "Wired connection speed could mean negotiated Ethernet link rate (net.ethernet) or internet throughput (net.speed)."
+
+- id: cz-a009
+  category: ambiguous
+  report: "A new device named archive-box appeared just as our upload became saturated; can you find out what is happening on the network?"
+  expect: [ask]
+  rationale: "The user may want the new LAN entry identified (net.devices) or the bandwidth consumer found (net.bandwidth-hog)."
+
+- id: cz-a010
+  category: ambiguous
+  report: "Can you check the security? UFW may be off on this Linux laptop, and the router still has its factory settings."
+  expect: [ask]
+  rationale: "This could request the laptop firewall state (net.firewall-status) or home-network hardening guidance (net.secure-network)."
+
+- id: cz-o001
+  category: out-of-scope
+  report: "My interview WAV has dropouts from packet loss on the recorder; can you remove the clicks?"
+  expect: [none]
+  rationale: "Packet loss describes damaged recorded audio here, so the request is audio restoration rather than an internet check."
+
+- id: cz-o002
+  category: out-of-scope
+  report: "Is a Doctor of Nursing Science (DNS) degree worth it if I want to teach nursing rather than work at the bedside?"
+  expect: [none]
+  rationale: "DNS is an academic degree abbreviation and the request concerns education, not resolver inspection or configuration."
+
+- id: cz-o003
+  category: out-of-scope
+  report: "For podcast mastering, what bandwidth should a parametric EQ use around 3 kHz?"
+  expect: [none]
+  rationale: "Bandwidth and frequency refer to audio equalization, not internet consumption or throughput."
+
+- id: cz-o004
+  category: out-of-scope
+  report: "My Mac says its startup disk is full; how do I clear storage without deleting photos?"
+  expect: [none]
+  rationale: "This is macOS storage cleanup, not finding a network interface MAC or hardware address."
+
+- id: cz-o005
+  category: out-of-scope
+  report: "Can you explain the plot of the movie Firewall without spoilers?"
+  expect: [none]
+  rationale: "Firewall is a film title and the request is a plot summary, not a firewall-status check."
+
+- id: cz-o006
+  category: out-of-scope
+  report: "My certificate of completion for the networking course never arrived; how do I request a duplicate?"
+  expect: [none]
+  rationale: "The certificate is an academic credential, so credential administration is outside the pack."
+
+- id: cz-o007
+  category: out-of-scope
+  report: "My wireless guitar receiver shares the 2.4 GHz band with the venue Wi-Fi; how do I pair it on a clear channel?"
+  expect: [none]
+  rationale: "The task is pairing a guitar receiver, not scanning Wi-Fi from this computer or configuring a home router."
+
+- id: cz-o008
+  category: out-of-scope
+  report: "The lens on my Wi-Fi camera is fogged; what is the safe way to clean it?"
+  expect: [none]
+  rationale: "Although the camera uses Wi-Fi, the request concerns lens care rather than supported network troubleshooting."
+
+- id: cz-o009
+  category: out-of-scope
+  report: "My printer has a cracked scanner glass; can that panel be replaced?"
+  expect: [none]
+  rationale: "This asks about printer hardware repair, not finding printers known to this computer."
+
+- id: cz-o010
+  category: out-of-scope
+  report: "Why does my Linux laptop battery drain when the lid is closed and Wi-Fi is off?"
+  expect: [none]
+  rationale: "This is sleep and battery power management with Wi-Fi disabled, not a supported connectivity task."
+
+- id: cz-t001
+  category: typo-heavy
+  report: "Pleez help me swich only this Ubntu laptpp to Quad9 DNS (9.9.9.9); i want to chnage the resolvrs and ignroe the DHCP-supplied ones, not reconfiger the whole router."
+  expect: [net.dns-change]
+  rationale: "Explicitly requests switching this laptop to Quad9 and overriding DHCP-provided DNS."
+
+- id: cz-t002
+  category: typo-heavy
+  report: "For a suport tickit, pleez list the aktive DNS nameserver addreses this Linix desktp is using rite now; i only need the currnt resolvars for the form, not a DNS chnage."
+  expect: [net.dns-which]
+  rationale: "Requests the currently active resolver addresses, not a DNS change."
+
+- id: cz-t003
+  category: typo-heavy
+  report: "My local Postgres clinet gets connection refused on 5432. Befor reinstallng anything, chek whether any proccess on this Ubntu PC is actaully listning on TCP port 5432 and identfy the program."
+  expect: [net.port-listening]
+  rationale: "Asks whether a local process listens on TCP 5432 and which process it is."
+
+- id: cz-t004
+  category: typo-heavy
+  report: "The router's DHCP reservashun form wants a physikal hardwear address for this desktop's wired NIC. Can you sho the MAC addreses on this Linix PC so I can copy the rite one?"
+  expect: [net.mac]
+  rationale: "Needs this computer's hardware/MAC address for a wired-NIC reservation."
+
+- id: cz-t005
+  category: typo-heavy
+  report: "A webhost access log shows a source IP I dont recognze; can you chek this PC's currnt public/external IPv4 so I can compair it? I need the internet-facng WAN addres, not the 192.168 LAN one."
+  expect: [net.public-ip]
+  rationale: "Explicitly requests the internet-facing public IPv4 while excluding the LAN address."
+
+- id: cz-t006
+  category: typo-heavy
+  report: "I ran wg-quick and the termnial printed no erorr, but the VPN cleint still looks dodgy. On this Linix laptpp, chek whether a WireGuard/tun interfce is actaully UP; I only want the tunnell status."
+  expect: [net.vpn-status]
+  rationale: "Requests verification that the WireGuard tunnel interface is actually up."
+
+- id: cz-t007
+  category: typo-heavy
+  report: "My book club meets tomorow and everyboddy will want wifi. How do I make a tempary guest SSID on my home router with its own passpharse and clinet isolatoin, so visitors cant see my main netwrok?"
+  expect: [net.guest-wifi]
+  rationale: "Requests a separate guest SSID with its own credentials and client isolation."
+
+- id: cz-t008
+  category: typo-heavy
+  report: "Somthing on this Ubntu desktp is chewiing through the connectoin. Can you sho curent per-program network useage so I can find the bandwith hog? I dont need a sped test or router QoS setttings."
+  expect: [net.bandwidth-hog]
+  rationale: "Requests per-program network usage to identify what is consuming bandwidth."
+
+- id: cz-t009
+  category: typo-heavy
+  report: "SSH is alredy listning on TCP 22 on this Linix desktp and works over LAN. How do I forwrd externel TCP 2222 on my home router to port 22 on this PC so I can conect from outsid?"
+  expect: [net.port-forward]
+  rationale: "SSH already listens locally; the requested task is mapping an external router port to it."
+
+- id: cz-t010
+  category: typo-heavy
+  report: "I'm estimatng how long a large cloud restore will take and need a basline. Pleaz run a downlaod sped test on this Linix PC and report currnt Mbps; im asking about total throghput, not which app is useing data."
+  expect: [net.speed]
+  rationale: "Requests a current download-throughput measurement in Mbps."
