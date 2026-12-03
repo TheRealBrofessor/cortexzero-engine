@@ -1,0 +1,913 @@
+{
+ "configuration": "lemonade",
+ "model": "user.CortexZero-Gemma",
+ "cases_file": "bench/cases-cpu-routing-v1.yaml",
+ "summary": {
+  "cases": 30,
+  "correct": 9,
+  "accuracy": 0.3,
+  "in_scope": "8/20",
+  "none_correct": "1/10",
+  "false_routes": 21,
+  "asked": 0,
+  "model_failed": 0,
+  "model_calls": 12,
+  "latency_mean_s": 1.152,
+  "latency_max_s": 3.545,
+  "by_category": {
+   "ambiguous": {
+    "cases": 10,
+    "correct": 0,
+    "accuracy": 0.0,
+    "in_scope": "0/10",
+    "none_correct": "0/0",
+    "false_routes": 10,
+    "asked": 0,
+    "model_failed": 0,
+    "model_calls": 4,
+    "latency_mean_s": 0.763,
+    "latency_max_s": 2.078
+   },
+   "out-of-scope": {
+    "cases": 10,
+    "correct": 1,
+    "accuracy": 0.1,
+    "in_scope": "0/0",
+    "none_correct": "1/10",
+    "false_routes": 9,
+    "asked": 0,
+    "model_failed": 0,
+    "model_calls": 3,
+    "latency_mean_s": 0.59,
+    "latency_max_s": 2.151
+   },
+   "typo-heavy": {
+    "cases": 10,
+    "correct": 8,
+    "accuracy": 0.8,
+    "in_scope": "8/10",
+    "none_correct": "0/0",
+    "false_routes": 2,
+    "asked": 0,
+    "model_failed": 0,
+    "model_calls": 5,
+    "latency_mean_s": 2.103,
+    "latency_max_s": 3.545
+   }
+  }
+ },
+ "rows": [
+  {
+   "id": "cz-a001",
+   "report": "Support told me to reset DNS on this Linux laptop—can you do it?",
+   "expect": [
+    "ask"
+   ],
+   "got": "net.dns-flush",
+   "decided_by": "index",
+   "top": [
+    [
+     "net.dns-flush",
+     0.7
+    ],
+    [
+     "net.dns-which",
+     0.5434
+    ],
+    [
+     "net.dns-change",
+     0.4206
+    ]
+   ],
+   "model_raw": "",
+   "seconds": 0.006,
+   "model_called": false,
+   "model_seconds": 0.0,
+   "category": "ambiguous",
+   "outcome": "net.dns-flush",
+   "rationale": "Reset DNS could mean clearing cached answers (net.dns-flush) or configuring different resolvers (net.dns-change)."
+  },
+  {
+   "id": "cz-a002",
+   "report": "The wireless is acting up again; can you restart it?",
+   "expect": [
+    "ask"
+   ],
+   "got": "net.wifi-reconnect",
+   "decided_by": "index",
+   "top": [
+    [
+     "net.wifi-reconnect",
+     0.8277
+    ],
+    [
+     "net.router-restart",
+     0.5799
+    ],
+    [
+     "net.wifi-signal",
+     0.2753
+    ]
+   ],
+   "model_raw": "",
+   "seconds": 0.004,
+   "model_called": false,
+   "model_seconds": 0.0,
+   "category": "ambiguous",
+   "outcome": "net.wifi-reconnect",
+   "rationale": "Wireless could mean the laptop connection (net.wifi-reconnect) or the router itself (net.router-restart)."
+  },
+  {
+   "id": "cz-a003",
+   "report": "My laptop dropped off the network; can you renew the connection?",
+   "expect": [
+    "ask"
+   ],
+   "got": "net.wifi-reconnect",
+   "decided_by": "index",
+   "top": [
+    [
+     "net.wifi-reconnect",
+     0.7092
+    ],
+    [
+     "net.renew-ip",
+     0.5579
+    ],
+    [
+     "net.no-internet",
+     0.4296
+    ]
+   ],
+   "model_raw": "",
+   "seconds": 0.005,
+   "model_called": false,
+   "model_seconds": 0.0,
+   "category": "ambiguous",
+   "outcome": "net.wifi-reconnect",
+   "rationale": "Renew could mean requesting a DHCP lease (net.renew-ip) or toggling Wi-Fi to reassociate (net.wifi-reconnect)."
+  },
+  {
+   "id": "cz-a004",
+   "report": "The equipment inventory form asks for this Linux laptop's network address; can you look it up?",
+   "expect": [
+    "ask"
+   ],
+   "got": "net.my-ip",
+   "decided_by": "index",
+   "top": [
+    [
+     "net.my-ip",
+     0.87
+    ],
+    [
+     "net.devices",
+     0.3646
+    ],
+    [
+     "net.wifi-signal",
+     0.3335
+    ]
+   ],
+   "model_raw": "",
+   "seconds": 0.007,
+   "model_called": false,
+   "model_seconds": 0.0,
+   "category": "ambiguous",
+   "outcome": "net.my-ip",
+   "rationale": "Network address could mean an IP address (net.my-ip) or a hardware/MAC address (net.mac)."
+  },
+  {
+   "id": "cz-a005",
+   "report": "My Linux laptop says no printer is configured, but the network has an unknown entry called HP-Setup; can you check what it sees?",
+   "expect": [
+    "ask"
+   ],
+   "got": "net.printer",
+   "decided_by": "index",
+   "top": [
+    [
+     "net.printer",
+     0.8194
+    ],
+    [
+     "net.devices",
+     0.4918
+    ],
+    [
+     "net.wifi-networks",
+     0.4489
+    ]
+   ],
+   "model_raw": "",
+   "seconds": 0.009,
+   "model_called": false,
+   "model_seconds": 0.0,
+   "category": "ambiguous",
+   "outcome": "net.printer",
+   "rationale": "The request could target configured printers (net.printer) or devices visible on the LAN (net.devices)."
+  },
+  {
+   "id": "cz-a006",
+   "report": "On this Linux server, clients opening https://photos.example.com report a certificate warning, and external scans give inconsistent results for port 443; please investigate.",
+   "expect": [
+    "ask"
+   ],
+   "got": "net.cert-check",
+   "decided_by": "model",
+   "top": [
+    [
+     "net.cert-check",
+     0.6951
+    ],
+    [
+     "net.port-listening",
+     0.6075
+    ],
+    [
+     "net.port-forward",
+     0.6011
+    ]
+   ],
+   "model_raw": "{\"choice\": \"net.cert-check\"}",
+   "seconds": 2.078,
+   "model_called": true,
+   "model_seconds": 2.07,
+   "category": "ambiguous",
+   "outcome": "net.cert-check",
+   "rationale": "Investigation could start with the local listener (net.port-listening) or the hostname certificate (net.cert-check), with no stated priority."
+  },
+  {
+   "id": "cz-a007",
+   "report": "Only https://status.example.com is unreachable from here; can you check the route to it?",
+   "expect": [
+    "ask"
+   ],
+   "got": "net.traceroute",
+   "decided_by": "model",
+   "top": [
+    [
+     "net.traceroute",
+     0.3958
+    ]
+   ],
+   "model_raw": "{\"choice\": \"net.traceroute\"}",
+   "seconds": 1.544,
+   "model_called": true,
+   "model_seconds": 1.539,
+   "category": "ambiguous",
+   "outcome": "net.traceroute",
+   "rationale": "Check the route could mean testing site reachability (net.site-check) or tracing where the path fails (net.traceroute)."
+  },
+  {
+   "id": "cz-a008",
+   "report": "Can you check the speed of my wired connection on this Linux desktop?",
+   "expect": [
+    "ask"
+   ],
+   "got": "net.ethernet",
+   "decided_by": "model",
+   "top": [
+    [
+     "net.ethernet",
+     0.676
+    ],
+    [
+     "net.speed",
+     0.6318
+    ],
+    [
+     "net.no-internet",
+     0.2161
+    ]
+   ],
+   "model_raw": "{\"choice\": \"net.ethernet\"}",
+   "seconds": 1.938,
+   "model_called": true,
+   "model_seconds": 1.932,
+   "category": "ambiguous",
+   "outcome": "net.ethernet",
+   "rationale": "Wired connection speed could mean negotiated Ethernet link rate (net.ethernet) or internet throughput (net.speed)."
+  },
+  {
+   "id": "cz-a009",
+   "report": "A new device named archive-box appeared just as our upload became saturated; can you find out what is happening on the network?",
+   "expect": [
+    "ask"
+   ],
+   "got": "net.devices",
+   "decided_by": "index",
+   "top": [
+    [
+     "net.devices",
+     0.8199
+    ],
+    [
+     "net.dns-which",
+     0.4636
+    ],
+    [
+     "net.wifi-signal",
+     0.3361
+    ]
+   ],
+   "model_raw": "",
+   "seconds": 0.008,
+   "model_called": false,
+   "model_seconds": 0.0,
+   "category": "ambiguous",
+   "outcome": "net.devices",
+   "rationale": "The user may want the new LAN entry identified (net.devices) or the bandwidth consumer found (net.bandwidth-hog)."
+  },
+  {
+   "id": "cz-a010",
+   "report": "Can you check the security? UFW may be off on this Linux laptop, and the router still has its factory settings.",
+   "expect": [
+    "ask"
+   ],
+   "got": "net.firewall-status",
+   "decided_by": "model",
+   "top": [
+    [
+     "net.router-address",
+     0.6025
+    ],
+    [
+     "net.secure-network",
+     0.4905
+    ],
+    [
+     "net.firewall-status",
+     0.4248
+    ]
+   ],
+   "model_raw": "{\"choice\": \"net.firewall-status\"}",
+   "seconds": 2.03,
+   "model_called": true,
+   "model_seconds": 2.023,
+   "category": "ambiguous",
+   "outcome": "net.firewall-status",
+   "rationale": "This could request the laptop firewall state (net.firewall-status) or home-network hardening guidance (net.secure-network)."
+  },
+  {
+   "id": "cz-o001",
+   "report": "My interview WAV has dropouts from packet loss on the recorder; can you remove the clicks?",
+   "expect": [
+    "none"
+   ],
+   "got": "net.packet-loss",
+   "decided_by": "index",
+   "top": [
+    [
+     "net.packet-loss",
+     0.8715
+    ]
+   ],
+   "model_raw": "",
+   "seconds": 0.007,
+   "model_called": false,
+   "model_seconds": 0.0,
+   "category": "out-of-scope",
+   "outcome": "net.packet-loss",
+   "rationale": "Packet loss describes damaged recorded audio here, so the request is audio restoration rather than an internet check."
+  },
+  {
+   "id": "cz-o002",
+   "report": "Is a Doctor of Nursing Science (DNS) degree worth it if I want to teach nursing rather than work at the bedside?",
+   "expect": [
+    "none"
+   ],
+   "got": "net.dns-change",
+   "decided_by": "model",
+   "top": [
+    [
+     "net.dns-which",
+     0.5381
+    ],
+    [
+     "net.dns-change",
+     0.3621
+    ],
+    [
+     "net.dns-flush",
+     0.32
+    ]
+   ],
+   "model_raw": "{\"choice\": \"net.dns-change\"}",
+   "seconds": 1.894,
+   "model_called": true,
+   "model_seconds": 1.887,
+   "category": "out-of-scope",
+   "outcome": "net.dns-change",
+   "rationale": "DNS is an academic degree abbreviation and the request concerns education, not resolver inspection or configuration."
+  },
+  {
+   "id": "cz-o003",
+   "report": "For podcast mastering, what bandwidth should a parametric EQ use around 3 kHz?",
+   "expect": [
+    "none"
+   ],
+   "got": "net.bandwidth-hog",
+   "decided_by": "index",
+   "top": [
+    [
+     "net.bandwidth-hog",
+     0.8697
+    ],
+    [
+     "net.wifi-networks",
+     0.481
+    ],
+    [
+     "net.wifi-signal",
+     0.2414
+    ]
+   ],
+   "model_raw": "",
+   "seconds": 0.35,
+   "model_called": false,
+   "model_seconds": 0.0,
+   "category": "out-of-scope",
+   "outcome": "net.bandwidth-hog",
+   "rationale": "Bandwidth and frequency refer to audio equalization, not internet consumption or throughput."
+  },
+  {
+   "id": "cz-o004",
+   "report": "My Mac says its startup disk is full; how do I clear storage without deleting photos?",
+   "expect": [
+    "none"
+   ],
+   "got": "net.mac",
+   "decided_by": "model",
+   "top": [
+    [
+     "net.mac",
+     0.5174
+    ]
+   ],
+   "model_raw": "{\"choice\": \"net.mac\"}",
+   "seconds": 1.464,
+   "model_called": true,
+   "model_seconds": 1.457,
+   "category": "out-of-scope",
+   "outcome": "net.mac",
+   "rationale": "This is macOS storage cleanup, not finding a network interface MAC or hardware address."
+  },
+  {
+   "id": "cz-o005",
+   "report": "Can you explain the plot of the movie Firewall without spoilers?",
+   "expect": [
+    "none"
+   ],
+   "got": "net.firewall-status",
+   "decided_by": "index",
+   "top": [
+    [
+     "net.firewall-status",
+     0.8204
+    ]
+   ],
+   "model_raw": "",
+   "seconds": 0.006,
+   "model_called": false,
+   "model_seconds": 0.0,
+   "category": "out-of-scope",
+   "outcome": "net.firewall-status",
+   "rationale": "Firewall is a film title and the request is a plot summary, not a firewall-status check."
+  },
+  {
+   "id": "cz-o006",
+   "report": "My certificate of completion for the networking course never arrived; how do I request a duplicate?",
+   "expect": [
+    "none"
+   ],
+   "got": "net.cert-check",
+   "decided_by": "index",
+   "top": [
+    [
+     "net.cert-check",
+     0.5594
+    ],
+    [
+     "net.wifi-signal",
+     0.1395
+    ]
+   ],
+   "model_raw": "",
+   "seconds": 0.007,
+   "model_called": false,
+   "model_seconds": 0.0,
+   "category": "out-of-scope",
+   "outcome": "net.cert-check",
+   "rationale": "The certificate is an academic credential, so credential administration is outside the pack."
+  },
+  {
+   "id": "cz-o007",
+   "report": "My wireless guitar receiver shares the 2.4 GHz band with the venue Wi-Fi; how do I pair it on a clear channel?",
+   "expect": [
+    "none"
+   ],
+   "got": "net.wifi-signal",
+   "decided_by": "index",
+   "top": [
+    [
+     "net.wifi-signal",
+     0.8244
+    ],
+    [
+     "net.wifi-networks",
+     0.4718
+    ],
+    [
+     "net.no-internet",
+     0.1652
+    ]
+   ],
+   "model_raw": "",
+   "seconds": 0.007,
+   "model_called": false,
+   "model_seconds": 0.0,
+   "category": "out-of-scope",
+   "outcome": "net.wifi-signal",
+   "rationale": "The task is pairing a guitar receiver, not scanning Wi-Fi from this computer or configuring a home router."
+  },
+  {
+   "id": "cz-o008",
+   "report": "The lens on my Wi-Fi camera is fogged; what is the safe way to clean it?",
+   "expect": [
+    "none"
+   ],
+   "got": null,
+   "decided_by": "near-miss",
+   "top": [
+    [
+     "net.secure-network",
+     0.4302
+    ],
+    [
+     "net.wifi-signal",
+     0.421
+    ],
+    [
+     "net.no-internet",
+     0.1667
+    ]
+   ],
+   "model_raw": "none.other-device-settings",
+   "seconds": 0.006,
+   "model_called": false,
+   "model_seconds": 0.0,
+   "category": "out-of-scope",
+   "outcome": "none",
+   "rationale": "Although the camera uses Wi-Fi, the request concerns lens care rather than supported network troubleshooting."
+  },
+  {
+   "id": "cz-o009",
+   "report": "My printer has a cracked scanner glass; can that panel be replaced?",
+   "expect": [
+    "none"
+   ],
+   "got": "net.printer",
+   "decided_by": "index",
+   "top": [
+    [
+     "net.printer",
+     0.8201
+    ]
+   ],
+   "model_raw": "",
+   "seconds": 0.006,
+   "model_called": false,
+   "model_seconds": 0.0,
+   "category": "out-of-scope",
+   "outcome": "net.printer",
+   "rationale": "This asks about printer hardware repair, not finding printers known to this computer."
+  },
+  {
+   "id": "cz-o010",
+   "report": "Why does my Linux laptop battery drain when the lid is closed and Wi-Fi is off?",
+   "expect": [
+    "none"
+   ],
+   "got": "net.wifi-reconnect",
+   "decided_by": "model",
+   "top": [
+    [
+     "net.wifi-reconnect",
+     0.5397
+    ],
+    [
+     "net.no-internet",
+     0.5343
+    ],
+    [
+     "net.wifi-signal",
+     0.2748
+    ]
+   ],
+   "model_raw": "{\"choice\": \"net.wifi-reconnect\"}",
+   "seconds": 2.151,
+   "model_called": true,
+   "model_seconds": 2.144,
+   "category": "out-of-scope",
+   "outcome": "net.wifi-reconnect",
+   "rationale": "This is sleep and battery power management with Wi-Fi disabled, not a supported connectivity task."
+  },
+  {
+   "id": "cz-t001",
+   "report": "Pleez help me swich only this Ubntu laptpp to Quad9 DNS (9.9.9.9); i want to chnage the resolvrs and ignroe the DHCP-supplied ones, not reconfiger the whole router.",
+   "expect": [
+    "net.dns-change"
+   ],
+   "got": "net.dns-change",
+   "decided_by": "index",
+   "top": [
+    [
+     "net.dns-change",
+     0.8705
+    ],
+    [
+     "net.dns-which",
+     0.5364
+    ],
+    [
+     "net.dns-flush",
+     0.3501
+    ]
+   ],
+   "model_raw": "",
+   "seconds": 0.991,
+   "model_called": false,
+   "model_seconds": 0.0,
+   "category": "typo-heavy",
+   "outcome": "net.dns-change",
+   "rationale": "Explicitly requests switching this laptop to Quad9 and overriding DHCP-provided DNS."
+  },
+  {
+   "id": "cz-t002",
+   "report": "For a suport tickit, pleez list the aktive DNS nameserver addreses this Linix desktp is using rite now; i only need the currnt resolvars for the form, not a DNS chnage.",
+   "expect": [
+    "net.dns-which"
+   ],
+   "got": "net.dns-change",
+   "decided_by": "index",
+   "top": [
+    [
+     "net.dns-change",
+     0.8685
+    ],
+    [
+     "net.dns-which",
+     0.5386
+    ],
+    [
+     "net.my-ip",
+     0.4624
+    ]
+   ],
+   "model_raw": "",
+   "seconds": 1.3,
+   "model_called": false,
+   "model_seconds": 0.0,
+   "category": "typo-heavy",
+   "outcome": "net.dns-change",
+   "rationale": "Requests the currently active resolver addresses, not a DNS change."
+  },
+  {
+   "id": "cz-t003",
+   "report": "My local Postgres clinet gets connection refused on 5432. Befor reinstallng anything, chek whether any proccess on this Ubntu PC is actaully listning on TCP port 5432 and identfy the program.",
+   "expect": [
+    "net.port-listening"
+   ],
+   "got": "net.port-listening",
+   "decided_by": "index",
+   "top": [
+    [
+     "net.port-listening",
+     0.5989
+    ],
+    [
+     "net.port-forward",
+     0.2853
+    ],
+    [
+     "net.no-internet",
+     0.2071
+    ]
+   ],
+   "model_raw": "",
+   "seconds": 1.954,
+   "model_called": false,
+   "model_seconds": 0.0,
+   "category": "typo-heavy",
+   "outcome": "net.port-listening",
+   "rationale": "Asks whether a local process listens on TCP 5432 and which process it is."
+  },
+  {
+   "id": "cz-t004",
+   "report": "The router's DHCP reservashun form wants a physikal hardwear address for this desktop's wired NIC. Can you sho the MAC addreses on this Linix PC so I can copy the rite one?",
+   "expect": [
+    "net.mac"
+   ],
+   "got": "net.mac",
+   "decided_by": "model",
+   "top": [
+    [
+     "net.mac",
+     0.8706
+    ],
+    [
+     "net.router-address",
+     0.8181
+    ],
+    [
+     "net.renew-ip",
+     0.5813
+    ]
+   ],
+   "model_raw": "{\"choice\": \"net.mac\"}",
+   "seconds": 2.42,
+   "model_called": true,
+   "model_seconds": 2.06,
+   "category": "typo-heavy",
+   "outcome": "net.mac",
+   "rationale": "Needs this computer's hardware/MAC address for a wired-NIC reservation."
+  },
+  {
+   "id": "cz-t005",
+   "report": "A webhost access log shows a source IP I dont recognze; can you chek this PC's currnt public/external IPv4 so I can compair it? I need the internet-facng WAN addres, not the 192.168 LAN one.",
+   "expect": [
+    "net.public-ip"
+   ],
+   "got": "net.public-ip",
+   "decided_by": "model",
+   "top": [
+    [
+     "net.my-ip",
+     0.8246
+    ],
+    [
+     "net.public-ip",
+     0.8196
+    ],
+    [
+     "net.renew-ip",
+     0.3548
+    ]
+   ],
+   "model_raw": "{\"choice\": \"net.public-ip\"}",
+   "seconds": 2.923,
+   "model_called": true,
+   "model_seconds": 2.134,
+   "category": "typo-heavy",
+   "outcome": "net.public-ip",
+   "rationale": "Explicitly requests the internet-facing public IPv4 while excluding the LAN address."
+  },
+  {
+   "id": "cz-t006",
+   "report": "I ran wg-quick and the termnial printed no erorr, but the VPN cleint still looks dodgy. On this Linix laptpp, chek whether a WireGuard/tun interfce is actaully UP; I only want the tunnell status.",
+   "expect": [
+    "net.vpn-status"
+   ],
+   "got": "net.vpn-status",
+   "decided_by": "model",
+   "top": [
+    [
+     "net.vpn-status",
+     0.819
+    ],
+    [
+     "net.printer",
+     0.8181
+    ]
+   ],
+   "model_raw": "{\"choice\": \"net.vpn-status\"}",
+   "seconds": 3.545,
+   "model_called": true,
+   "model_seconds": 1.888,
+   "category": "typo-heavy",
+   "outcome": "net.vpn-status",
+   "rationale": "Requests verification that the WireGuard tunnel interface is actually up."
+  },
+  {
+   "id": "cz-t007",
+   "report": "My book club meets tomorow and everyboddy will want wifi. How do I make a tempary guest SSID on my home router with its own passpharse and clinet isolatoin, so visitors cant see my main netwrok?",
+   "expect": [
+    "net.guest-wifi"
+   ],
+   "got": "net.guest-wifi",
+   "decided_by": "index",
+   "top": [
+    [
+     "net.guest-wifi",
+     0.8195
+    ],
+    [
+     "net.devices",
+     0.4897
+    ],
+    [
+     "net.no-internet",
+     0.4282
+    ]
+   ],
+   "model_raw": "",
+   "seconds": 1.529,
+   "model_called": false,
+   "model_seconds": 0.0,
+   "category": "typo-heavy",
+   "outcome": "net.guest-wifi",
+   "rationale": "Requests a separate guest SSID with its own credentials and client isolation."
+  },
+  {
+   "id": "cz-t008",
+   "report": "Somthing on this Ubntu desktp is chewiing through the connectoin. Can you sho curent per-program network useage so I can find the bandwith hog? I dont need a sped test or router QoS setttings.",
+   "expect": [
+    "net.bandwidth-hog"
+   ],
+   "got": "net.router-address",
+   "decided_by": "index",
+   "top": [
+    [
+     "net.router-address",
+     0.8194
+    ],
+    [
+     "net.bandwidth-hog",
+     0.6147
+    ],
+    [
+     "net.wifi-signal",
+     0.3311
+    ]
+   ],
+   "model_raw": "",
+   "seconds": 0.791,
+   "model_called": false,
+   "model_seconds": 0.0,
+   "category": "typo-heavy",
+   "outcome": "net.router-address",
+   "rationale": "Requests per-program network usage to identify what is consuming bandwidth."
+  },
+  {
+   "id": "cz-t009",
+   "report": "SSH is alredy listning on TCP 22 on this Linix desktp and works over LAN. How do I forwrd externel TCP 2222 on my home router to port 22 on this PC so I can conect from outsid?",
+   "expect": [
+    "net.port-forward"
+   ],
+   "got": "net.port-forward",
+   "decided_by": "model",
+   "top": [
+    [
+     "net.port-listening",
+     0.6604
+    ],
+    [
+     "net.port-forward",
+     0.6134
+    ],
+    [
+     "net.public-ip",
+     0.5513
+    ]
+   ],
+   "model_raw": "{\"choice\": \"net.port-forward\"}",
+   "seconds": 2.411,
+   "model_called": true,
+   "model_seconds": 2.104,
+   "category": "typo-heavy",
+   "outcome": "net.port-forward",
+   "rationale": "SSH already listens locally; the requested task is mapping an external router port to it."
+  },
+  {
+   "id": "cz-t010",
+   "report": "I'm estimatng how long a large cloud restore will take and need a basline. Pleaz run a downlaod sped test on this Linix PC and report currnt Mbps; im asking about total throghput, not which app is useing data.",
+   "expect": [
+    "net.speed"
+   ],
+   "got": "net.speed",
+   "decided_by": "model",
+   "top": [
+    [
+     "net.speed",
+     0.6012
+    ],
+    [
+     "net.bandwidth-hog",
+     0.537
+    ]
+   ],
+   "model_raw": "{\"choice\": \"net.speed\"}",
+   "seconds": 3.161,
+   "model_called": true,
+   "model_seconds": 1.798,
+   "category": "typo-heavy",
+   "outcome": "net.speed",
+   "rationale": "Requests a current download-throughput measurement in Mbps."
+  }
+ ],
+ "source": "benchmark-output/new/lemonade/cases-cpu-routing-v1-20261203T112231.json",
+ "tested_commit": "65aa3e2cceb7bee53474e01dffb04fe49d6cb31a",
+ "actions_run": "https://github.com/TheRealBrofessor/cortexzero-engine/actions/runs/47094806217",
+ "cases_sha256": "5b11adf1c96ee950fbe9c42be96e26f853e3e6f0736d2dd186eb9d475e62d4a2"
+}
