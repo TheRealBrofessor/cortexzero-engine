@@ -11,7 +11,7 @@ answers were changed, and no claim in this report rests on an unmeasured run.
 
 - Version: `0.3.0rc1`
 - Branch: `codex/cortexzero-lemonade-release`
-- Commit under test: `696fa46ff8823c57364db81770c86e01e4e122e7`
+- Commit under test: `2d776c44514677d42e5063af73b76891d3c311de`
 - Raw comparison: `submission/amd-lemonade/evidence/cpu-comparison-0.3.0rc1.json`
 
 ## Architecture improvements
