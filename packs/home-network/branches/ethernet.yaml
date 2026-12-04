@@ -70,3 +70,7 @@ semantic:
     - ethernet
     cue:
     - link
+  exclude:
+  - weak-signal
+  - scan-wifi
+  - mac

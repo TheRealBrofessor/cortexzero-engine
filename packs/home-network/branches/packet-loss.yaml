@@ -89,6 +89,7 @@ semantic:
     - lag-test
   exclude:
   - route-diagnostics
+  - hog
   targets:
   - computer
   - network

@@ -40,3 +40,9 @@ semantic:
     intent:
     - test
     - read
+  - entity:
+    - internet
+    intent:
+    - read
+    cue:
+    - route-diagnostics

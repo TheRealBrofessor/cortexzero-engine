@@ -210,8 +210,12 @@ def _branch_semantic(raw, where: str) -> dict:
 def _pack_semantic(raw, branches: list[Branch], where: str) -> dict:
     if raw is None and not any(b.semantic for b in branches):
         return {}
-    if not isinstance(raw, dict) or set(raw) - {"lexicon", "alternatives", "fillers"}:
+    if not isinstance(raw, dict) or set(raw) - {"lexicon", "alternatives", "fillers", "hosts"}:
         raise PackError(f"{where}: invalid pack semantic definition")
+    hosts = raw.get("hosts", {})
+    if not isinstance(hosts, dict) or not all(isinstance(k, str) and isinstance(v, str) and v.strip()
+                                              for k, v in hosts.items()):
+        raise PackError(f"{where}: semantic.hosts must map names to host names")
     lexicon = raw.get("lexicon")
     if not isinstance(lexicon, dict) or not lexicon or set(lexicon) - SEMANTIC_ROLES:
         raise PackError(f"{where}: semantic.lexicon must map supported roles to symbols and phrases")

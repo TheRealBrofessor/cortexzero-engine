@@ -73,5 +73,11 @@ semantic:
   - certificate
   - dns-cache
   - security
+  - hog
+  - speed
+  - route-diagnostics
+  - weak-signal
+  - dns-provider
+  - dns
   required:
   - host

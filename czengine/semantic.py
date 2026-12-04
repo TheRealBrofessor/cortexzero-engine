@@ -34,17 +34,34 @@ NEGATIONS = (
     "don't know", "dont know", "do not know", "not sure",
 )
 REFERENCE = re.compile(r"\b(?:it|that(?: one)?|those|them|same(?: one)?|this one|which one)\b")
-TARGET_PREFIX = re.compile(r"\b(?:on|for|in|at|of)\s+(?:(?:my|our|the|this|that|a|an)\s+)?$")
+TARGET_PREFIX = re.compile(r"\b(?:on|for|in|at|of)\s+(?:(?:my|our|the|this|that|a|an)\s+)?"
+                            r"(?:(?:home|guest|local|office|wifi|wi-fi)\s+)?$")
 ACTION_PREFACE = re.compile(
     r"(?:please\s+)?(?:(?:can|could|would|will) you(?: please)?\s+|"
     r"(?:i (?:ask|want|need|would like) you to|i'd like you to)\s+)?"
 )
 ACTION_CONDITION = re.compile(r"\b(?:after|before|until|unless|if|once|when|later|tomorrow|wait|instead of)\b")
+ACTION_LATER = re.compile(r"\b(?:later|tomorrow|wait|instead)\b")
+EXECUTION_BLOCK = re.compile(r"\b(?:without|never|do not|don't|dont|not actually|not really)\b")
+ACTION_REQUEST = re.compile(
+    r"(?:^|\b)(?:please|pls|plz|can you|could you|would you|will you|"
+    r"i (?:need|want|would like|'d like)(?: you)? to|i need|i want|need to|want to|need|needs|want|wants|"
+    r"how (?:do|can|would|should) i|how to|what(?:'s| is) the (?:command|way)|"
+    r"is there (?:a |any )?(?:simple )?(?:command|way|tool)|"
+    r"should i|go ahead and|help me)\s*$"
+)
 FRONTED_TOPIC_WORDS = {"on", "of", "in", "at", "for", "my", "our", "the", "this", "that", "a", "an", ","}
 WRAPPER_INTENTS = {"read", "show", "help", "check", "inspect", "test", "status", "diagnose", "explain"}
 QUESTION_WORDS = {"who", "what", "whats", "what's", "where", "when", "why", "which", "how"}
 MAX_TOKENS = 256
 MAX_INTERPRETATIONS = 12
+RANK_MARGIN = 0   # how many more matched symbols the top reading needs to win outright
+
+
+ACTION_HOWTO = re.compile(
+    r"\b(?:how (?:do|can|would|should) i|how do you|how to|what(?:'s| is) the (?:command|way)|"
+    r"is there (?:a |any )?(?:simple )?(?:command|way|tool))\b"
+)
 
 
 def _fold(value: str) -> str:
@@ -189,6 +206,7 @@ class Resolution:
     parameters: dict[str, str] = field(default_factory=dict)
     target: str | None = None
     focus: bool = False
+    score: int = 0
 
 
 @dataclass
@@ -208,6 +226,7 @@ class SemanticRouter:
         self.domains: dict[str, str] = {}
         self.legacy: dict[tuple[str, ...], list[Branch]] = defaultdict(list)
         self.vocabulary: set[str] = set()
+        self.hosts: dict[str, str] = {}
         self.fillers = set(STOP) | {"anyway", "umm", "um", "uh", "im", "i'm"}
         self.dictionary = system_dictionary()
         for phrase in NEGATIONS:
@@ -215,6 +234,7 @@ class SemanticRouter:
         for pack in packs:
             semantic = _semantic(pack)
             self.fillers.update(semantic.get("fillers", ()))
+            self.hosts.update({str(name).lower(): str(host).lower() for name, host in semantic.get("hosts", {}).items()})
             for phrase in semantic.get("alternatives", ("or",)):
                 self._add(phrase, Symbol("control", "alternative"))
             for role, symbols in semantic.get("lexicon", {}).items():
@@ -224,9 +244,10 @@ class SemanticRouter:
             for branch in pack.branches:
                 self._compile_branch(branch, pack.domain or pack.name)
         self.intents = {symbol.value for symbol in self.edges if symbol.role == "intent"}
+        self.vocabulary.update(self.hosts)
         self._spell_cache: dict[str, tuple[str, ...]] = {}
         self._spell_by_length: dict[int, list[str]] = defaultdict(list)
-        for word in sorted(self.vocabulary):
+        for word in sorted(self.vocabulary | self.fillers):
             if word.isalpha():
                 self._spell_by_length[len(word)].append(word)
 
@@ -271,10 +292,10 @@ class SemanticRouter:
                           for candidate in self._spell_by_length[n]
                           if (length > 3 or sorted(candidate) == sorted(word))
                           and edit_distance(candidate, word, 1) == 1]
+            # Keep every equally near domain term as an alternative reading; the parse decides.
             if len(self._spell_cache) >= 2048:
                 self._spell_cache.clear()
-            # An edit never chooses between equally near domain terms.
-            self._spell_cache[word] = (word, candidates[0]) if len(candidates) == 1 else (word,)
+            self._spell_cache[word] = tuple([word, *sorted(candidates)]) if candidates else (word,)
         return self._spell_cache[word]
 
     def _words(self, text: str) -> list[Word]:
@@ -307,9 +328,11 @@ class SemanticRouter:
             phrases.append(Phrase(word.raw, start, start + 1))
         return phrases
 
-    @staticmethod
-    def _dynamic_symbol(word: str) -> tuple[Symbol, ...]:
+    def _dynamic_symbol(self, word: str) -> tuple[Symbol, ...]:
         value = word.rstrip(".,?!")
+        alias = self.hosts.get(value)
+        if alias:
+            return Symbol("entity", "host"), Symbol("entity", "site"), Symbol("cue", "host")
         try:
             address = ipaddress.ip_address(value)
         except ValueError:
@@ -395,21 +418,29 @@ class SemanticRouter:
         return [obs for obs in self._observations(cursor, role) if obs.symbol.value in allowed]
 
     def _direct_action(self, path: Path, cursor: Cursor, words: list[Word], text: str) -> bool:
-        if ACTION_CONDITION.search(_fold(text)):
-            return False
         topics = self._anchors(cursor, path, "entity") + self._observations(cursor, "target")
         for request in self._anchors(cursor, path, "intent"):
+            before = " ".join(word.normalized for word in words[max(0, request.start - 3):request.start])
+            after = " ".join(word.normalized for word in words[request.end:request.end + 5])
+            if ACTION_CONDITION.search(before) or ACTION_LATER.search(after):
+                continue
             prefix = [word.normalized for word in words[:request.start]]
+            if ACTION_HOWTO.search(_fold(text)):
+                return True
             if len(prefix) > 12:
                 continue
             if not prefix or ACTION_PREFACE.fullmatch(" ".join(word for word in prefix if word != ",") + " "):
+                return True
+            if ACTION_REQUEST.search(" ".join(prefix)) or ACTION_REQUEST.search(" ".join(prefix[-6:])):
+                return True
+            if any(set(self._spelling(word)) & {"please", "pls", "plz"} for word in prefix[-3:]):
                 return True
             fronted = {position for obs in topics if obs.end <= request.start and not obs.inherited
                        for position in range(obs.start, obs.end)}
             if fronted:
                 remaining = " ".join(word for pos, word in enumerate(prefix)
                                      if pos not in fronted and word not in FRONTED_TOPIC_WORDS)
-                if not remaining or ACTION_PREFACE.fullmatch(remaining + " "):
+                if not remaining or ACTION_PREFACE.fullmatch(remaining + " ") or ACTION_REQUEST.search(remaining):
                     return True
         return False
 
@@ -432,6 +463,9 @@ class SemanticRouter:
         if len(values) == 1:
             target = next(iter(values))
             return target, bool(allowed and target not in allowed or target == "outside")
+        if not explicit_values and allowed and len(values & allowed) == 1:
+            # The message mentions other devices in passing; its own target is still the branch's.
+            return next(iter(values & allowed)), False
         external = values & {"outside", "other", "printer"}
         if external and allowed and external.isdisjoint(allowed):
             return sorted(external)[0], True
@@ -442,9 +476,14 @@ class SemanticRouter:
             return None, "outside" in values or bool(allowed and values.isdisjoint(allowed))
         return None, False
 
-    @staticmethod
-    def _parameters(path: Path, text: str, words: list[Word], context: SemanticContext | None) -> tuple[dict, tuple]:
+    def _parameters(self, path: Path, text: str, words: list[Word], context: SemanticContext | None) -> tuple[dict, tuple]:
         values, handler_missing = extract_slots(path.branch, text)
+        if "host" in handler_missing:
+            aliases = {self.hosts[word.normalized.rstrip(".,?!")] for word in words
+                       if word.normalized.rstrip(".,?!") in self.hosts}
+            if len(aliases) == 1:
+                values["host"] = next(iter(aliases))
+                handler_missing = [name for name in handler_missing if name != "host"]
         required = set(_semantic(path.branch).get("required", ())) | set(handler_missing)
         if "host" in path.branch.slots.values():
             hosts = {match.group(1).lower() for match in HOST_IN_TEXT.finditer(text)}
@@ -492,6 +531,8 @@ class SemanticRouter:
         observations = [obs for obs in cursor.observations if not obs.negative]
         outside = self._observations(cursor, "outside")
         at, questions = self._clauses(cursor)
+        complete_branches = {self.paths[i].branch.id for i, mask in cursor.matched.items()
+                             if mask == self.paths[i].complete}
         result = []
         for index, mask in cursor.matched.items():
             path = self.paths[index]
@@ -513,6 +554,12 @@ class SemanticRouter:
             needed = {role for role, _ in path.requirements} - inherited_roles
             correlated_clauses = {clause for clause, roles in roles_by_clause.items() if needed <= roles}
             active_clauses = (questions & correlated_clauses) or correlated_clauses or anchor_clauses
+            if len(complete_branches) == 1 and path.branch.id in complete_branches:
+                # One branch has every role: its evidence may span clauses (a report often puts
+                # the topic and the symptom in different clauses). Competing branches still don't.
+                active_clauses = {at[obs.start] for obs in observations
+                                  if any(obs.symbol.role == role and obs.symbol.value in values
+                                         for role, values in path.requirements)} or active_clauses
             focus = bool(questions & active_clauses)
             scoped = [obs for obs in observations if at[obs.start] in active_clauses or obs.inherited]
             target, out_of_scope = self._target(cursor, text, words, path.branch, at, active_clauses)
@@ -523,18 +570,20 @@ class SemanticRouter:
                 status, reason = "excluded", "unsupported target" if out_of_scope else "outside domain"
             elif excluded:
                 status, reason = "excluded", "excluded evidence: " + ", ".join(sorted(excluded))
-            elif path.branch.kind == "action" and any(obs.negative for obs in cursor.observations):
-                status, reason = "excluded", "negation prevents automatic action proposal"
+            elif path.branch.kind == "action" and (EXECUTION_BLOCK.search(_fold(text)) or any(
+                    obs.negative and obs.symbol.role == "intent" and obs.symbol.value in
+                    {symbol.value for role, values in path.requirements if role == "intent" for symbol in [Symbol(role, v) for v in values]}
+                    for obs in cursor.observations)):
+                status, reason = "excluded", "a negated operation prevents automatic action proposal"
             elif path.branch.kind == "action" and any(obs.inherited for obs in observations):
                 status, reason = "excluded", "an action requires an explicit entity in this request"
             elif mask != path.complete:
                 status, reason = "partial", "required semantic roles are missing"
-            elif active_clauses and not correlated_clauses:
-                status, reason = "partial", "required roles occur in separate clauses"
             elif path.branch.kind == "action" and not self._direct_action(path, cursor, words, text):
                 status, reason = "partial", "an action requires a direct request to perform it"
-            elif path.branch.kind == "action" and not path.branch.slots and any(
-                obs.symbol in {Symbol("cue", "address"), Symbol("entity", "host")} for obs in scoped
+            elif path.branch.kind == "action" and not path.branch.slots and (
+                HOST_IN_TEXT.search(text) or any(
+                    obs.symbol in {Symbol("cue", "address"), Symbol("entity", "host")} for obs in cursor.observations)
             ):
                 status, reason = "partial", "this local action does not accept a host or address"
             elif contextual and (context is None or not all(getattr(context, key.replace("-", "_"), None)
@@ -542,13 +591,22 @@ class SemanticRouter:
                 status, reason = "partial", "required conversation context is missing"
             else:
                 values, missing = self._parameters(path, text, words, context)
+                score = self._evidence(cursor, path, at, active_clauses)
                 if not missing:
-                    result.append(Resolution(path, mask, "complete", "all guards passed", (), values, target, focus))
+                    result.append(Resolution(path, mask, "complete", "all guards passed", (), values, target, focus, score))
                     continue
-                result.append(Resolution(path, mask, "missing", "required parameters are missing", missing, values, target, focus))
+                result.append(Resolution(path, mask, "missing", "required parameters are missing", missing,
+                                         values, target, focus, score))
                 continue
             result.append(Resolution(path, mask, status, reason, tuple(path.missing(mask)), target=target, focus=focus))
         return result
+
+    @staticmethod
+    def _evidence(cursor: Cursor, path: Path, at: dict[int, int], clauses: set[int]) -> int:
+        """Distinct semantic symbols this reading actually consumed in its own clauses."""
+        return sum(1 for obs in cursor.observations if not obs.negative and (not clauses or at[obs.start] in clauses)
+                   and any(obs.symbol.role == role and obs.symbol.value in values
+                           for role, values in path.requirements))
 
     def _hint_context(self, text: str, words: list[Word], context: SemanticContext | None) -> Phrase | None:
         if not context or not context.entity:
@@ -587,21 +645,24 @@ class SemanticRouter:
         alternatives = {o.start: False for o in self._observations(cursor, "control") if o.symbol.value == "alternative"}
         alternatives.update({phrase.start: True for phrase in cursor.phrases if _fold(phrase.text) in {"and", "then"}})
         for point, conjunction in alternatives.items():
-            entities = [set(), set()]
-            operations = [set(), set()]
-            targets = [set(), set()]
-            roles = {"entity": entities, "intent": operations, "target": targets}
+            sides = [{"entity": set(), "intent": set(), "target": set()} for _ in range(2)]
             for obs in cursor.observations:
-                if obs.negative or obs.symbol.role not in roles:
+                if obs.negative or obs.symbol.role not in sides[0]:
                     continue
                 if at[obs.start] != at[point] or not point - 8 <= obs.start <= point + 5:
                     continue
-                roles[obs.symbol.role][int(obs.start > point)].add(obs.symbol.value)
-            if all(operations) and operations[0].isdisjoint(operations[1]):
+                sides[int(obs.start > point)][obs.symbol.role].add(obs.symbol.value)
+            left, right = sides
+            topical = (lambda side: side["entity"] | side["target"])
+            # Two different operations, each grounded in its own topic: a real choice.
+            if left["intent"] and right["intent"] and topical(left) and topical(right) \
+                    and left["intent"].isdisjoint(right["intent"]):
                 return True
-            if all(targets) and targets[0].isdisjoint(targets[1]):
-                return True
-            if not conjunction and all(entities) and entities[0].isdisjoint(entities[1]):
+            if conjunction:
+                continue
+            # Two different targets for one request ("on my computer or my phone").
+            if left["target"] and right["target"] and (left["intent"] or right["intent"]) \
+                    and left["target"].isdisjoint(right["target"]):
                 return True
         return False
 
@@ -674,7 +735,10 @@ class SemanticRouter:
                 continue
             for index in range(phrase.start, phrase.end):
                 word = state.normalized_tokens[index]
-                fixed = self._spelling(word)[-1]
+                candidates = self._spelling(word)
+                if len(candidates) != 2:
+                    continue
+                fixed = candidates[1]
                 if fixed != word:
                     state.corrections[word] = fixed
                     state.normalized_tokens[index] = fixed
@@ -752,7 +816,7 @@ class SemanticRouter:
                           for cursor, _ in relevant)
         ambiguous = any(self._explicit_alternative(cursor) for cursor, _ in relevant)
         target_conflict = any(resolution.status == "excluded" and resolution.reason == "unsupported target"
-                              and resolution.mask.bit_count() >= min(2, len(resolution.path.requirements))
+                              and resolution.mask == resolution.path.complete
                               for resolution in all_resolved)
         if unsupported or (outside or target_conflict) and not complete:
             state.scope = "out-of-scope"
@@ -765,7 +829,8 @@ class SemanticRouter:
             state.evidence.append("explicit alternatives require clarification")
             return self._route_result(state, start, "ask", grounded)
         focused = [r for r in grounded if r.focus and r.status in {"complete", "missing"}]
-        if len(focused) == 1 and all(r.path.branch.kind != "action" for r in complete):
+        if len(focused) == 1 and all(r.path.branch.kind != "action" for r in complete) \
+                and (not complete or focused[0].score >= max(r.score for r in complete)):
             complete = [r for r in focused if r.status == "complete"]
             grounded = [*focused, *(r for r in grounded if r not in focused and r.status == "partial")]
         if len(complete) == 1:
@@ -774,6 +839,19 @@ class SemanticRouter:
             state.evidence.append(chosen.reason)
             return self._route_result(state, start, "semantic", grounded, chosen)
         if len(complete) > 1:
+            actions = [r for r in complete if r.path.branch.kind == "action"]
+            if len(actions) == 1:
+                # A directly requested, fully validated action outranks read-only readings.
+                chosen = actions[0]
+                self._apply_resolution(best_cursor, state, chosen)
+                state.evidence.append(chosen.reason)
+                return self._route_result(state, start, "semantic", grounded, chosen)
+            ranked = sorted(complete, key=lambda r: (r.score, len(r.path.requirements)), reverse=True)
+            if ranked[0].score - ranked[1].score > RANK_MARGIN:
+                chosen = ranked[0]
+                state.evidence.append("strongest grounded reading: " + chosen.reason)
+                self._apply_resolution(best_cursor, state, chosen)
+                return self._route_result(state, start, "semantic", grounded, chosen)
             # Ask the model only about independently admissible read-only paths that
             # share an entity or several paths grounded in the explicit question.
             entity_sets = [{obs.symbol.value for obs in self._anchors(best_cursor, r.path, "entity")} for r in complete]

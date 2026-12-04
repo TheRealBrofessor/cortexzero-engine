@@ -57,6 +57,8 @@ semantic:
   exclude:
   - hog
   - guest-network
+  - scan-wifi
+  - security
   targets:
   - computer
   - network

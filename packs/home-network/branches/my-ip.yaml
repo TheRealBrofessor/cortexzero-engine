@@ -54,3 +54,6 @@ semantic:
   - lease-trouble
   - mac
   - dns
+  targets:
+  - computer
+  - network

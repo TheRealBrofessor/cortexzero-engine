@@ -31,6 +31,8 @@ semantic:
     - mac
     intent:
     - read
+    cue:
+    - mac-details
   - entity:
     - mac
     cue:

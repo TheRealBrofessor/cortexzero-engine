@@ -34,11 +34,6 @@ semantic:
   paths:
   - entity:
     - vpn
-    intent:
-    - read
-    - test
-  - entity:
-    - vpn
     cue:
     - available
     - not-available

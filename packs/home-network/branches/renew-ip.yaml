@@ -69,3 +69,6 @@ semantic:
     - ip
     intent:
     - renew
+  targets:
+  - computer
+  - router

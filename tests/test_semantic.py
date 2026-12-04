@@ -120,6 +120,50 @@ def test_inherited_entity_never_authorizes_an_action(router):
     assert router.route("flush it", context=earlier.state).branch_id is None
 
 
+def test_misspellings_become_alternative_readings_not_a_single_guess(router):
+    devices = router.route("what devics are connected to my wifi")
+    assert devices.branch_id == "net.devices"
+    assert devices.state.corrections == {}          # two equally near words: no single guess recorded
+    fixed = router.route("my interent crawls all evening")
+    assert fixed.branch_id == "net.bandwidth-hog"
+    assert fixed.state.corrections == {"interent": "internet"}
+
+
+def test_subject_and_symptom_may_span_clauses_for_one_reading(router):
+    result = router.route("paying for fast internet but downloads feel super slow lately")
+    assert result.branch_id == "net.speed"
+
+
+def test_pack_host_names_fill_a_typed_host_parameter(router):
+    result = router.route("is github down or just me")
+    assert result.branch_id == "net.site-check"
+    assert result.state.parameters == {"host": "github.com"}
+
+
+def test_direct_request_marker_allows_an_action_preview(router):
+    result = router.route("Old DNS results are stale. Please purge the DNS cache on this laptop.")
+    assert result.branch_id == "net.dns-flush"
+    assert result.decision == "ROUTE"
+
+
+def test_execution_blockers_still_veto_an_action(router):
+    for text in ("don't actually flush my DNS cache", "flush my DNS cache later",
+                 "what happens if I flush my DNS cache?"):
+        result = router.route(text)
+        assert result.branch_id is None
+        assert all(not (item["bucket"] == "net.dns-flush" and item["status"] == "complete")
+                   for item in result.state.active_paths)
+
+
+def test_strongest_grounded_reading_wins_over_a_weaker_complete_one():
+    strong = _branch("strong", paths=[{"entity": ["mac"], "intent": ["read"], "cue": ["mac-details"]}])
+    weak = _branch("weak", paths=[{"entity": ["ethernet"], "intent": ["read"]}])
+    pack = _pack([strong, weak], {"entity": {"mac": ["mac address"], "ethernet": ["ethernet"]},
+                                  "intent": {"read": ["which"]}, "cue": {"mac-details": ["mac address"]}})
+    result = SemanticRouter([pack]).route("which mac address or ethernet one")
+    assert result.branch_id == strong.id
+
+
 @pytest.mark.parametrize("choice,decision,valid", [("ask", "ASK", True), ("none", "NONE", True),
                                                 ("test.a", "ROUTE", True), ("test.write", "NONE", False)])
 def test_model_choices_stay_inside_validated_read_only_interpretations(choice, decision, valid):
