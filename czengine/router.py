@@ -26,12 +26,16 @@ class Route:
     model_seconds: float = 0.0
     model_raw: str = ""
     seconds: float = 0.0
+    model_invoked: bool = field(default=False, kw_only=True)
+    structured_valid: bool | None = field(default=None, kw_only=True)
 
 
 class Router:
-    def __init__(self, index: Index, model=None, high=HIGH, margin=MARGIN, low=LOW, k=K, accept=ACCEPT):
+    def __init__(self, index: Index, model=None, high=HIGH, margin=MARGIN, low=LOW, k=K, accept=ACCEPT,
+                 *, legacy_ask_override: bool = False):
         self.index, self.model = index, model
         self.high, self.margin, self.low, self.k, self.accept = high, margin, low, k, accept
+        self.legacy_ask_override = legacy_ask_override
 
     def route(self, text: str, context: str = "") -> Route:
         r = self._route(text, context)
@@ -40,7 +44,8 @@ class Router:
                 c.branch.id == r.branch_id for c in r.candidates) else None
             dev = self.index.other_device(text, b) if b else None
             if dev:  # e.g. "the wifi password on my printer": this pack can't change the printer
-                return Route(None, "other-device", r.candidates, r.model_seconds, dev, r.seconds)
+                return Route(None, "other-device", r.candidates, r.model_seconds, dev, r.seconds,
+                             model_invoked=r.model_invoked, structured_valid=r.structured_valid)
         return r
 
     def _route(self, text: str, context: str = "") -> Route:
@@ -61,11 +66,13 @@ class Router:
             return Route(cands[0].branch.id, "index-only", cands, seconds=time.monotonic() - t0)
         options = [(c.branch.id, f"{c.branch.title} — {c.branch.description}") for c in cands[:self.k]]
         mc = self.model.choose(text, options, context)
-        if mc.choice is None:
-            return Route(None, "model-failed", cands, mc.seconds, mc.raw, time.monotonic() - t0)
-        if mc.choice == "ask" and top >= self.accept:
-            # The model is unsure but the index alone would have trusted its leader: use it.
-            return Route(cands[0].branch.id, "index-after-ask", cands, mc.seconds, mc.raw, time.monotonic() - t0)
+        valid = mc.choice in ("none", "ask") or any(mc.choice == bid for bid, _ in options)
+        evidence = {"model_invoked": True, "structured_valid": valid}
+        if not valid:
+            return Route(None, "model-failed", cands, mc.seconds, mc.raw, time.monotonic() - t0, **evidence)
+        if self.legacy_ask_override and mc.choice == "ask" and top >= self.accept:
+            return Route(cands[0].branch.id, "index-after-ask", cands, mc.seconds, mc.raw,
+                         time.monotonic() - t0, **evidence)
         if mc.choice in ("none", "ask"):
-            return Route(None, mc.choice, cands, mc.seconds, mc.raw, time.monotonic() - t0)
-        return Route(mc.choice, "model", cands, mc.seconds, mc.raw, time.monotonic() - t0)
+            return Route(None, mc.choice, cands, mc.seconds, mc.raw, time.monotonic() - t0, **evidence)
+        return Route(mc.choice, "model", cands, mc.seconds, mc.raw, time.monotonic() - t0, **evidence)

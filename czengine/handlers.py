@@ -50,21 +50,21 @@ def public_host(val: str) -> bool:
     return not (v == "localhost" or v.endswith((".localhost", ".local", ".lan", ".home", ".internal", ".arpa")))
 
 
-def extract_slots(branch: Branch, text: str) -> tuple[dict[str, str], list[str]]:
+def extract_slots(branch: Branch, text: str, parameters: dict | None = None) -> tuple[dict[str, str], list[str]]:
     values, missing = {}, []
     for name, typ in branch.slots.items():
         val = None
-        if typ == "host":
+        if parameters is not None:
+            val = parameters.get(name)
+        elif typ == "host":
             m = HOST_IN_TEXT.search(text.replace("https://", " ").replace("http://", " "))
             val = m.group(1).lower() if m else None
-            if val is not None and not public_host(val):
-                val = None    # never point a check at loopback, link-local or private addresses
         elif typ == "port":
             m = PORT_IN_TEXT.search(text)
             val = (m.group(1) or m.group(2)) if m else None
-            if val is not None and not 1 <= int(val) <= 65535:
-                val = None
-        if val is None or not SLOT_TYPES[typ].match(val):
+        if (not isinstance(val, str) or not SLOT_TYPES[typ].fullmatch(val)
+                or (typ == "host" and not public_host(val))
+                or (typ == "port" and not 1 <= int(val) <= 65535)):
             missing.append(name)
         else:
             values[name] = val
@@ -155,7 +155,7 @@ class Handlers:
         r: RawResult = self.runner.run(argv, step.timeout, mode)
         return StepResult(step.id, argv, r.rc, postprocess(step, r.out), r.out, r.seconds)
 
-    def handle(self, branch: Branch, text: str, consent: bool = False) -> Outcome:
+    def handle(self, branch: Branch, text: str, consent: bool = False, *, parameters: dict | None = None) -> Outcome:
         if branch.kind == "answer":
             msg = branch.text.strip() + cite(branch)
             got = self.online.get(branch.online) if self.online and branch.online else None
@@ -164,7 +164,7 @@ class Handlers:
                 msg += (f"\n\nOnline (fetched {time.strftime('%Y-%m-%d', time.localtime(at))} from {branch.online}, "
                         f"not checked by the pack author): {excerpt}")
             return Outcome(branch.id, "answer", msg, "answered")
-        slots, missing = extract_slots(branch, text)
+        slots, missing = extract_slots(branch, text, parameters)
         if missing:
             return Outcome(branch.id, branch.kind, f"I need: {', '.join(missing)} "
                            "(for example a site name like example.com, or a port number).", "needs_slot")

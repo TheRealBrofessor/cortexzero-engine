@@ -38,4 +38,6 @@ class LocalRunner:
             rc, out = 127, f"{argv[0]}: not installed"
         except subprocess.TimeoutExpired:
             rc, out = 124, "timed out"
+        except OSError as exc:
+            rc, out = 126, str(exc)
         return RawResult(argv, rc, out.strip()[:8000], round(time.monotonic() - t0, 3))
