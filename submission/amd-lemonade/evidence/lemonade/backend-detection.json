@@ -1,0 +1,124 @@
+{
+  "os": "Linux-7.0.0-43-generic (Ubuntu 24.04)",
+  "physical_memory": "30.47 GB",
+  "processor": "AMD Ryzen AI 7 350 w/ Radeon 860M",
+  "devices": {
+    "amd_gpu": [
+      {
+        "available": true,
+        "family": "gfx1152",
+        "hip_index": 0,
+        "integrated": true,
+        "name": "AMD Radeon 860M Graphics (gfx1152)",
+        "pci_bus_id": "0000:63:00.0",
+        "virtual_mem_gb": 15.2,
+        "vram_gb": 0.5
+      }
+    ],
+    "amd_npu": {
+      "available": true,
+      "family": "",
+      "name": "AMD Ryzen AI 7 350 w/ Radeon 860M",
+      "utilization": 0.0
+    },
+    "cpu": {
+      "available": true,
+      "cores": 8,
+      "family": "x86_64",
+      "name": "AMD Ryzen AI 7 350 w/ Radeon 860M",
+      "threads": 16
+    },
+    "nvidia_gpu": [
+      {
+        "available": false,
+        "error": "No NVIDIA discrete GPU found",
+        "name": ""
+      }
+    ]
+  },
+  "llama_cpp_backends": {
+    "cpu": {
+      "action": "",
+      "author": "ggml-org",
+      "description": "Uses only the CPU for inference.",
+      "devices": [
+        "cpu"
+      ],
+      "download_filename": "llama-b12633-bin-ubuntu-x64.tar.gz",
+      "format": "native",
+      "license": "MIT",
+      "project_url": "https://github.com/ggml-org/llama.cpp",
+      "publisher": "ggml-org",
+      "release_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12633",
+      "state": "installed",
+      "tier": "core",
+      "version": "b12633"
+    },
+    "cuda": {
+      "action": "",
+      "author": "ggml-org",
+      "description": "llama.cpp built for each NVIDIA compute capability, with the CUDA runtime bundled.",
+      "devices": [],
+      "format": "native",
+      "license": "MIT",
+      "project_url": "https://github.com/ggml-org/llama.cpp",
+      "publisher": "lemonade-sdk",
+      "state": "unsupported",
+      "tier": "core"
+    },
+    "rocm": {
+      "action": "lemonade backends install llamacpp:rocm",
+      "author": "ggml-org",
+      "description": "GPU runtime specialized for AMD GPUs, built against ROCm from TheRock.",
+      "devices": [
+        "amd_gpu"
+      ],
+      "download_filename": "llama-b12644-bin-ubuntu-rocm-10.2-x64.tar.gz",
+      "format": "native",
+      "license": "MIT",
+      "project_url": "https://github.com/ggml-org/llama.cpp",
+      "publisher": "lemonade-sdk",
+      "release_url": "https://github.com/lemonade-sdk/llama.cpp/releases/tag/b12644",
+      "state": "installable",
+      "tier": "core",
+      "version": "b12644"
+    },
+    "vulkan": {
+      "action": "",
+      "author": "ggml-org",
+      "description": "Cross-platform GPU runtime that runs on most AMD, NVIDIA, Intel and ARM GPUs.",
+      "devices": [
+        "amd_gpu",
+        "cpu"
+      ],
+      "download_filename": "llama-b12633-bin-ubuntu-vulkan-x64.tar.gz",
+      "format": "native",
+      "license": "MIT",
+      "project_url": "https://github.com/ggml-org/llama.cpp",
+      "publisher": "ggml-org",
+      "release_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12633",
+      "state": "installed",
+      "tier": "core",
+      "version": "b12633"
+    }
+  },
+  "device_node_permissions": {
+    "/dev/kfd": {
+      "exists": true,
+      "readable": false,
+      "writable": false
+    },
+    "/dev/dri/renderD128": {
+      "exists": true,
+      "readable": true,
+      "writable": true
+    },
+    "/dev/nvidiactl": {
+      "exists": false,
+      "readable": false,
+      "writable": false
+    }
+  },
+  "llama_cpp_vulkan_list_devices": "Available devices:\n  Vulkan0: AMD Radeon 860M Graphics (RADV GFX1152) (16111 MiB, 15477 MiB free)\n",
+  "mesa_vulkan_drivers": "25.2.8-0ubuntu0.24.04.4"
+}

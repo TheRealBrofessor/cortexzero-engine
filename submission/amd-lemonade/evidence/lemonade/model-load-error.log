@@ -1,0 +1,14 @@
+2026-12-04 00:54:28.040 [Info] (LlamaCpp) Loading model: extra.CortexZero-Broken-Load-Fixture
+2026-12-04 00:54:30.066 [Info] (Process) 0.00.009.462 I srv    load_model: loading model '/tmp/cz-lemonade-runtime/secondary-models/CortexZero-Broken-Load-Fixture.gguf'
+2026-12-04 00:54:30.098 [Info] (Process) 0.00.041.328 E llama_model_load_from_file_impl: failed to load model
+2026-12-04 00:54:30.098 [Error] (Process) 0.00.041.380 E common_fit_params: encountered an error while trying to fit params to free device memory: failed to load model
+2026-12-04 00:54:30.127 [Info] (Process) 0.00.070.779 E llama_model_load_from_file_impl: failed to load model
+2026-12-04 00:54:30.127 [Info] (Process) 0.00.070.789 E cmn  common_init_: failed to load model '/tmp/cz-lemonade-runtime/secondary-models/CortexZero-Broken-Load-Fixture.gguf'
+2026-12-04 00:54:30.127 [Info] (Process) 0.00.070.795 E srv    load_model: failed to load model, '/tmp/cz-lemonade-runtime/secondary-models/CortexZero-Broken-Load-Fixture.gguf'
+2026-12-04 00:54:30.259 [Info] (LlamaCpp) Loading model: extra.CortexZero-Broken-Load-Fixture
+2026-12-04 00:54:32.284 [Info] (Process) 0.00.008.554 I srv    load_model: loading model '/tmp/cz-lemonade-runtime/secondary-models/CortexZero-Broken-Load-Fixture.gguf'
+2026-12-04 00:54:32.316 [Info] (Process) 0.00.039.868 E llama_model_load_from_file_impl: failed to load model
+2026-12-04 00:54:32.316 [Error] (Process) 0.00.039.903 E common_fit_params: encountered an error while trying to fit params to free device memory: failed to load model
+2026-12-04 00:54:32.344 [Info] (Process) 0.00.068.250 E llama_model_load_from_file_impl: failed to load model
+2026-12-04 00:54:32.344 [Info] (Process) 0.00.068.260 E cmn  common_init_: failed to load model '/tmp/cz-lemonade-runtime/secondary-models/CortexZero-Broken-Load-Fixture.gguf'
+2026-12-04 00:54:32.344 [Info] (Process) 0.00.068.266 E srv    load_model: failed to load model, '/tmp/cz-lemonade-runtime/secondary-models/CortexZero-Broken-Load-Fixture.gguf'

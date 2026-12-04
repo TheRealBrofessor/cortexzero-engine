@@ -1,0 +1,5 @@
+2026-12-04 00:45:24.712 [Info] (LlamaCpp) Using LlamaCpp Backend: cpu
+2026-12-04 00:45:26.737 [Info] (Process) 0.00.010.322 I srv    load_model: loading model '/tmp/cz-lemonade-runtime/hf-hub/models--ggml-org--gemma-3-1b-it-GGUF/snapshots/f9c28bcd85737ffc5aef028638d3341d49869c27/gemma-3-1b-it-Q4_K_M.gguf'
+2026-12-04 00:45:27.154 [Info] (Process) 0.00.427.209 I cmn          init: llama threadpool init, n_threads = 8
+2026-12-04 00:45:27.203 [Info] (Process) 0.00.476.479 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 32768, kv_unified = 'false'
+2026-12-04 00:45:27.224 [Info] (Router) Model loaded successfully. Total loaded: 1

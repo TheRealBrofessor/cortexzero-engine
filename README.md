@@ -2,15 +2,18 @@
 
 **More capability. Same model.**
 
-CortexZero is a help engine that lets a *tiny* language model, about 1 billion parameters, small enough to run
-offline on an ordinary laptop, give reliable, checkable help. The model makes exactly one small decision: *which topic
-is this message about?* Everything after that is ordinary code and human-written data. That includes the answer
-text, the commands that check your computer, the safety rules, and the decision to refuse.
+CortexZero is a local help engine for home networks. It turns phrases into semantic evidence and checks the requested
+operation, entity, target and parameters against human-written knowledge packs. A small model running through
+Lemonade can choose among several validated read-only interpretations or ask for clarification. Answers, diagnostic
+commands, action permissions and verification come from the packs and runtime policy.
 
 This repository is the **Python reference implementation**: the engine, two packs, the full benchmark data, the scored
 results with charts, and the scripts that fine-tuned the 1B router.
 
-[![pipeline](docs/diagrams/png/1-pipeline.png)](docs/diagrams/1-pipeline.svg)
+The `0.3.0rc1` integration branch contains the progressive router and its CPU and GPU evidence.
+[Start here](submission/amd-lemonade/README.md) · [Architecture](submission/amd-lemonade/ARCHITECTURE.md)
+
+**0.3.0rc1 measured routing.** Progressive routing scores **83/97 (85.6%)** on the original regression suite with **1 false route**, **22/30 (73.3%)** on the frozen difficult suite, and **28/33 (84.8%)** on the independent semantic suite (29/33 with the Lemonade model gate). Out-of-scope recognition is 17/17 and typo-heavy recognition is 18/18 across the two evaluation suites. Ambiguity recognition (5/17) is below its 90% target and is the main open gap. [Full evidence](submission/amd-lemonade/RESULTS.md)
 
 ---
 
@@ -56,22 +59,12 @@ model chooses none of it.
 
 ## How it works
 
-[![routing](docs/diagrams/png/2-routing-decision.png)](docs/diagrams/2-routing-decision.svg)
-
-1. **Safety rules first.** Regular expressions from every pack, run on the raw text: crisis → 988, emergencies → 911,
-   phone/tech-support scams, plus any rules a pack adds. They are never routed and never model-dependent.
-2. **Normalize.** Fix typos only toward words the library knows; protect paths, IPs and URLs.
-3. **Index (no model).** Synonyms, word stems and IDF-weighted pattern matching. Two extra guards:
-   - a **core-concept gate**: a branch can only win if its defining words are in the message;
-   - **near-miss decoys**: look-alikes such as a woodworking *router*, a ship's *port* or your *Gmail* password,
-     which pull the message toward "not in library".
-4. **Router.** A clear winner is decided by the index alone. Nothing plausible means *none*. Only the ambiguous
-   middle goes to the 1B model, which must answer with one of the offered ids, `none`, or `ask` (enforced by a JSON
-   schema). A final **scope check** refuses computer- or router-only branches when the message is about another
-   device ("the Wi-Fi password on my printer").
-5. **Handler.** `answer` gives fixed text with sources. `check` runs read-only commands, and rules turn their output
-   into a sentence. `action` shows a preview, asks for consent, runs, and verifies; it stops at the first failure.
-6. **Evidence log** (JSON lines). `cz evidence --last 5` shows it.
+1. Pack safety rules screen the original request.
+2. A phrase trie recognizes semantic symbols, bounded spelling alternatives, negation and typed addresses.
+3. Each symbol advances compatible paths. Competing readings stay available until scope, intent and parameters can be checked.
+4. Validated read-only ambiguity can reach a local Lemonade model. Explicit alternatives and parameter requests ask the user.
+5. A pack supplies fixed text, read-only checks or an action preview. The next reply must explicitly approve an action before execution and verification.
+6. `cz trace` displays the routing decision without executing a bucket. `cz evidence --last 5` shows logged turns.
 
 [![packs](docs/diagrams/png/3-packs-and-execution-boundary.png)](docs/diagrams/3-packs-and-execution-boundary.svg)
 
@@ -79,10 +72,13 @@ model chooses none of it.
 interpreters and launchers are refused everywhere. Read-only checks may only use read-only programs and
 sub-commands, and state-changing forms are allowed only in consented actions. The allowlist is checked when a pack
 loads and again by the runner, which uses no shell, closes stdin, and runs with a minimal environment and a
-timeout. User-supplied values are typed and validated: public hosts only, ports 1–65535, and chained values may not
-start with `-`.
+timeout. Host slots reject private IP literals and recognizable local suffixes. Ports must be within 1–65535 and
+chained arguments must match the expected value shape.
 
-## Results: honest numbers
+## Historical weighted router results
+
+The table below predates progressive routing. The release comparison includes the frozen difficult suite, the original
+regression suite, and an independent semantic evaluation set. [Release results](submission/amd-lemonade/RESULTS.md)
 
 Every number below comes from a **held-out set**: messages written by a different LLM agent and labelled
 independently by two more, keeping only the messages both labellers agreed on. Each set was **scored exactly once,
@@ -122,8 +118,9 @@ adversarial messages, which led to the device-scope rule.
 
 ```bash
 git clone https://github.com/TheRealBrofessor/cortexzero-engine.git && cd cortexzero-engine
-pip install -e .                 # Python ≥ 3.10; the only dependency is PyYAML (use -e: packs are read from the checkout)
+pip install -e .                 # Python ≥ 3.10, PyYAML
 cz pack list                     # installed packs, version, review status
+cz trace "change my computer DNS to 9.9.9.9"
 cz ask "is my firewall on"
 cz repl                          # conversation; hints appear as you type, Tab takes one
 cz evidence --last 5             # what ran and why
@@ -132,11 +129,15 @@ cz evidence --last 5             # what ran and why
 Without installing: `./cz ask "..."`. The engine runs commands on **Linux** (NetworkManager/systemd for the
 home-network pack). Answers-only packs work anywhere.
 
-### Get the router model (optional, recommended)
+### Optional router model
 
-Index-only mode works with no model at all. For the best accuracy, add one of the two **fine-tuned 1B routers**
-published in [Release v0.1.0](https://github.com/TheRealBrofessor/cortexzero-engine/releases/tag/v0.1.0). Both
-need [Ollama](https://ollama.com).
+The CLI defaults to deterministic routing. To reproduce the release measurements, use the pinned Gemma 3 1B model through Lemonade. [Lemonade setup](submission/amd-lemonade/LEMONADE.md)
+
+```bash
+cz trace --backend lemonade --model user.CortexZero-Gemma "change my computer DNS to 9.9.9.9"
+```
+
+The older model downloader installs either fine-tuned router into Ollama. The accuracy below reflects the historical weighted benchmark. [Release v0.1.0](https://github.com/TheRealBrofessor/cortexzero-engine/releases/tag/v0.1.0)
 
 | | router | held-out v4 | download | license |
 |---|---|---|---|---|
@@ -175,7 +176,7 @@ and cached excerpt is appended after the pack's own text. Off by default; the of
 A pack is a folder of YAML files: `pack.yaml` (metadata, synonyms, safety rules), `branches/*.yaml`,
 `near-misses.yaml` and `cases/`. `cz pack new NAME` scaffolds one; `cz pack validate` checks the schema and lints
 routing (dead core words, patterns that don't route to their own branch, decoys that collide with real patterns).
-`cz compile` precompiles packs into one JSON file for fast startup.
+`cz compile` caches the weighted suggestion index. The engine reads routing semantics, safety rules and bucket definitions from YAML.
 
 | pack | status | what's inside |
 |---|---|---|

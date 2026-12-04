@@ -1,0 +1,16 @@
+2026-12-04 00:48:43.459 [Info] (LlamaCpp) Using LlamaCpp Backend: vulkan
+2026-12-04 00:48:45.716 [Info] (Process) 0.00.243.321 I llama_prepare_model_devices: using device Vulkan0 (AMD Radeon 860M Graphics (RADV GFX1152)) (0000:63:00.0) - 15492 MiB free
+2026-12-04 00:48:45.901 [Info] (Process) 0.00.429.403 I load_tensors: offloading output layer to GPU
+2026-12-04 00:48:45.901 [Info] (Process) 0.00.429.408 I load_tensors: offloading 25 repeating layers to GPU
+2026-12-04 00:48:45.901 [Info] (Process) 0.00.429.409 I load_tensors: offloaded 27/27 layers to GPU
+2026-12-04 00:48:45.901 [Info] (Process) 0.00.429.416 I load_tensors:      Vulkan0 model buffer size =   762.49 MiB
+2026-12-04 00:48:46.003 [Info] (Process) 0.00.531.264 I llama_kv_cache:    Vulkan0 KV buffer size =   128.00 MiB
+2026-12-04 00:48:46.004 [Info] (Process) 0.00.532.730 I llama_kv_cache:    Vulkan0 KV buffer size =    22.00 MiB
+2026-12-04 00:48:46.013 [Info] (Process) 0.00.541.282 I sched_reserve:    Vulkan0 compute buffer size =    84.77 MiB
+2026-12-04 00:48:46.013 [Info] (Process) 0.00.541.338 I cmn          init: llama threadpool init, n_threads = 8
+2026-12-04 00:48:49.148 [Info] (Process) 0.03.676.600 I srv    load_model: initializing, n_slots = 1, n_ctx_slot = 32768, kv_unified = 'false'
+2026-12-04 00:48:49.192 [Info] (Router) Model loaded successfully. Total loaded: 1
+2026-12-04 00:48:49.269 [Info] (Process) 0.03.797.192 I slot   operator(): id  0 | task 0 | new prompt, n_ctx_slot = 32768, n_keep = 0, task.n_tokens = 145
+2026-12-04 00:48:49.970 [Info] (Process) 0.04.497.825 I slot   operator(): id  0 | task 15 | new prompt, n_ctx_slot = 32768, n_keep = 0, task.n_tokens = 141
+2026-12-04 00:48:50.212 [Info] (Process) 0.04.739.940 I slot   operator(): id  0 | task 28 | new prompt, n_ctx_slot = 32768, n_keep = 0, task.n_tokens = 141
+2026-12-04 00:48:50.466 [Info] (Process) 0.04.993.982 I slot   operator(): id  0 | task 42 | new prompt, n_ctx_slot = 32768, n_keep = 0, task.n_tokens = 144

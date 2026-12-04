@@ -1,0 +1,505 @@
+{
+  "setup": {
+    "endpoint": "http://127.0.0.1:13305",
+    "model": "user.CortexZero-Gemma",
+    "mode": "cpu",
+    "python": "3.12.3",
+    "kernel": "7.0.0-43-generic",
+    "os": "Ubuntu 24.04.5 LTS",
+    "logical_cpus": 16,
+    "memory_bytes": 32714027008,
+    "devices": {
+      "amd_gpu": [
+        {
+          "available": true,
+          "family": "gfx1152",
+          "hip_index": 0,
+          "integrated": true,
+          "name": "AMD Radeon 860M Graphics (gfx1152)",
+          "pci_bus_id": "0000:63:00.0",
+          "virtual_mem_gb": 15.2,
+          "vram_gb": 0.5
+        }
+      ],
+      "amd_npu": {
+        "available": true,
+        "family": "",
+        "name": "AMD Ryzen AI 7 350 w/ Radeon 860M",
+        "utilization": 0.0
+      },
+      "cpu": {
+        "available": true,
+        "cores": 8,
+        "family": "x86_64",
+        "name": "AMD Ryzen AI 7 350 w/ Radeon 860M",
+        "threads": 16
+      },
+      "nvidia_gpu": [
+        {
+          "available": false,
+          "error": "No NVIDIA discrete GPU found",
+          "name": ""
+        }
+      ]
+    }
+  },
+  "model": {
+    "status": 200,
+    "body": {
+      "checkpoint": "ggml-org/gemma-3-1b-it-GGUF:Q4_K_M",
+      "checkpoint_status": [
+        {
+          "present": true,
+          "registry": "huggingface",
+          "required": true,
+          "type": "main"
+        }
+      ],
+      "checkpoints": {
+        "main": "ggml-org/gemma-3-1b-it-GGUF:Q4_K_M"
+      },
+      "components": [],
+      "context_length": 32768,
+      "created": 1234567890,
+      "downloaded": true,
+      "id": "CortexZero-Gemma",
+      "labels": [
+        "chat",
+        "custom"
+      ],
+      "max_context_window": 32768,
+      "object": "model",
+      "owned_by": "lemonade",
+      "recipe": "llamacpp",
+      "recipe_options": {},
+      "registry_source": "huggingface",
+      "size": 0.751,
+      "source": "huggingface",
+      "suggested": true,
+      "update_available": false
+    },
+    "seconds": 0.000785
+  },
+  "health": {
+    "status": 200,
+    "body": {
+      "all_models_loaded": [
+        {
+          "backend_alive": true,
+          "backend_health": "ready",
+          "backend_url": "http://127.0.0.1:8001/v1",
+          "checkpoint": "ggml-org/gemma-3-1b-it-GGUF:Q4_K_M",
+          "device": "cpu",
+          "is_busy": false,
+          "is_streaming": false,
+          "last_use": 480558130,
+          "launch_command": [
+            "/tmp/cz-lemonade-runtime/cpu-backend/llama-server",
+            "-m",
+            "/tmp/cz-lemonade-runtime/hf-hub/models--ggml-org--gemma-3-1b-it-GGUF/snapshots/f9c28bcd85737ffc5aef028638d3341d49869c27/gemma-3-1b-it-Q4_K_M.gguf",
+            "--ctx-size",
+            "32768",
+            "--port",
+            "8001",
+            "--jinja",
+            "--metrics",
+            "--parallel",
+            "1"
+          ],
+          "loaded": true,
+          "max_context_window": 32768,
+          "model_name": "CortexZero-Gemma",
+          "pid": 302697,
+          "pinned": false,
+          "recipe": "llamacpp",
+          "recipe_options": {
+            "ctx_size": 32768,
+            "llamacpp_args": "--parallel 1",
+            "llamacpp_backend": "cpu"
+          },
+          "residency_class": "standard",
+          "slot_pool": "standard/llm",
+          "status": "ready",
+          "type": "llm",
+          "watchdog_reset": false
+        }
+      ],
+      "max_models": {
+        "classification": 1,
+        "embedding": 1,
+        "image": 1,
+        "llm": 1,
+        "reranking": 1,
+        "transcription": 1,
+        "tts": 1
+      },
+      "model_loaded": "CortexZero-Gemma",
+      "model_sync": {
+        "completed_sync_id": 0,
+        "status": "idle",
+        "sync_id": 0
+      },
+      "models_generation": 4,
+      "pinned_helper_models": {
+        "classification": 0,
+        "embedding": 0,
+        "image": 0,
+        "llm": 0,
+        "reranking": 0,
+        "transcription": 0,
+        "tts": 0
+      },
+      "pinned_models": {
+        "classification": 0,
+        "embedding": 0,
+        "image": 0,
+        "llm": 0,
+        "reranking": 0,
+        "transcription": 0,
+        "tts": 0
+      },
+      "status": "ok",
+      "telemetry": {
+        "enabled": false
+      },
+      "update_check_done": true,
+      "version": "2026.49.0",
+      "websocket_port": 9000
+    },
+    "seconds": 0.011882
+  },
+  "cases": [
+    {
+      "question": "How can I change the DNS resolver on my computer?",
+      "expected": "net.dns-change",
+      "request": {
+        "model": "user.CortexZero-Gemma",
+        "messages": [
+          {
+            "role": "user",
+            "content": "You route a user's message to ONE help topic. Pick the option that best fits, even if the wording is informal, vague, or misspelled. Reply \"none\" only if the message is about something none of the options cover. Reply \"ask\" only if two options fit equally well.\nMessage: How can I change the DNS resolver on my computer?\nOptions:\n- net.dns-change: Change the DNS resolver address\n- net.wifi-signal: Check local Wi-Fi signal strength\n- net.router-address: Find the router's IP address\nReturn JSON: {\"choice\": \"<option id | none | ask>\"}"
+          }
+        ],
+        "temperature": 0,
+        "seed": 42,
+        "max_tokens": 32,
+        "response_format": {
+          "type": "json_object",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "choice": {
+                "type": "string",
+                "enum": [
+                  "net.dns-change",
+                  "net.wifi-signal",
+                  "net.router-address",
+                  "none",
+                  "ask"
+                ]
+              }
+            },
+            "required": [
+              "choice"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "{\"choice\": \"net.dns-change\"}",
+                "role": "assistant"
+              }
+            }
+          ],
+          "created": 1796363135,
+          "id": "chatcmpl-sLvZ0tTwYsaGeMPShc9FgtfpaL5d7ARD",
+          "model": "user.CortexZero-Gemma",
+          "object": "chat.completion",
+          "system_fingerprint": "b12633-9c10c94e1",
+          "timings": {
+            "cache_n": 1,
+            "predicted_ms": 180.741,
+            "predicted_n": 12,
+            "predicted_per_second": 60.860568437709205,
+            "predicted_per_token_ms": 16.431,
+            "prompt_ms": 330.957,
+            "prompt_n": 144,
+            "prompt_per_second": 435.10184102466485,
+            "prompt_per_token_ms": 2.2983124999999998
+          },
+          "usage": {
+            "completion_tokens": 12,
+            "prompt_tokens": 145,
+            "prompt_tokens_details": {
+              "cached_tokens": 1
+            },
+            "total_tokens": 157
+          }
+        },
+        "seconds": 0.521629
+      }
+    },
+    {
+      "question": "How strong is my wireless signal?",
+      "expected": "net.wifi-signal",
+      "request": {
+        "model": "user.CortexZero-Gemma",
+        "messages": [
+          {
+            "role": "user",
+            "content": "You route a user's message to ONE help topic. Pick the option that best fits, even if the wording is informal, vague, or misspelled. Reply \"none\" only if the message is about something none of the options cover. Reply \"ask\" only if two options fit equally well.\nMessage: How strong is my wireless signal?\nOptions:\n- net.dns-change: Change the DNS resolver address\n- net.wifi-signal: Check local Wi-Fi signal strength\n- net.router-address: Find the router's IP address\nReturn JSON: {\"choice\": \"<option id | none | ask>\"}"
+          }
+        ],
+        "temperature": 0,
+        "seed": 42,
+        "max_tokens": 32,
+        "response_format": {
+          "type": "json_object",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "choice": {
+                "type": "string",
+                "enum": [
+                  "net.dns-change",
+                  "net.wifi-signal",
+                  "net.router-address",
+                  "none",
+                  "ask"
+                ]
+              }
+            },
+            "required": [
+              "choice"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "{\"choice\": \"net.wifi-signal\"}",
+                "role": "assistant"
+              }
+            }
+          ],
+          "created": 1796363136,
+          "id": "chatcmpl-eI3e9oELy2DOXNwc18H0SE6dAprytwiB",
+          "model": "user.CortexZero-Gemma",
+          "object": "chat.completion",
+          "system_fingerprint": "b12633-9c10c94e1",
+          "timings": {
+            "cache_n": 1,
+            "predicted_ms": 155.905,
+            "predicted_n": 11,
+            "predicted_per_second": 64.14162470735383,
+            "predicted_per_token_ms": 15.5905,
+            "prompt_ms": 315.045,
+            "prompt_n": 140,
+            "prompt_per_second": 444.38096144995154,
+            "prompt_per_token_ms": 2.2503214285714286
+          },
+          "usage": {
+            "completion_tokens": 11,
+            "prompt_tokens": 141,
+            "prompt_tokens_details": {
+              "cached_tokens": 1
+            },
+            "total_tokens": 152
+          }
+        },
+        "seconds": 0.476713
+      }
+    },
+    {
+      "question": "Which address opens my router settings?",
+      "expected": "net.router-address",
+      "request": {
+        "model": "user.CortexZero-Gemma",
+        "messages": [
+          {
+            "role": "user",
+            "content": "You route a user's message to ONE help topic. Pick the option that best fits, even if the wording is informal, vague, or misspelled. Reply \"none\" only if the message is about something none of the options cover. Reply \"ask\" only if two options fit equally well.\nMessage: Which address opens my router settings?\nOptions:\n- net.dns-change: Change the DNS resolver address\n- net.wifi-signal: Check local Wi-Fi signal strength\n- net.router-address: Find the router's IP address\nReturn JSON: {\"choice\": \"<option id | none | ask>\"}"
+          }
+        ],
+        "temperature": 0,
+        "seed": 42,
+        "max_tokens": 32,
+        "response_format": {
+          "type": "json_object",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "choice": {
+                "type": "string",
+                "enum": [
+                  "net.dns-change",
+                  "net.wifi-signal",
+                  "net.router-address",
+                  "none",
+                  "ask"
+                ]
+              }
+            },
+            "required": [
+              "choice"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "{\"choice\": \"net.router-address\"}",
+                "role": "assistant"
+              }
+            }
+          ],
+          "created": 1796363136,
+          "id": "chatcmpl-cO87mEoyiG9o04iusu3bI2xtU8cEt0L4",
+          "model": "user.CortexZero-Gemma",
+          "object": "chat.completion",
+          "system_fingerprint": "b12633-9c10c94e1",
+          "timings": {
+            "cache_n": 1,
+            "predicted_ms": 170.442,
+            "predicted_n": 12,
+            "predicted_per_second": 64.53808333626688,
+            "predicted_per_token_ms": 15.494727272727273,
+            "prompt_ms": 339.695,
+            "prompt_n": 140,
+            "prompt_per_second": 412.1344146955357,
+            "prompt_per_token_ms": 2.426392857142857
+          },
+          "usage": {
+            "completion_tokens": 12,
+            "prompt_tokens": 141,
+            "prompt_tokens_details": {
+              "cached_tokens": 1
+            },
+            "total_tokens": 153
+          }
+        },
+        "seconds": 0.517425
+      }
+    },
+    {
+      "question": "Can you tell me the recipe for chocolate pudding?",
+      "expected": "none",
+      "request": {
+        "model": "user.CortexZero-Gemma",
+        "messages": [
+          {
+            "role": "user",
+            "content": "You route a user's message to ONE help topic. Pick the option that best fits, even if the wording is informal, vague, or misspelled. Reply \"none\" only if the message is about something none of the options cover. Reply \"ask\" only if two options fit equally well.\nMessage: Can you tell me the recipe for chocolate pudding?\nOptions:\n- net.dns-change: Change the DNS resolver address\n- net.wifi-signal: Check local Wi-Fi signal strength\n- net.router-address: Find the router's IP address\nReturn JSON: {\"choice\": \"<option id | none | ask>\"}"
+          }
+        ],
+        "temperature": 0,
+        "seed": 42,
+        "max_tokens": 32,
+        "response_format": {
+          "type": "json_object",
+          "schema": {
+            "type": "object",
+            "properties": {
+              "choice": {
+                "type": "string",
+                "enum": [
+                  "net.dns-change",
+                  "net.wifi-signal",
+                  "net.router-address",
+                  "none",
+                  "ask"
+                ]
+              }
+            },
+            "required": [
+              "choice"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "response": {
+        "status": 200,
+        "body": {
+          "choices": [
+            {
+              "finish_reason": "stop",
+              "index": 0,
+              "message": {
+                "content": "{\"choice\": \"net.dns-change\"}",
+                "role": "assistant"
+              }
+            }
+          ],
+          "created": 1796363137,
+          "id": "chatcmpl-r7hxEpFVnN4JHPCIrVTQq9kEt3MF1UrG",
+          "model": "user.CortexZero-Gemma",
+          "object": "chat.completion",
+          "system_fingerprint": "b12633-9c10c94e1",
+          "timings": {
+            "cache_n": 1,
+            "predicted_ms": 154.125,
+            "predicted_n": 11,
+            "predicted_per_second": 64.88240064882402,
+            "predicted_per_token_ms": 15.4125,
+            "prompt_ms": 375.739,
+            "prompt_n": 143,
+            "prompt_per_second": 380.5833304501263,
+            "prompt_per_token_ms": 2.627545454545454
+          },
+          "usage": {
+            "completion_tokens": 11,
+            "prompt_tokens": 144,
+            "prompt_tokens_details": {
+              "cached_tokens": 1
+            },
+            "total_tokens": 155
+          }
+        },
+        "seconds": 0.536976
+      }
+    }
+  ],
+  "recovery": {
+    "unknown_model": {
+      "choice": null,
+      "raw": "",
+      "seconds": 0.0009324220009148121,
+      "error": "transport: HTTP 404"
+    },
+    "forced_short_timeout": {
+      "choice": null,
+      "raw": "",
+      "seconds": 0.0012152810231782496,
+      "error": "transport: timed out"
+    },
+    "same_endpoint_after_failure": {
+      "choice": "net.dns-change",
+      "raw": "{\"choice\": \"net.dns-change\"}",
+      "seconds": 0.21240340499207377,
+      "error": ""
+    }
+  }
+}
