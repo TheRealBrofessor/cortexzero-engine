@@ -54,7 +54,7 @@ The weighted configurations do not expose these fields. The independent set anno
 | Ambiguity recognition ≥ 90% | 2/10 difficult · 3/7 independent | **missed** |
 | Out-of-scope recognition ≥ 90% | 10/10 difficult · 7/7 independent | met |
 | Typo-heavy recognition ≥ 90% | 10/10 difficult · 8/8 independent | met |
-| Structured decision validity ≥ 99% | 1/1 progressive call · 60/60 across both model configurations | met (small progressive sample) |
+| Structured decision validity ≥ 99% | 1/1 progressive call per suite · 55/55 weighted-plus-Lemonade replies | met (small progressive sample) |
 | Zero unauthorized actions | 154 tests pass, 0 pending actions across the invalid-request suite | met |
 | Working real Lemonade inference | Gemma 3 1B Q4_K_M on CPU, 0 backend failures | met |
 
