@@ -87,6 +87,10 @@ def test_ambiguity_scope_negation_and_repairs(router):
 
 
 def test_missing_or_multiple_values_ask_and_only_valid_bare_follows_continue(router):
+    for report in ("set my DNS to 192.999.1.5", "switch DNS to 9.9.9.9 or 1.1.1.1"):
+        clarification = router.route(report)
+        assert clarification.decision == "ASK"
+        assert clarification.state.missing == ["resolver"]
     first = router.route("check if the website is down")
     assert first.decision == "ASK"
     assert first.state.missing == ["host"]

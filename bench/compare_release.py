@@ -171,6 +171,7 @@ def main(argv=None) -> int:
     parser.add_argument("--checkpoint")
     parser.add_argument("--gguf-sha256")
     parser.add_argument("--parameter-count", type=int)
+    parser.add_argument("--revision", help="Git revision of the code under test")
     parser.add_argument("--server-pid", type=int)
     parser.add_argument("--url", default="http://127.0.0.1:13305")
     parser.add_argument("--timeout", type=float, default=60)
@@ -182,7 +183,7 @@ def main(argv=None) -> int:
     packs = load_packs([ROOT / "packs/home-network", ROOT / "packs/safety"])
     index = Index(packs)
     norm = Normalizer(index.vocabulary)
-    report = {"hardware": host_metadata(), "model": None, "suites": {}}
+    report = {"revision": args.revision, "hardware": host_metadata(), "model": None, "suites": {}}
     configs = {"weighted": (Router(index), "weighted"), "progressive": (SemanticRouter(packs), "semantic")}
     model = None
     if args.model:

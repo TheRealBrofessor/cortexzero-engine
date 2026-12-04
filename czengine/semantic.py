@@ -28,12 +28,19 @@ TOKEN = re.compile(
 JOINERS = {"and", "but", "then", "instead"}
 PUNCTUATION = {".", "?", "!", ";", ":", ",", "/"}
 BARRIERS = {".", "?", "!", ";", ",", "but"}
+IP_LIKE = re.compile(r"(?:\d+\.){3,}\d+|[\da-f:.]*:[\da-f:.]*:[\da-f:.]*", re.I)
 NEGATIONS = (
     "do not", "don't", "dont", "never", "not", "no", "without", "avoid", "cancel", "stop",
     "don't know", "dont know", "do not know", "not sure",
 )
 REFERENCE = re.compile(r"\b(?:it|that(?: one)?|those|them|same(?: one)?|this one|which one)\b")
 TARGET_PREFIX = re.compile(r"\b(?:on|for|in|at|of)\s+(?:(?:my|our|the|this|that|a|an)\s+)?$")
+ACTION_PREFACE = re.compile(
+    r"(?:please\s+)?(?:(?:can|could|would|will) you(?: please)?\s+|"
+    r"(?:i (?:ask|want|need|would like) you to|i'd like you to)\s+)?"
+)
+ACTION_CONDITION = re.compile(r"\b(?:after|before|until|unless|if|once|when|later|tomorrow|wait|instead of)\b")
+FRONTED_TOPIC_WORDS = {"on", "of", "in", "at", "for", "my", "our", "the", "this", "that", "a", "an", ","}
 WRAPPER_INTENTS = {"read", "show", "help", "check", "inspect", "test", "status", "diagnose", "explain"}
 QUESTION_WORDS = {"who", "what", "whats", "what's", "where", "when", "why", "which", "how"}
 MAX_TOKENS = 256
@@ -387,6 +394,25 @@ class SemanticRouter:
         allowed = next((values for tag, values in path.requirements if tag == role), frozenset())
         return [obs for obs in self._observations(cursor, role) if obs.symbol.value in allowed]
 
+    def _direct_action(self, path: Path, cursor: Cursor, words: list[Word], text: str) -> bool:
+        if ACTION_CONDITION.search(_fold(text)):
+            return False
+        topics = self._anchors(cursor, path, "entity") + self._observations(cursor, "target")
+        for request in self._anchors(cursor, path, "intent"):
+            prefix = [word.normalized for word in words[:request.start]]
+            if len(prefix) > 12:
+                continue
+            if not prefix or ACTION_PREFACE.fullmatch(" ".join(word for word in prefix if word != ",") + " "):
+                return True
+            fronted = {position for obs in topics if obs.end <= request.start and not obs.inherited
+                       for position in range(obs.start, obs.end)}
+            if fronted:
+                remaining = " ".join(word for pos, word in enumerate(prefix)
+                                     if pos not in fronted and word not in FRONTED_TOPIC_WORDS)
+                if not remaining or ACTION_PREFACE.fullmatch(remaining + " "):
+                    return True
+        return False
+
     @staticmethod
     def _target(cursor: Cursor, text: str, words: list[Word], branch: Branch,
                 at: dict[int, int], clauses: set[int]) -> tuple[str | None, bool]:
@@ -436,14 +462,26 @@ class SemanticRouter:
                     if kind == "port":
                         values.pop(name, None)
                         required.add(name)
+        resolver_path = "resolver" in required or any(role == "entity" and "dns" in names
+                                                      for role, names in path.requirements)
+        invalid_resolver = False
+        addresses = []
         for word in words:
+            value = word.normalized.rstrip(".,?!")
             try:
-                address = ipaddress.ip_address(word.normalized.rstrip(".,?!"))
+                address = ipaddress.ip_address(value)
             except ValueError:
+                invalid_resolver |= bool(resolver_path and IP_LIKE.fullmatch(value))
                 continue
-            values.setdefault("address", str(address))
-            if "resolver" in required or any(role == "entity" and "dns" in names for role, names in path.requirements):
-                values.setdefault("resolver", str(address))
+            addresses.append(str(address))
+        unique_addresses = list(dict.fromkeys(addresses))
+        if unique_addresses:
+            values["address"] = unique_addresses[0]
+        if resolver_path:
+            if invalid_resolver or len(unique_addresses) > 1:
+                required.add("resolver")
+            elif unique_addresses:
+                values["resolver"] = unique_addresses[0]
         if "port" in required and context and len(words) == 1 and words[0].normalized.isascii():
             number = words[0].normalized
             if number.isdigit() and len(number) <= 5 and 1 <= int(number) <= 65535:
@@ -493,6 +531,12 @@ class SemanticRouter:
                 status, reason = "partial", "required semantic roles are missing"
             elif active_clauses and not correlated_clauses:
                 status, reason = "partial", "required roles occur in separate clauses"
+            elif path.branch.kind == "action" and not self._direct_action(path, cursor, words, text):
+                status, reason = "partial", "an action requires a direct request to perform it"
+            elif path.branch.kind == "action" and not path.branch.slots and any(
+                obs.symbol in {Symbol("cue", "address"), Symbol("entity", "host")} for obs in scoped
+            ):
+                status, reason = "partial", "this local action does not accept a host or address"
             elif contextual and (context is None or not all(getattr(context, key.replace("-", "_"), None)
                                                              for key in contextual)):
                 status, reason = "partial", "required conversation context is missing"
@@ -675,7 +719,8 @@ class SemanticRouter:
         resumed = self._continue(words, context)
         if resumed:
             resolutions.append(resumed)
-        if any(obs.negative and obs.symbol.role == "intent" for cursor, _ in relevant for obs in cursor.observations):
+        if any(obs.negative and obs.symbol.role == "intent" or obs.symbol == Symbol("control", "negate")
+               for cursor, _ in relevant for obs in cursor.observations):
             resolutions = [replace(r, status="excluded", reason="a competing interpretation contains a negated operation")
                            if r.path.branch.kind == "action" and r.status == "complete" else r for r in resolutions]
         # Alternate segmentations may add evidence, but cannot erase an explicit incompatible target.
@@ -729,11 +774,13 @@ class SemanticRouter:
             state.evidence.append(chosen.reason)
             return self._route_result(state, start, "semantic", grounded, chosen)
         if len(complete) > 1:
-            # A linguistic model helps only with independently admissible interpretations
-            # of the same topical entity. Explicit alternatives and actions stay deterministic.
+            # Ask the model only about independently admissible read-only paths that
+            # share an entity or several paths grounded in the explicit question.
             entity_sets = [{obs.symbol.value for obs in self._anchors(best_cursor, r.path, "entity")} for r in complete]
+            same_domain = len({r.path.domain for r in complete}) == 1
+            focused_question = same_domain and all(r.focus for r in complete)
             if self.model is not None and len(complete) <= 3 and all(r.path.branch.kind != "action" for r in complete) \
-                    and set.intersection(*entity_sets):
+                    and (set.intersection(*entity_sets) or focused_question):
                 return self._model_route(state, start, best_cursor, complete)
             state.evidence.append("more than one semantic destination passed validation")
             return self._route_result(state, start, "ask", grounded)

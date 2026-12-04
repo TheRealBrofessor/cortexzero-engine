@@ -36,6 +36,16 @@ def make_engine(routing="semantic", model=None):
 
 @pytest.mark.parametrize("question", [
     "don't flush my dns cache",
+    "Never under any circumstances without asking me again flush the DNS cache",
+    "Do not, under any circumstances, reconnect my Wi-Fi.",
+    "What happens if I flush my laptop's DNS cache?",
+    "Before you flush the DNS cache on this laptop, wait for my call to finish.",
+    "Show how to reconnect the Wi-Fi without actually doing it.",
+    "My operator's note said reconnect the Wi-Fi on this machine. Do you know what that means?",
+    "Can you help me ask the IT desk to renew my IP on this Linux laptop?",
+    "Renew the DHCP lease for the guest virtual machine from this Linux desktop.",
+    "Print a note for my task board that says I should flush my router's DNS cache later.",
+    "flush DNS at 9.9.9.9",
     "flush DNS cache on my phone",
     "flush dns or change its resolver",
     "flush dns and restart wifi",
@@ -88,6 +98,39 @@ def test_explicit_confirmation_is_single_use_and_verifies():
     assert engine.ask("yes").outcome["status"] == "done"
     assert engine.ask("yes").outcome is None
     assert recorder.calls == [("action", ["resolvectl", "flush-caches"]), ("check", ["getent", "hosts", "example.com"])]
+
+
+@pytest.mark.parametrize("acknowledgement", ["ok", "yes?", "go ahead", "yes, what will happen?"])
+def test_acknowledgements_and_questions_cancel_pending_actions(acknowledgement):
+    engine, recorder = make_engine()
+    assert engine.ask("flush DNS").outcome["status"] == "needs_consent"
+    assert engine.ask(acknowledgement).route["decided_by"] != "consent"
+    assert engine.ask("yes").route["decided_by"] != "consent"
+    assert recorder.calls == []
+
+
+def test_renewal_requires_route_output_after_successful_commands():
+    engine, recorder = make_engine()
+    assert engine.ask("Please renew my IP").outcome["status"] == "needs_consent"
+    assert engine.ask("yes").outcome["status"] == "verify_failed"
+    assert recorder.calls[-1] == ("check", ["ip", "route", "show", "default"])
+
+
+def test_failed_pause_does_not_prevent_wifi_reenable(monkeypatch):
+    engine, recorder = make_engine()
+    record = recorder.run
+
+    def fail_first_wait(argv, timeout, mode):
+        result = record(argv, timeout, mode)
+        if argv == ["sleep", "2"]:
+            result.rc = 124
+        return result
+
+    monkeypatch.setattr(recorder, "run", fail_first_wait)
+    assert engine.ask("Could you reconnect my Wi-Fi?").outcome["status"] == "needs_consent"
+    result = engine.ask("yes").outcome
+    assert any(step["rc"] == 124 for step in result["steps"])
+    assert ("action", ["nmcli", "radio", "wifi", "on"]) in recorder.calls
 
 
 @pytest.mark.parametrize("question", [

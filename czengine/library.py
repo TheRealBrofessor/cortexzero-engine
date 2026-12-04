@@ -5,8 +5,8 @@ person (or drafted by an agent and then gated). The router only ever returns a b
 """
 from __future__ import annotations
 
-import re
 import math
+import re
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -47,6 +47,7 @@ class Step:
     max_lines: int = 40
     transform: str | None = None
     allow_fail: bool = False     # action steps: keep going if this one fails (default: stop at the first failure)
+    require_output: bool = False  # require non-blank evidence after extraction
 
 
 @dataclass
@@ -157,7 +158,7 @@ def _step(d: dict, where: str, mode: str = "check") -> Step:
         raise PackError(f"{where}: step {d['id']}: timeout must be greater than zero and at most 120 seconds")
     return Step(d["id"], list(argv), timeout, d.get("extract"), d.get("fmt"),
                 bool(d.get("first_only", False)), int(d.get("max_lines", 40)), d.get("transform"),
-                bool(d.get("allow_fail", False)))
+                bool(d.get("allow_fail", False)), bool(d.get("require_output", False)))
 
 
 def _core(raw, where: str) -> list[list[str]]:
@@ -289,6 +290,8 @@ def load_branch(path: Path, pack: str) -> Branch:
     if b.kind == "action":
         if b.risk < 1:
             raise PackError(f"{where}: an action changes state, risk must be >= 1")
+        if any("intent" not in path for path in b.semantic.get("paths", [])):
+            raise PackError(f"{where}: an action path requires an explicit intent")
         if not d.get("verify"):
             raise PackError(f"{where}: an action needs a verify step (a read-only check that it worked)")
         b.verify = _step(d["verify"], where, "check")

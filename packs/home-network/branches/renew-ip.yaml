@@ -30,6 +30,7 @@ steps:
   argv:
   - sleep
   - '2'
+  allow_fail: true
 - id: 'on'
   argv:
   - nmcli
@@ -49,6 +50,8 @@ verify:
   - show
   - default
   timeout: 5
+  extract: '^default via (\S+)'
+  require_output: true
 rules:
 - step: 'on'
   rc_nonzero: true

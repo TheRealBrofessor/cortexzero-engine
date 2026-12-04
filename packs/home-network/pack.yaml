@@ -162,7 +162,7 @@ semantic:
   fillers: [tell, please, the, i, my, our, your, me, it, this, a, an]
   lexicon:
     intent:
-      read: [what, whats, "what's", which, find, show, see, check, list, where, is, are, tell, display, lookup, identify, inspect, status]
+      read: [what, whats, "what's", which, find, show, see, check, list, where, is, are, tell, display, lookup, identify, inspect, status, how do i, how can i, could you show, can you check]
       change: [change, changing, changed, switch, switching, set, set up, configure, replace, update, use, make, create, enable, put, choose]
       clear: [flush, flushing, clear, clearing, purge, clear out]
       reset: [reset, resetting]
@@ -203,7 +203,8 @@ semantic:
       dns-cache: [cache, cached, dns cache, stale records, old pages, old one]
       dns-provider: [cloudflare, opendns, quad9, google dns, faster dns, dns numbers, public resolver]
       public-address: [public, public ip, public ip address, external, external ip, outside, internet ip, external address, support asked, internet see]
-      address-request: [address, ip address, settings page, router settings, router page, router login page, admin page, log into, get into, default gateway]
+      address-request: [address, ip address, settings page, router page, router login page, admin page, log into, log in to, get into, default gateway]
+      router-endpoint: [router address, router ip, modem address, gateway address, default gateway, router settings page, router login page, router admin page]
       local-address: [local, lan, local address, lan address, network address]
       lease-trouble: [dhcp, dhcp lease, ip conflict, failed to obtain, same ip, no valid ip, no ip, lease expired, cant get an address, can't get an address]
       available: [status, "on", enabled, active, connected, running, up, working, shows connected, says connected]
@@ -215,7 +216,7 @@ semantic:
       wifi-credential: [wifi, wi-fi, wi fi, wireless, wlan, wifi password, wireless key, network key]
       guest-network: [guest wifi, guest network, separate, visitors, babysitter, customers, guests, wifi for]
       wifi-device: [on my network, on our network, on my wifi, on our wifi, connected devices, devices connected, who, how many, stealing, leeching, neighbor, neighbours, neighbors, unknown device, strange device, device on the network, dont recognize, "don't recognize"]
-      link: [link, wired connection, network cable, negotiated, 100 mbps, plugged in, socket, wall jack, not working, doesn't work, doesnt work, wired doesnt, wired doesn't, cable, slow, working, bad, broken]
+      link: [link, negotiated speed, link state, 100 mbps, plugged in, socket, wall jack, not working, doesn't work, doesnt work, wired doesnt, wired doesn't, slow, working, bad, broken]
       offline: [no internet, no connection, nothing loads, not working, isnt working, "isn't working", doesn't work, doesnt work, stopped working, went out, "can't get online", cant get online, down, can't browse, cant browse, no access, cut off, all sites, nothing opens, pages just spin, nothing works, connected but, completely offline, no net, internet dies, losing the internet, home wifi doesnt, home wifi doesn't, no sites load]
       site-outage: [is down, down, not loading, wont load, "won't load", only one, cant be reached, "can't be reached", connection refused, timed out, check if a site, wont open, "won't open", others do, others work, cant open, "can't open", working, reachable, is up, is this site]
       cert-warning: [valid, expired, expiring, expiration, not secure, not private, privacy error, certificate error, certificate warning, security warning, padlock, error]
@@ -233,7 +234,7 @@ semantic:
     target:
       computer: [computer, desktop, laptop, notebook, pc, macbook, linux, ubuntu, fedora, windows, this machine, this device, networkmanager, localhost, my workstation, workstation]
       router: [router, modem, gateway, internet box, wifi box, home gateway]
-      other: [phone, smartphone, iphone, android, ipad, tablet, console, xbox, playstation, ps5, smart tv, tv, camera, echo, alexa, firestick, chromecast, thermostat, smartwatch, washing machine, refrigerator, fridge, smart fridge, garage door, car, drone, doorbell, smart bulb, smart bulbs, smart plug, nest thermostat, steam deck, apple watch, fitbit, samsung phone]
+      other: [phone, smartphone, iphone, android, ipad, tablet, console, xbox, playstation, ps5, smart tv, tv, camera, echo, alexa, firestick, chromecast, thermostat, smartwatch, washing machine, refrigerator, fridge, smart fridge, garage door, car, drone, doorbell, smart bulb, smart bulbs, smart plug, nest thermostat, steam deck, apple watch, fitbit, samsung phone, virtual machine, guest virtual machine, remote computer, remote machine, remote host, guest os, container]
       printer: [printer, printers, photocopier]
       network: [home network, whole network, whole house, local network]
     outside:

@@ -16,7 +16,7 @@ from czengine.library import Pack, load_packs
 from czengine.normalize import Normalized, Normalizer
 from czengine.router import Route, Router
 
-REPLY_YES = re.compile(r"^\s*(y|yes|yeah|yep|do it|go|go ahead|ok|okay|sure|run it)\s*[.!]*\s*$", re.I)
+REPLY_YES = re.compile(r"\s*yes[.!]?\s*", re.I)
 
 
 @dataclass
@@ -121,7 +121,7 @@ class Engine:
             self.semantic_context = None
             return self._log(Turn(question, question, {}, {"decided_by": "safety", "rule": rule.id},
                                   None, "⚠ safety", rule.response.strip(), time.monotonic() - t0))
-        if pending and REPLY_YES.match(question):
+        if pending and REPLY_YES.fullmatch(question):
             bid, orig, parameters = pending
             out = self.handlers.handle(self.by_id[bid], orig, consent=True, parameters=parameters)
             return self._finish(question, self.normalize(question), {"decided_by": "consent", "branch_id": bid},

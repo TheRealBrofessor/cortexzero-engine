@@ -8,8 +8,11 @@ __pycache__/
 # private work-session files (not part of the project)
 MISSION.md
 HANDOFF.md
+!.cortex-mission/HANDOFF.md
 bin/
 .venv/
+build/
+dist/
 runpod/*.log
 
 # safety-critical draft packs: held back until reviewed by a qualified person

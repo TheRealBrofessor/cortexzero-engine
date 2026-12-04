@@ -153,7 +153,9 @@ class Handlers:
         if argv is None:
             return StepResult(step.id, step.argv, 2, "", "skipped: an input value was missing or unsafe", 0.0)
         r: RawResult = self.runner.run(argv, step.timeout, mode)
-        return StepResult(step.id, argv, r.rc, postprocess(step, r.out), r.out, r.seconds)
+        out = postprocess(step, r.out)
+        rc = 1 if r.rc == 0 and step.require_output and not out else r.rc
+        return StepResult(step.id, argv, rc, out, r.out, r.seconds)
 
     def handle(self, branch: Branch, text: str, consent: bool = False, *, parameters: dict | None = None) -> Outcome:
         if branch.kind == "answer":
