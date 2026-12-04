@@ -47,11 +47,13 @@ class MemorySampler:
             return 0
         rss = next((int(line.split()[1]) for line in stat.splitlines() if line.startswith("VmRSS:")), 0) * 1024
         if descendants:
-            try:
-                children = Path(f"/proc/{pid}/task/{pid}/children").read_text().split()
-            except OSError:
-                children = []
-            rss += sum(MemorySampler._rss(int(child), True) for child in children)
+            children = set()
+            for child_list in Path(f"/proc/{pid}/task").glob("*/children"):
+                try:
+                    children.update(map(int, child_list.read_text().split()))
+                except OSError:
+                    continue
+            rss += sum(MemorySampler._rss(child, True) for child in children)
         return rss
 
     def sample(self):
