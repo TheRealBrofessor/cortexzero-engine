@@ -1,0 +1,87 @@
+{
+  "format": "cortexzero.document-review.v1",
+  "status": "needs_review",
+  "source": "router-note.png",
+  "sha256": "4f445530decd62bb2b3f3a990fda9382bb30f33c5c810585b20b0d2a827ed322",
+  "size_bytes": 5446,
+  "extractor": "tesseract-eng-tsv/v1",
+  "spans": [
+    {
+      "text": "Router",
+      "line": null,
+      "page": 1,
+      "bbox": [
+        88,
+        97,
+        231,
+        131
+      ]
+    },
+    {
+      "text": "status",
+      "line": null,
+      "page": 1,
+      "bbox": [
+        245,
+        99,
+        378,
+        131
+      ]
+    },
+    {
+      "text": "Record",
+      "line": null,
+      "page": 1,
+      "bbox": [
+        87,
+        180,
+        195,
+        207
+      ]
+    },
+    {
+      "text": "the",
+      "line": null,
+      "page": 1,
+      "bbox": [
+        207,
+        180,
+        254,
+        207
+      ]
+    },
+    {
+      "text": "current",
+      "line": null,
+      "page": 1,
+      "bbox": [
+        267,
+        183,
+        374,
+        207
+      ]
+    },
+    {
+      "text": "DNS",
+      "line": null,
+      "page": 1,
+      "bbox": [
+        388,
+        180,
+        457,
+        207
+      ]
+    },
+    {
+      "text": "resolver.",
+      "line": null,
+      "page": 1,
+      "bbox": [
+        471,
+        180,
+        601,
+        207
+      ]
+    }
+  ]
+}

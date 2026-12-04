@@ -1,10 +1,12 @@
 import hashlib
 import json
+import struct
+import subprocess
 from concurrent.futures import ThreadPoolExecutor
 
 import pytest
 
-from czengine.ingest import EvidenceSpan, ingest_text, write_review
+from czengine.ingest import EvidenceSpan, TesseractExtractor, ingest_text, write_review
 
 
 def test_utf8_review_uses_source_bytes_and_physical_lines(tmp_path):
@@ -93,3 +95,51 @@ def test_empty_or_whitespace_document_has_no_evidence(tmp_path):
     source = tmp_path / "empty.txt"
     source.write_text("\n \t\r\n", encoding="utf-8")
     assert ingest_text(source).spans == ()
+
+
+def png_header(width=640, height=480):
+    return b"\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR" + struct.pack(">II", width, height) + b"\0" * 9
+
+
+def test_tesseract_uses_local_png_payload_and_retains_word_locations(tmp_path, monkeypatch):
+    def run(argv, *, input, stdout, stderr, check, timeout, env):
+        assert argv[:3] == ["tesseract", "stdin", "stdout"]
+        assert argv[-2:] == ["--tessdata-dir", "/opt/ocr-data"]
+        assert input == png_header() and check and timeout == 10
+        assert stderr == subprocess.DEVNULL and env["OMP_THREAD_LIMIT"] == "1"
+        stdout.write(b"level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\t"
+                     b"left\ttop\twidth\theight\tconf\ttext\n"
+                     b"4\t1\t1\t1\t1\t0\t10\t20\t50\t30\t-1\t\n"
+                     b"5\t1\t1\t1\t1\t1\t10\t20\t50\t30\t92.1\tStatus\n")
+
+    monkeypatch.setattr(subprocess, "run", run)
+    source = tmp_path / "manual.png"
+    source.write_bytes(png_header())
+    review = ingest_text(source, adapter=TesseractExtractor(tessdata_dir="/opt/ocr-data"))
+
+    assert review.extractor == "tesseract-eng-tsv/v1"
+    assert review.spans == (EvidenceSpan("Status", page=1, bbox=(10, 20, 60, 50)),)
+
+
+def test_tesseract_limits_bytes_and_pixels_before_launch(monkeypatch):
+    def run(*args, **kwargs):
+        pytest.fail("unsupported input launched OCR")
+
+    monkeypatch.setattr(subprocess, "run", run)
+    adapter = TesseractExtractor()
+    with pytest.raises(ValueError, match="PNG image"):
+        tuple(adapter.extract(b"%PDF-1.6"))
+    with pytest.raises(ValueError, match="pixel limit"):
+        tuple(adapter.extract(png_header(40_000, 40_000)))
+    monkeypatch.setattr("czengine.ingest.MAX_SOURCE_BYTES", 32)
+    with pytest.raises(ValueError, match="byte or pixel limit"):
+        tuple(adapter.extract(png_header()))
+
+
+def test_tesseract_fails_closed_on_timeout(monkeypatch):
+    def run(argv, **kwargs):
+        raise subprocess.TimeoutExpired(argv, 0.1)
+
+    monkeypatch.setattr(subprocess, "run", run)
+    with pytest.raises(ValueError, match="timed out"):
+        tuple(TesseractExtractor(timeout=0.1).extract(png_header()))

@@ -1,5 +1,7 @@
 # CortexZero engine — architecture
 
+This document records the historical weighted router. The default CLI uses the progressive semantic engine. [Progressive architecture](../submission/amd-lemonade/ARCHITECTURE.md)
+
 **More capability. Same model.** A 1B model only *routes* a message to a branch id; everything else is
 deterministic code and data written (and reviewed) by people.
 

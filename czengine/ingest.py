@@ -6,15 +6,19 @@ import io
 import json
 import math
 import os
+import subprocess
 import tempfile
 from collections.abc import Iterable
 from dataclasses import asdict, dataclass
 from pathlib import Path
-from typing import Protocol
+from typing import ClassVar, Protocol
 
 MAX_SOURCE_BYTES = 8 * 1024 * 1024
 MAX_SPANS = 50_000
 REVIEW_SUFFIX = ".review.json"
+MAX_OCR_PIXELS = 16_000_000
+_PNG = b"\x89PNG\r\n\x1a\n\x00\x00\x00\rIHDR"
+_TSV_HEADER = "level\tpage_num\tblock_num\tpar_num\tline_num\tword_num\tleft\ttop\twidth\theight\tconf\ttext"
 
 
 @dataclass(frozen=True)
@@ -46,6 +50,58 @@ class DocumentExtractor(Protocol):
     name: str
 
     def extract(self, payload: bytes) -> Iterable[EvidenceSpan]: ...
+
+
+@dataclass(frozen=True)
+class TesseractExtractor:
+    """Optional local English PNG OCR with word bounding boxes in image pixels."""
+
+    name: ClassVar[str] = "tesseract-eng-tsv/v1"
+    executable: str | Path = "tesseract"
+    tessdata_dir: str | Path | None = None
+    timeout: float = 10.0
+
+    def extract(self, payload: bytes) -> Iterable[EvidenceSpan]:
+        if len(payload) < 33 or not payload.startswith(_PNG):
+            raise ValueError("Tesseract ingestion requires a PNG image")
+        width = int.from_bytes(payload[16:20], "big")
+        height = int.from_bytes(payload[20:24], "big")
+        if len(payload) > MAX_SOURCE_BYTES or not 0 < width * height <= MAX_OCR_PIXELS:
+            raise ValueError("OCR input exceeds the byte or pixel limit")
+
+        argv = [str(self.executable), "stdin", "stdout", "-l", "eng", "--oem", "1", "-c", "tessedit_create_tsv=1"]
+        if self.tessdata_dir is not None:
+            argv.extend(["--tessdata-dir", os.fspath(self.tessdata_dir)])
+        if not math.isfinite(self.timeout) or self.timeout <= 0:
+            raise ValueError("OCR timeout must be finite and positive")
+        with tempfile.TemporaryFile() as output:
+            try:
+                subprocess.run(argv, input=payload, stdout=output, stderr=subprocess.DEVNULL, check=True,
+                               timeout=self.timeout, env={**os.environ, "OMP_THREAD_LIMIT": "1"})
+            except subprocess.TimeoutExpired as exc:
+                raise ValueError("Tesseract OCR timed out") from exc
+            except subprocess.CalledProcessError as exc:
+                raise ValueError(f"Tesseract OCR failed with exit status {exc.returncode}. "
+                                 "Check the PNG image and the English traineddata installation.") from exc
+            output.seek(0)
+            tsv = output.read(MAX_SOURCE_BYTES + 1)
+        if len(tsv) > MAX_SOURCE_BYTES:
+            raise ValueError("Tesseract OCR output exceeds the byte limit")
+        header, *rows = tsv.decode("utf-8").split("\n")
+        if header.rstrip("\r") != _TSV_HEADER:
+            raise ValueError("Tesseract OCR did not return TSV output")
+        for row in rows:
+            fields = row.rstrip("\r").split("\t", 11)
+            if fields[0] != "5":
+                continue
+            if len(fields) != 12:
+                raise ValueError("Tesseract OCR returned an incomplete word row")
+            if fields[11].strip():
+                left, top, box_width, box_height = map(int, fields[6:10])
+                right, bottom = left + box_width, top + box_height
+                if not (0 <= left < right <= width and 0 <= top < bottom <= height):
+                    raise ValueError("Tesseract OCR returned a word outside the image bounds")
+                yield EvidenceSpan(fields[11], page=int(fields[1]), bbox=(left, top, right, bottom))
 
 
 @dataclass(frozen=True)
