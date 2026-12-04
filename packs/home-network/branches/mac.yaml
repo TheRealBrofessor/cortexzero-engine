@@ -25,3 +25,13 @@ core:
   - physical
   - card
 scope: computer
+semantic:
+  paths:
+  - entity:
+    - mac
+    intent:
+    - read
+  - entity:
+    - mac
+    cue:
+    - address-request

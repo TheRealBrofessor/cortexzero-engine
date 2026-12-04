@@ -34,3 +34,15 @@ core:
   - nftables
   - firewalld
 scope: computer
+semantic:
+  paths:
+  - entity:
+    - firewall
+    intent:
+    - read
+    - test
+  - entity:
+    - firewall
+    cue:
+    - available
+    - not-available

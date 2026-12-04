@@ -41,3 +41,15 @@ core:
   - moved
   - moving
 scope: computer
+semantic:
+  paths:
+  - entity:
+    - dns
+    intent:
+    - clear
+  - entity:
+    - dns
+    intent:
+    - reset
+    cue:
+    - dns-cache

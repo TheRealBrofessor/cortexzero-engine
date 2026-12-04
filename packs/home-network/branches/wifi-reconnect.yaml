@@ -67,3 +67,15 @@ core:
   - reconnecting
   - reconnects
 scope: computer
+semantic:
+  paths:
+  - entity:
+    - wifi
+    intent:
+    - reconnect
+    - restart
+  exclude:
+  - password
+  - guest-network
+  - dns
+  - router

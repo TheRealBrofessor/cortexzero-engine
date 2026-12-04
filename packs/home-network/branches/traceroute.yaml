@@ -29,3 +29,14 @@ default: 'Path to the internet (each line is one hop):
 # core: the branch can only win if each group has a word in the message (synonyms count)
 core:
 - ["traceroute", "tracert", "trace", "hop", "hops", "route", "isp", "slows", "where"]
+semantic:
+  paths:
+  - entity:
+    - trace
+    cue:
+    - route-diagnostics
+  - entity:
+    - trace
+    intent:
+    - test
+    - read

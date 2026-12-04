@@ -33,3 +33,19 @@ text: '1. Router admin password: change it from the default.
 # core: the branch can only win if each group has a word in the message (synonyms count)
 core:
 - ["secure", "safe", "hackers", "hacked", "protect", "security", "locked", "lock", "stealing"]
+semantic:
+  paths:
+  - entity:
+    - home-network
+    intent:
+    - secure
+  - entity:
+    - home-network
+    cue:
+    - security
+  exclude:
+  - guest-network
+  targets:
+  - computer
+  - network
+  - router

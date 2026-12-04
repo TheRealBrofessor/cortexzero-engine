@@ -71,3 +71,25 @@ core:
   - freeze
   - stutters
   - calls
+semantic:
+  paths:
+  - entity:
+    - lag
+    cue:
+    - lag-test
+  - entity:
+    - lag
+    intent:
+    - test
+  - entity:
+    - internet
+    intent:
+    - test
+    cue:
+    - lag-test
+  exclude:
+  - route-diagnostics
+  targets:
+  - computer
+  - network
+  - router

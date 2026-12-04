@@ -34,3 +34,24 @@ core:
   - upnp
   - server
 scope: any
+semantic:
+  paths:
+  - entity:
+    - port
+    intent:
+    - forward
+  - entity:
+    - port
+    cue:
+    - nat-restriction
+  - entity:
+    - port
+    cue:
+    - forward-port
+    target:
+    - router
+    - other
+  targets:
+  - router
+  - other
+  - network

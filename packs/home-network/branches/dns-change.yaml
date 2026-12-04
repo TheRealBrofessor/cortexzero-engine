@@ -32,3 +32,15 @@ core:
   - quad9
   - resolver
 scope: router
+semantic:
+  paths:
+  - entity:
+    - dns
+    intent:
+    - change
+  exclude:
+  - dns-cache
+  targets:
+  - computer
+  - router
+  - network

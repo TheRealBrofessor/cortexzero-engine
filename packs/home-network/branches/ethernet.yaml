@@ -59,3 +59,14 @@ core:
   - cat6
   - wire
 scope: computer
+semantic:
+  paths:
+  - entity:
+    - ethernet
+    intent:
+    - read
+    - test
+  - entity:
+    - ethernet
+    cue:
+    - link

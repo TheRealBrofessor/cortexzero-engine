@@ -1,13 +1,15 @@
 """cz — CortexZero engine command line.
 
   cz ask "my wifi says connected but nothing loads"     one question
+  cz trace "change my computer DNS to 9.9.9.9"           inspect routing without running commands
   cz repl                                                conversation with live type-ahead (Tab takes a hint)
   cz suggest "how do i fi"                               type-ahead suggestions only
-  cz compile                                             precompile packs for fast startup
+  cz compile                                             cache the weighted suggestion index
   cz pack list | validate [DIR...] | new NAME | tree     pack tools
   cz evidence --last 10                                  what the engine did, from the evidence log
   cz model get lfm | llama · cz model list              download + verify + register a fine-tuned router
-Options: --model <ollama tag> (omit = index only, no model) · --online (fetch cited online sources; off by default)
+  cz ingest NOTES.txt NOTES.review.json                extract reviewable source evidence
+Options: --backend lemonade|ollama · --model NAME (omit for deterministic routing) · --online
 """
 from __future__ import annotations
 
@@ -15,6 +17,7 @@ import argparse
 import json
 import os
 import sys
+import sysconfig
 import time
 from pathlib import Path
 
@@ -30,20 +33,28 @@ COMPILED = CACHE / "packs.compiled.json"
 def pack_dirs(args) -> list[Path]:
     if args.pack:
         return [Path(p).resolve() for p in args.pack]
-    base = Path(os.environ["CZ_PACKS"]).expanduser() if os.environ.get("CZ_PACKS") else ROOT / "packs"
-    if not base.is_dir():
-        sys.exit(f"cz: no packs folder at {base}. Install with `pip install -e .` from a checkout, "
-                 "set CZ_PACKS=/path/to/packs, or pass --pack DIR.")
+    if os.environ.get("CZ_PACKS"):
+        candidates = [Path(os.environ["CZ_PACKS"]).expanduser()]
+    else:
+        candidates = [ROOT / "packs", Path(sysconfig.get_path("data")) / "share/cortexzero/packs", DATA / "packs"]
+    base = next((path for path in candidates if path.is_dir()), None)
+    if base is None:
+        sys.exit("cz: no packs folder found. Set CZ_PACKS=/path/to/packs or pass --pack DIR.")
     return sorted(p.resolve() for p in base.iterdir() if (p / "pack.yaml").exists())
 
 
 def build(args) -> Engine:
-    from czengine.model import OllamaRouterModel
+    from czengine.model import OllamaRouterModel, OpenAICompatRouterModel
     from czengine.online import OnlineSource
-    model = OllamaRouterModel(args.model, args.url) if args.model else None
+    model = None
+    if args.model:
+        if args.backend == "lemonade":
+            model = OpenAICompatRouterModel(args.model, args.url or "http://127.0.0.1:13305", args.timeout)
+        else:
+            model = OllamaRouterModel(args.model, args.url or "http://127.0.0.1:11434", args.timeout)
     online = OnlineSource(CACHE / "online") if args.online else None
     return Engine.from_dirs(pack_dirs(args), compiled=None if args.no_compiled else Path(args.compiled),
-                            model=model, runner=LocalRunner(), online=online,
+                            model=model, runner=LocalRunner(), online=online, routing="semantic",
                             evidence=Path(args.evidence) if args.evidence else None)
 
 
@@ -119,10 +130,13 @@ def cmd_evidence(a) -> int:
 
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(prog="cz", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("cmd", choices=["ask", "repl", "suggest", "compile", "pack", "evidence", "model"])
+    ap.add_argument("cmd", choices=["ask", "trace", "repl", "suggest", "compile", "pack", "evidence", "model",
+                                    "ingest"])
     ap.add_argument("text", nargs="*")
-    ap.add_argument("--model")
-    ap.add_argument("--url", default="http://127.0.0.1:11434")
+    ap.add_argument("--model", default=os.environ.get("CZ_MODEL"))
+    ap.add_argument("--backend", choices=["lemonade", "ollama"], default=os.environ.get("CZ_BACKEND", "ollama"))
+    ap.add_argument("--url", default=os.environ.get("CZ_MODEL_URL"))
+    ap.add_argument("--timeout", type=float, default=60.0, help="model request timeout in seconds")
     ap.add_argument("--pack", action="append", help="pack directory (repeatable); default: all in packs/")
     ap.add_argument("--evidence", default=str(DATA / "evidence.jsonl"))
     ap.add_argument("--compiled", default=str(COMPILED))
@@ -133,11 +147,24 @@ def main(argv=None) -> int:
     ap.add_argument("--into", default=str(ROOT / "packs"), help="pack new: parent directory")
     ap.add_argument("--domain")
     ap.add_argument("--debug", action="store_true")
-    a = ap.parse_args(argv)
+    a = ap.parse_intermixed_args(argv)
+    if not 0 < a.timeout <= 600:
+        ap.error("--timeout must be greater than zero and at most 600 seconds")
     if a.cmd == "pack":
         return cmd_pack(a)
     if a.cmd == "evidence":
         return cmd_evidence(a)
+    if a.cmd == "ingest":
+        from czengine.ingest import ingest_text, write_review
+        if len(a.text) != 2:
+            ap.error("usage: cz ingest INPUT.txt OUTPUT.review.json")
+        try:
+            path = write_review(ingest_text(Path(a.text[0])), Path(a.text[1]))
+        except (OSError, ValueError) as exc:
+            print(f"cz ingest: {exc}", file=sys.stderr)
+            return 1
+        print(path)
+        return 0
     if a.cmd == "model":
         from czengine import models
         if a.text[:1] == ["get"] and len(a.text) == 2:
@@ -152,10 +179,13 @@ def main(argv=None) -> int:
         return 0
     eng = build(a)
     if a.debug:
-        print(f"(packs from {'compiled cache' if eng.compiled else 'YAML'})", file=sys.stderr)
+        print(f"(index from {'compiled cache' if eng.compiled else 'YAML'})", file=sys.stderr)
     if a.cmd == "suggest":
         for s in eng.suggest(" ".join(a.text)):
             print("•", s)
+        return 0
+    if a.cmd == "trace":
+        print(json.dumps(eng.inspect(" ".join(a.text)), ensure_ascii=False, indent=2))
         return 0
     if a.cmd == "ask":
         t = eng.ask(" ".join(a.text))

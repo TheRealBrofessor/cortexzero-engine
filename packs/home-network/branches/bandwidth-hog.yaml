@@ -39,3 +39,13 @@ core:
   - uses
   - slow
   - who
+semantic:
+  paths:
+  - entity:
+    - bandwidth
+    cue:
+    - hog
+  targets:
+  - computer
+  - network
+  - router

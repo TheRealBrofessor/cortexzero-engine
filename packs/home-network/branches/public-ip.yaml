@@ -36,3 +36,11 @@ core:
   - external
   - address
 scope: computer
+semantic:
+  paths:
+  - entity:
+    - ip
+    cue:
+    - public-address
+  exclude:
+  - local-address

@@ -34,3 +34,21 @@ default: 'Printers on this computer:
 # core: the branch can only win if each group has a word in the message (synonyms count)
 core:
 - ["printer"]
+semantic:
+  paths:
+  - entity:
+    - printer
+    cue:
+    - printer-discovery
+  - entity:
+    - printer
+    intent:
+    - read
+  exclude:
+  - password
+  - dns
+  - port
+  targets:
+  - computer
+  - network
+  - printer

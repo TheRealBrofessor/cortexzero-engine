@@ -41,3 +41,27 @@ core:
   - page
   - find
 scope: router
+semantic:
+  paths:
+  - entity:
+    - router
+    cue:
+    - address-request
+  - entity:
+    - router
+    intent:
+    - read
+    cue:
+    - available
+  exclude:
+  - dns
+  - vpn
+  - password
+  - restart
+  - reset
+  - forward
+  - firewall
+  targets:
+  - router
+  - computer
+  - network

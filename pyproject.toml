@@ -1,11 +1,11 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "czengine"
-version = "0.2.0"
-description = "CortexZero engine: a 1B model routes, deterministic code answers, checks and acts."
+version = "0.3.0rc1"
+description = "CortexZero: progressive semantic routing with optional local model inference."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "Apache-2.0"
@@ -16,6 +16,11 @@ cz = "czengine.cli:main"
 
 [tool.setuptools]
 packages = ["czengine"]
+
+[tool.setuptools.data-files]
+"share/cortexzero/packs/home-network" = ["packs/home-network/pack.yaml", "packs/home-network/near-misses.yaml"]
+"share/cortexzero/packs/home-network/branches" = ["packs/home-network/branches/*.yaml"]
+"share/cortexzero/packs/safety" = ["packs/safety/pack.yaml"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]

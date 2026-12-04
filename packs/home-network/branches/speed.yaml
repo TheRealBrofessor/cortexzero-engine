@@ -48,3 +48,22 @@ core:
   - gbps
   - downloads
   - forever
+semantic:
+  paths:
+  - entity:
+    - speed
+    - internet
+    cue:
+    - slow
+  - entity:
+    - speed
+    intent:
+    - read
+    - test
+  exclude:
+  - vpn
+  - hog
+  - route-diagnostics
+  - ethernet
+  - lag-test
+  - offline

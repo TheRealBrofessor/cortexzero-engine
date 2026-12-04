@@ -37,3 +37,20 @@ core:
 - - ip
   - address
 scope: computer
+semantic:
+  paths:
+  - entity:
+    - ip
+    intent:
+    - read
+  - entity:
+    - ip
+    cue:
+    - local-address
+  exclude:
+  - public-address
+  - router
+  - renew
+  - lease-trouble
+  - mac
+  - dns

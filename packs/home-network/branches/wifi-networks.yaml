@@ -45,3 +45,12 @@ core:
   - ssid
   - around
   - interfering
+semantic:
+  paths:
+  - entity:
+    - wifi
+    cue:
+    - scan-wifi
+  exclude:
+  - password
+  - guest-network

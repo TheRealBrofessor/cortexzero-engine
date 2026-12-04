@@ -6,6 +6,7 @@ person (or drafted by an agent and then gated). The router only ever returns a b
 from __future__ import annotations
 
 import re
+import math
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -25,6 +26,11 @@ TRANSFORMS = {"mbps_from_bytes_per_s"}
 STATUSES = ("draft", "unverified", "reviewed")
 SCOPES = ("computer", "router", "network", "any")   # reviewed = a named person checked every fact
 HTTPS_URL = re.compile(r"^https://[A-Za-z0-9.-]+(?::\d+)?(?:/\S*)?$")
+SEMANTIC_ROLES = {"intent", "entity", "cue", "target", "outside"}
+SEMANTIC_SYMBOL = re.compile(r"[a-z][a-z0-9]*(?:-[a-z0-9]+)*")
+SEMANTIC_PARAMETERS = {"host", "port", "resolver"}
+SEMANTIC_CONTEXT_KEYS = {"branch-id", "domain", "entity", "target", "missing"}
+TYPED_SYMBOLS = {"entity": {"host"}, "cue": {"host", "address"}}
 
 
 @dataclass
@@ -75,6 +81,7 @@ class Branch:
     core: list[list[str]] = field(default_factory=list)   # AND of OR-groups; the branch can win only if each group matches
     scope: str = "any"   # computer | router | network | any: what the answer acts on (see Pack.other_devices)
     online: str = ""     # optional https source shown (cached, cited) only when online answers are switched on
+    semantic: dict = field(default_factory=dict)
 
 
 @dataclass
@@ -101,6 +108,7 @@ class Pack:
     root: str = ""
     other_devices: list[str] = field(default_factory=list)   # devices this pack can't check or change
     this_device: list[str] = field(default_factory=list)     # words meaning "this computer"
+    semantic: dict = field(default_factory=dict)
 
 
 class PackError(ValueError):
@@ -144,7 +152,10 @@ def _step(d: dict, where: str, mode: str = "check") -> Step:
     why = allowed(list(argv), mode)
     if why:
         raise PackError(f"{where}: step {d['id']}: {why}")
-    return Step(d["id"], list(argv), float(d.get("timeout", 10)), d.get("extract"), d.get("fmt"),
+    timeout = float(d.get("timeout", 10))
+    if not math.isfinite(timeout) or not 0 < timeout <= 120:
+        raise PackError(f"{where}: step {d['id']}: timeout must be greater than zero and at most 120 seconds")
+    return Step(d["id"], list(argv), timeout, d.get("extract"), d.get("fmt"),
                 bool(d.get("first_only", False)), int(d.get("max_lines", 40)), d.get("transform"),
                 bool(d.get("allow_fail", False)))
 
@@ -162,9 +173,74 @@ def _core(raw, where: str) -> list[list[str]]:
     return [[w.strip().lower() for w in g] for g in groups]
 
 
+def _strings(value, where: str, *, symbols: bool = False, nonempty: bool = False) -> list[str]:
+    if not isinstance(value, list) or (nonempty and not value) or not all(
+        isinstance(v, str) and v.strip() and (not symbols or SEMANTIC_SYMBOL.fullmatch(v)) for v in value
+    ):
+        raise PackError(f"{where}: expected a list of {'canonical symbols' if symbols else 'non-empty strings'}")
+    if len(set(value)) != len(value):
+        raise PackError(f"{where}: duplicate values")
+    return value
+
+
+def _branch_semantic(raw, where: str) -> dict:
+    if raw is None:
+        return {}
+    if not isinstance(raw, dict) or set(raw) - {"paths", "exclude", "required", "context", "targets"}:
+        raise PackError(f"{where}: invalid semantic definition")
+    paths = raw.get("paths")
+    if not isinstance(paths, list) or not paths:
+        raise PackError(f"{where}: semantic.paths needs at least one path")
+    for path in paths:
+        if (not isinstance(path, dict) or set(path) - {"intent", "entity", "cue", "target"}
+                or "entity" not in path or not {"intent", "cue"} & path.keys()):
+            raise PackError(f"{where}: semantic paths need entity and intent or cue")
+        for role, values in path.items():
+            _strings(values, f"{where}: semantic.paths.{role}", symbols=True, nonempty=True)
+    for key in ("exclude", "required", "context", "targets"):
+        _strings(raw.get(key, []), f"{where}: semantic.{key}", symbols=True)
+    if set(raw.get("required", [])) - SEMANTIC_PARAMETERS:
+        raise PackError(f"{where}: unknown required semantic parameter")
+    if set(raw.get("context", [])) - SEMANTIC_CONTEXT_KEYS:
+        raise PackError(f"{where}: unknown required semantic context key")
+    return raw
+
+
+def _pack_semantic(raw, branches: list[Branch], where: str) -> dict:
+    if raw is None and not any(b.semantic for b in branches):
+        return {}
+    if not isinstance(raw, dict) or set(raw) - {"lexicon", "alternatives", "fillers"}:
+        raise PackError(f"{where}: invalid pack semantic definition")
+    lexicon = raw.get("lexicon")
+    if not isinstance(lexicon, dict) or not lexicon or set(lexicon) - SEMANTIC_ROLES:
+        raise PackError(f"{where}: semantic.lexicon must map supported roles to symbols and phrases")
+    for role, symbols in lexicon.items():
+        if not isinstance(symbols, dict) or not symbols:
+            raise PackError(f"{where}: semantic.lexicon.{role} needs symbols")
+        _strings(list(symbols), f"{where}: semantic.lexicon.{role}", symbols=True)
+        for name, values in symbols.items():
+            _strings(values, f"{where}: semantic.lexicon.{role}.{name}", nonempty=True)
+    for key in ("alternatives", "fillers"):
+        _strings(raw.get(key, []), f"{where}: semantic.{key}")
+    declared = {role: set(lexicon.get(role, {})) | TYPED_SYMBOLS.get(role, set()) for role in SEMANTIC_ROLES}
+    all_symbols = set().union(*declared.values())
+    for branch in branches:
+        for path in branch.semantic.get("paths", []):
+            for role, values in path.items():
+                if set(values) - declared[role]:
+                    raise PackError(f"{where}/{branch.id}: unknown semantic {role} in path")
+        if set(branch.semantic.get("exclude", [])) - all_symbols:
+            raise PackError(f"{where}/{branch.id}: unknown semantic exclusion")
+        if set(branch.semantic.get("targets", [])) - lexicon.get("target", {}).keys():
+            raise PackError(f"{where}/{branch.id}: unknown semantic target")
+    return raw
+
+
 def load_branch(path: Path, pack: str) -> Branch:
     d = yaml.safe_load(path.read_text(encoding="utf-8"))
     where = f"{pack}/{path.name}"
+    if not isinstance(d, dict):
+        raise PackError(f"{where}: branch must be a YAML mapping")
     for key in ("id", "title", "description", "kind"):
         if not isinstance(d.get(key), str) or not d[key].strip():
             raise PackError(f"{where}: missing {key}")
@@ -180,7 +256,8 @@ def load_branch(path: Path, pack: str) -> Branch:
                text=d.get("text", ""), default=d.get("default", ""),
                slots=dict(d.get("slots", {})), risk=int(d.get("risk", 0)),
                sources=list(d.get("sources", [])), core=_core(d.get("core"), where),
-               online=str(d.get("online", "") or ""), scope=str(d.get("scope", "any")))
+               online=str(d.get("online", "") or ""), scope=str(d.get("scope", "any")),
+               semantic=_branch_semantic(d.get("semantic"), where))
     if b.scope not in SCOPES:
         raise PackError(f"{where}: scope must be one of {SCOPES}")
     if b.online and not HTTPS_URL.match(b.online):
@@ -251,7 +328,8 @@ def load_pack(root: Path) -> Pack:
                 status=status, safety_critical=critical, sources=list(meta.get("sources", []) or []),
                 reviewed_by=str(meta.get("reviewed_by", "") or ""), root=str(root),
                 other_devices=[str(x).lower() for x in meta.get("other_devices", []) or []],
-                this_device=[str(x).lower() for x in meta.get("this_device", []) or []])
+                this_device=[str(x).lower() for x in meta.get("this_device", []) or []],
+                semantic=_pack_semantic(meta.get("semantic"), branches, name))
     if critical:
         if not pack.sources:
             raise PackError(f"{name}: a safety-critical pack needs pack-level sources")

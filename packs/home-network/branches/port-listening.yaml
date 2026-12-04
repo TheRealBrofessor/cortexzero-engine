@@ -36,3 +36,16 @@ core:
   - listening
   - open
 scope: computer
+semantic:
+  paths:
+  - entity:
+    - port
+    cue:
+    - port-listener
+  exclude:
+  - forward
+  - forward-port
+  - nat-restriction
+  - ethernet
+  required:
+  - port

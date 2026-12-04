@@ -119,3 +119,21 @@ core:
   - exclamation
   - mobile
   - hotspot
+semantic:
+  paths:
+  - entity:
+    - internet
+    - wifi
+    cue:
+    - offline
+  - entity:
+    - dns
+    cue:
+    - dns-unreachable
+  exclude:
+  - vpn
+  - certificate
+  targets:
+  - computer
+  - network
+  - router

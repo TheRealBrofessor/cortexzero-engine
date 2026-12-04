@@ -36,3 +36,18 @@ core:
   - blinking
   - flashing
 scope: router
+semantic:
+  paths:
+  - entity:
+    - router
+    intent:
+    - restart
+    - reset
+  - entity:
+    - router
+    cue:
+    - router-lights
+  targets:
+  - router
+  - computer
+  - network

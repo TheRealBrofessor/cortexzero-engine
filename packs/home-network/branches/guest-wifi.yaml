@@ -27,3 +27,19 @@ text: '1. Open your router settings (ask "router address").
 core:
 - - guest
 scope: any
+semantic:
+  paths:
+  - entity:
+    - guests
+    cue:
+    - guest-network
+  - entity:
+    - guests
+    intent:
+    - change
+  targets:
+  - router
+  - network
+  - computer
+  - printer
+  - other

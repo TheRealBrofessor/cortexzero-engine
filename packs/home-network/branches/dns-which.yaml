@@ -34,3 +34,20 @@ core:
   - name
   - servers
 scope: computer
+semantic:
+  paths:
+  - entity:
+    - dns
+    intent:
+    - read
+  - entity:
+    - dns
+    cue:
+    - dns-details
+  exclude:
+  - dns-cache
+  - dns-provider
+  - change
+  - clear
+  - reset
+  - dns-unreachable

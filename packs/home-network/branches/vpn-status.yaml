@@ -30,3 +30,17 @@ default: 'VPN tunnel(s): {vpn:all}'
 core:
 - - vpn
 scope: computer
+semantic:
+  paths:
+  - entity:
+    - vpn
+    intent:
+    - read
+    - test
+  - entity:
+    - vpn
+    cue:
+    - available
+    - not-available
+  targets:
+  - computer

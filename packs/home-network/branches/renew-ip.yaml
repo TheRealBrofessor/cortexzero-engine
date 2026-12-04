@@ -60,3 +60,9 @@ core:
   - renew
   - address
 scope: computer
+semantic:
+  paths:
+  - entity:
+    - ip
+    intent:
+    - renew

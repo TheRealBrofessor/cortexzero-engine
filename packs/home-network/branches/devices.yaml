@@ -47,3 +47,17 @@ core:
   - who
   - neighbor
   - see
+semantic:
+  paths:
+  - entity:
+    - devices
+    - wifi
+    cue:
+    - wifi-device
+  exclude:
+  - hog
+  - guest-network
+  targets:
+  - computer
+  - network
+  - router

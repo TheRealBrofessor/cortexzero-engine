@@ -62,3 +62,16 @@ core:
   - expiring
   - warning
   - https
+semantic:
+  paths:
+  - entity:
+    - certificate
+    intent:
+    - read
+    - test
+  - entity:
+    - certificate
+    cue:
+    - cert-warning
+  required:
+  - host

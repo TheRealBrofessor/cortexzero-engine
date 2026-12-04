@@ -50,3 +50,18 @@ core:
   - 5ghz
   - network
   - connected
+semantic:
+  paths:
+  - entity:
+    - wifi
+    cue:
+    - weak-signal
+    - connection-instability
+  exclude:
+  - password
+  - scan-wifi
+  - guest-network
+  targets:
+  - computer
+  - network
+  - router

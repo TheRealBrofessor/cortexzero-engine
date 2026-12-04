@@ -57,3 +57,21 @@ default: '{host} is up (address {dns}, HTTP status {http}). If it still fails fo
 # core: the branch can only win if each group has a word in the message (synonyms count)
 core:
 - ["site", "google", "load", "loads", "reached", "down", "broken", "open"]
+semantic:
+  paths:
+  - entity:
+    - site
+    - host
+    cue:
+    - site-outage
+  - entity:
+    - site
+    intent:
+    - read
+    - test
+  exclude:
+  - certificate
+  - dns-cache
+  - security
+  required:
+  - host
