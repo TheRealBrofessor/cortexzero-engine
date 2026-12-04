@@ -20,6 +20,11 @@ mkdir -p dist
 .venv/bin/python -m pip install --no-deps dist/czengine-0.3.0rc1-py3-none-any.whl
 ```
 
+The release candidate was verified this way: the wheel installed into a clean virtual environment
+outside the checkout, `cz pack validate` found both bundled packs with 0 errors and 0 warnings, and
+`cz trace 'change my computer DNS to 9.9.9.9'` routed to `net.dns-change` with resolver `9.9.9.9`
+without executing a command.
+
 Install test dependencies with `.venv/bin/python -m pip install -r requirements-release-test.txt`. Run the suite with `.venv/bin/python -m pytest -q -rs`. The real-network tests use a separately running Lemonade endpoint and the model specified in its setup guide. [Lemonade setup](LEMONADE.md)
 
 Runtime options include `--pack DIR`, `CZ_PACKS` for an alternate packs directory, and `--evidence PATH` for the JSONL turn log. Pass an empty evidence path to disable the turn log. Log entries include request text and local diagnostic outputs. Trace output is written to stdout and performs no bucket execution or evidence-log write.
