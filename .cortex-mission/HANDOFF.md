@@ -3,7 +3,7 @@
 ## Resume point
 
 Repository `/home/bighomie/cortexzero-engine`, branch `codex/cortexzero-lemonade-release`.
-The release work is committed at `2d776c44514677d42e5063af73b76891d3c311de`. Read
+The measured code revision is `696fa46ff8823c57364db81770c86e01e4e122e7`; later commits on the branch are documentation only. Use `git log` for the current head. Read
 `TASK_LEDGER.md`, `DECISIONS.md`, `TEST_RESULTS.md` and `FINAL_REPORT.md` before continuing.
 
 ## What changed in this pass
