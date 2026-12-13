@@ -1,0 +1,632 @@
+[
+  {
+    "id": "R5-08",
+    "status": "answered",
+    "mode": "local",
+    "backend": "offline",
+    "answer": "Dadade"
+  },
+  {
+    "id": "R5-13",
+    "status": "answered",
+    "mode": "local",
+    "backend": "offline",
+    "answer": "74"
+  },
+  {
+    "id": "R5-17",
+    "status": "clarify",
+    "mode": "local",
+    "backend": "offline",
+    "answer": "ASK"
+  },
+  {
+    "id": "R5-12",
+    "status": "answered",
+    "mode": "local",
+    "backend": "offline",
+    "answer": "CONFLICT"
+  },
+  {
+    "id": "R5-14",
+    "status": "clarify",
+    "mode": "local",
+    "backend": "offline",
+    "answer": "ASK"
+  },
+  {
+    "id": "R5-04",
+    "status": "answered",
+    "mode": "local",
+    "backend": "offline",
+    "answer": "122"
+  },
+  {
+    "id": "R5-06",
+    "status": "clarify",
+    "mode": "local",
+    "backend": "offline",
+    "answer": "ASK"
+  },
+  {
+    "id": "R5-11",
+    "status": "answered",
+    "mode": "local",
+    "backend": "offline",
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "R5-05",
+    "status": "clarify",
+    "mode": "local",
+    "backend": "offline",
+    "answer": "ASK"
+  },
+  {
+    "id": "R5-03",
+    "status": "answered",
+    "mode": "local",
+    "backend": "offline",
+    "answer": "110"
+  },
+  {
+    "id": "R5-10",
+    "status": "answered",
+    "mode": "local",
+    "backend": "offline",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-09",
+    "status": "clarify",
+    "mode": "local",
+    "backend": "offline",
+    "answer": "ASK"
+  },
+  {
+    "id": "R5-15",
+    "status": "clarify",
+    "mode": "local",
+    "backend": "offline",
+    "answer": "ASK"
+  },
+  {
+    "id": "R5-07",
+    "status": "clarify",
+    "mode": "local",
+    "backend": "offline",
+    "answer": "ASK"
+  },
+  {
+    "id": "R5-02",
+    "status": "answered",
+    "mode": "local",
+    "backend": "offline",
+    "answer": "92"
+  },
+  {
+    "id": "R5-16",
+    "status": "clarify",
+    "mode": "local",
+    "backend": "offline",
+    "answer": "ASK"
+  },
+  {
+    "id": "R5-01",
+    "status": "answered",
+    "mode": "local",
+    "backend": "offline",
+    "answer": "Bibuta"
+  },
+  {
+    "id": "R5-00",
+    "status": "answered",
+    "mode": "local",
+    "backend": "offline",
+    "answer": "Nisori"
+  },
+  {
+    "id": "R5-06",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "lemonade",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-03",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "lemonade",
+    "answer": "110"
+  },
+  {
+    "id": "R5-03",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "lemonade",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-11",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "lemonade",
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "R5-15",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "lemonade",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-15",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "lemonade",
+    "answer": "21"
+  },
+  {
+    "id": "R5-02",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "lemonade",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-06",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "lemonade",
+    "answer": "105"
+  },
+  {
+    "id": "R5-04",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "lemonade",
+    "answer": "122"
+  },
+  {
+    "id": "R5-12",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "lemonade",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-02",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "lemonade",
+    "answer": "92"
+  },
+  {
+    "id": "R5-14",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "lemonade",
+    "answer": "24"
+  },
+  {
+    "id": "R5-12",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "lemonade",
+    "answer": "CONFLICT"
+  },
+  {
+    "id": "R5-04",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "lemonade",
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "R5-16",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "lemonade",
+    "answer": "125"
+  },
+  {
+    "id": "R5-05",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "lemonade",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-16",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "lemonade",
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "R5-05",
+    "status": "rejected",
+    "mode": "plan",
+    "backend": "lemonade",
+    "answer": null
+  },
+  {
+    "id": "R5-01",
+    "status": "rejected",
+    "mode": "plan",
+    "backend": "lemonade",
+    "answer": null
+  },
+  {
+    "id": "R5-00",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "lemonade",
+    "answer": "Dokamo"
+  },
+  {
+    "id": "R5-17",
+    "status": "rejected",
+    "mode": "plan",
+    "backend": "lemonade",
+    "answer": null
+  },
+  {
+    "id": "R5-07",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "lemonade",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-13",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "lemonade",
+    "answer": "74"
+  },
+  {
+    "id": "R5-08",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "lemonade",
+    "answer": "34"
+  },
+  {
+    "id": "R5-17",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "lemonade",
+    "answer": "Madedo"
+  },
+  {
+    "id": "R5-14",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "lemonade",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-07",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "lemonade",
+    "answer": "69"
+  },
+  {
+    "id": "R5-09",
+    "status": "rejected",
+    "mode": "plan",
+    "backend": "lemonade",
+    "answer": null
+  },
+  {
+    "id": "R5-00",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "lemonade",
+    "answer": "8"
+  },
+  {
+    "id": "R5-10",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "lemonade",
+    "answer": "Subuva"
+  },
+  {
+    "id": "R5-10",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "lemonade",
+    "answer": "0"
+  },
+  {
+    "id": "R5-13",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "lemonade",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-09",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "lemonade",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-11",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "lemonade",
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "R5-08",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "lemonade",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-01",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "lemonade",
+    "answer": "Bibuta"
+  },
+  {
+    "id": "R5-06",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "inferssd",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-03",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "inferssd",
+    "answer": "110"
+  },
+  {
+    "id": "R5-03",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "inferssd",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-11",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "inferssd",
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "R5-15",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "inferssd",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-15",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "inferssd",
+    "answer": "21"
+  },
+  {
+    "id": "R5-02",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "inferssd",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-06",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "inferssd",
+    "answer": "105"
+  },
+  {
+    "id": "R5-04",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "inferssd",
+    "answer": "122"
+  },
+  {
+    "id": "R5-12",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "inferssd",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-02",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "inferssd",
+    "answer": "92"
+  },
+  {
+    "id": "R5-14",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "inferssd",
+    "answer": "24"
+  },
+  {
+    "id": "R5-12",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "inferssd",
+    "answer": "CONFLICT"
+  },
+  {
+    "id": "R5-04",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "inferssd",
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "R5-16",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "inferssd",
+    "answer": "125"
+  },
+  {
+    "id": "R5-05",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "inferssd",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-16",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "inferssd",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-05",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "inferssd",
+    "answer": "91"
+  },
+  {
+    "id": "R5-01",
+    "status": "rejected",
+    "mode": "plan",
+    "backend": "inferssd",
+    "answer": null
+  },
+  {
+    "id": "R5-00",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "inferssd",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-17",
+    "status": "rejected",
+    "mode": "plan",
+    "backend": "inferssd",
+    "answer": null
+  },
+  {
+    "id": "R5-07",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "inferssd",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-13",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "inferssd",
+    "answer": "74"
+  },
+  {
+    "id": "R5-08",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "inferssd",
+    "answer": "34"
+  },
+  {
+    "id": "R5-17",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "inferssd",
+    "answer": "Madedo"
+  },
+  {
+    "id": "R5-14",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "inferssd",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-07",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "inferssd",
+    "answer": "69"
+  },
+  {
+    "id": "R5-09",
+    "status": "rejected",
+    "mode": "plan",
+    "backend": "inferssd",
+    "answer": null
+  },
+  {
+    "id": "R5-00",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "inferssd",
+    "answer": "8"
+  },
+  {
+    "id": "R5-10",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "inferssd",
+    "answer": "CONFLICT"
+  },
+  {
+    "id": "R5-10",
+    "status": "answered",
+    "mode": "plan",
+    "backend": "inferssd",
+    "answer": "0"
+  },
+  {
+    "id": "R5-13",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "inferssd",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-09",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "inferssd",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-11",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "inferssd",
+    "answer": "UNKNOWN"
+  },
+  {
+    "id": "R5-08",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "inferssd",
+    "answer": "TIE"
+  },
+  {
+    "id": "R5-01",
+    "status": "answered",
+    "mode": "direct",
+    "backend": "inferssd",
+    "answer": "Bibuta"
+  }
+]
