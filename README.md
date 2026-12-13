@@ -2,6 +2,8 @@
 
 **More capability. Same model.**
 
+Research branch: [Reviewed procedure memory, InferSSD compatibility and CPU experiments](docs/procedure-memory.md). Opt-in, not a release or a change to default routing.
+
 CortexZero is a help engine that lets a *tiny* language model, about 1 billion parameters, small enough to run
 offline on an ordinary laptop, give reliable, checkable help. The model makes exactly one small decision: *which topic
 is this message about?* Everything after that is ordinary code and human-written data. That includes the answer
