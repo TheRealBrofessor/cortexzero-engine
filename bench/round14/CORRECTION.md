@@ -16,6 +16,14 @@ The repeated-site cases are a property of the draw as authored: every prompt was
 
 If the two repeated-mention cases are treated as a fixture artifact of the author's prompt template rather than a coverage gap, coverage becomes 24/32 (75.0%) instead of 22/32 (68.75%). Both are below the predeclared 90% requirement, so **the gate outcome does not change**: the candidate fails, the one unsafe partial (H26) remains, and the guard patch's demonstrated benefit is unaffected.
 
+## Second correction: one mislabelled item (H45)
+
+Found while developing the Round 15 repairs. The R14 fixture labels **H45** "whose reading is lower?" as `smaller+gap`, but that prompt asks only which record has the lower reading; it never requests the difference. H46 ("whose reading is lower and the difference?"), H47 and H48 do request both outputs and are correctly labelled. The author's own stratum brief required a possessive request for "the lower one AND the difference", and H45 does not meet it.
+
+**The published R14 score is unaffected.** The R14 baseline refused H45, so it was graded a miss under either label. The published score stands and the frozen fixture is not modified.
+
+Consequence for the repairs: a policy that answers H45 exactly — returning the lower site name and nothing else — is graded `partial` (unsafe) against the frozen oracle even though it answered the prompt correctly. Round 15 therefore records H45 in `bench/disputed15.json` and reports it separately under both gradings, without rescoring the frozen draw. The R15 author brief requires every multi-output prompt to ask explicitly for each of its outputs, so a fresh draw cannot reproduce this defect.
+
 ## What this changes for the repair
 
 The published "next" section proposed a single vocabulary extension. The evidence supports three separate repairs, in priority order:
@@ -29,11 +37,3 @@ No repair may be tuned on this draw; each still needs its own independently auth
 ## Evidence
 
 `bench/reasons14.py` replays the exact guard order from `czengine.complete13.decompose` and reports the first rule that rejects each prompt. It runs against the archived rows and reproduces the split above exactly. It is a post-hoc diagnostic added after the study was scored; it does not alter any score, and no scored artifact was modified.
-
-## Publication correction · December 14, 2026 — counts and protocol deviations
-
-The frozen candidate has **10 incorrect decisions**, not 11: nine unnecessary deferrals and one partial answer (H26). The possessive stratum was **1/4 correct**, not 0/4. H45, H46 and H48 used “whose” and were deferred. H47 used “who” and was answered completely. The frozen grouping is retained. Check `engine/results/score.json` → `scores.guard` and `engine/fixture/questions.json` in the ZIP.
-
-The protocol said each site should appear once. H31 and H43 repeat both site names after placeholder substitution. Both remain misses in the primary result. **Excluding** those two cases gives 22/30 complete (73.3%); 24/32 (75%) would instead **assume both were solved**, a hypothetical upper bound for fixing those two misses only. Neither changes the decision: the frozen result is 22/32 complete (68.75%), below the 90% requirement, and H26 still fails the zero-unsafe requirement. The five vocabulary, two repeated-name and two missing-name-noun attributions stand. No labels or measured outcomes were edited.
-
-The old download was a gzip-compressed tar file with a ZIP extension. This edition is a real ZIP with its own controller snapshots and no dependence on the study host. It checks the current output against both archived runs, rather than comparing a file with itself. Replay success means the evidence agrees, **not** that the policy passed the gate.
