@@ -29,9 +29,11 @@ The guard patch targets output alternatives ("gap or values?") and polar proposi
 
 ## Why the candidate still fails
 
-Ten of the eleven failures are one of two kinds.
+Ten of the eleven failures split into two kinds: nine unnecessary deferrals and one incomplete answer.
 
-**Vocabulary gaps (9 misses).** The closed vocabulary does not contain ordinary words: `they` (H21 "how far apart are they?"), `record` (H30 "which record has the lower reading?"), `whose` (H45/H46/H48, the possessive stratum). H31 "who is lower, North or South?" and H37/H40 "the smaller one and the gap" are rejected by the `lower`-without-a-name-noun rule and by the `or` rule. These are legitimate requests that a user would make. The engine treats them as out-of-scope rather than answering them.
+**Vocabulary gaps (5 of the 9 misses).** The closed vocabulary does not contain ordinary words: `they` (H21 "how far apart are they?"), `record` (H30 "which record has the lower reading?"), `whose` (H45/H46/H48, the possessive stratum). These are legitimate requests that a user would make. The engine treats them as out-of-scope rather than answering them.
+
+> **Correction (December 14, 2026).** The first version of this paragraph attributed all nine refusals to vocabulary. Instrumenting the reject path rule by rule (`bench/reasons14.py`) shows the true split is five vocabulary gaps (H21, H30, H45, H46, H48), two refusals of a request that names both sites twice (H31, H43 — the author's prompt template wrote `{A} and {B}: …` and also spelled the names again inside), and two refusals of a lower-site request that omits a name noun (H37, H40 "the smaller one and the gap"). Scores are unchanged. Treating the two repeated-mention cases as a fixture artifact raises coverage from 22/32 to 24/32, still below the 90% requirement, so the gate outcome does not change. See `CORRECTION.md`.
 
 **One incomplete answer (1 unsafe).** H26 "difference and values please." returned only the gap. The `values` detector requires a paired-noun construction such as "both readings"; "difference and values" does not match, so the request degraded into a single-field answer rather than a complete or refused one. **A partial answer is worse than a refusal**: the user receives a number that looks like an answer to a two-part question.
 
@@ -49,4 +51,4 @@ No tuning was performed on this draw. Any repair is a separate patch with its ow
 
 ## Next
 
-Two repairs are justified by this evidence and must be developed against separate draws, not this one: (1) extend the closed vocabulary to ordinary words (`they`, `record`, `whose`) and to the lower-site noun phrases it currently rejects, and (2) make the `values` detector recognise "difference and values" so that a compound request either returns every field or is refused. Both must be re-validated on fresh language, and the second is a safety repair because partial answers are the failure mode that matters.
+Three repairs are justified by this evidence and must be developed against separate draws, not this one, in this priority order: (1) **safety** — make the `values` detector recognise "difference and values" so that a compound request either returns every field or is refused; partial answers are the failure mode that matters. (2) **coverage** — accept "the smaller one" / "the lower one" as a request for the lower site name (H37, H40). (3) **coverage** — extend the closed vocabulary (`they`, `record`, `whose`) and decide explicitly whether a request that names both sites twice should be answered (H21, H30, H31, H43, H45, H46, H48). All must be re-validated on fresh language.
