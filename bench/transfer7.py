@@ -32,7 +32,12 @@ def run(root,inputs):
                 if mode=='exact':
                     # Exact legacy policy receives the new pair, but has never approved it.
                     r=old.ask(case['q'],legacy,case['pair'],'quantity')
-                    out={'status':'ask','reason':r['status']} if not r['validated'] else {'status':'answer','value':r['result']}
+                    if not r['validated']: r=old.ask(case['q'],legacy,case['pair'],'site')
+                    out={'status':'ask','reason':r['status']}
+                    if r['validated']:
+                        out=dict(status='answer',value=r['result'],ids=case['pair'],
+                                 method='gap' if r['method']=='topup' else 'smaller',
+                                 unit='units' if r['kind']=='quantity' else 'name')
                 else: out=policy.ask(case['q'],first_only=mode=='template')
             except Exception as e:out={'status':'error','reason':type(e).__name__}
             ns=time.perf_counter_ns()-start
