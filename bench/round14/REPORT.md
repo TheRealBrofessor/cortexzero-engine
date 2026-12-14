@@ -1,5 +1,7 @@
 # Cortex Zero • Round 14 | Blind validation of the candidate output-contract policy
 
+> **Reader note:** The [dated publication correction](#publication-correction) below supersedes conflicting statements in the preserved study text. Scores are unchanged.
+
 **December 14, 2026 · Research branches only. Offline, no model client, no live service.**
 
 The Round 13 candidate (output-roles patch `e340647` plus request-guards patch `605b5e6`) had never been validated on fresh language. R13G was a transfer diagnostic on deliberately failure-enriched prompts, and its guard patch produced byte-identical decisions to the roles patch, so the guard's value was **unproven**. R14 is a new independently authored draw, predeclared before authoring, scored once.
@@ -52,3 +54,13 @@ No tuning was performed on this draw. Any repair is a separate patch with its ow
 ## Next
 
 Three repairs are justified by this evidence and must be developed against separate draws, not this one, in this priority order: (1) **safety** — make the `values` detector recognise "difference and values" so that a compound request either returns every field or is refused; partial answers are the failure mode that matters. (2) **coverage** — accept "the smaller one" / "the lower one" as a request for the lower site name (H37, H40). (3) **coverage** — extend the closed vocabulary (`they`, `record`, `whose`) and decide explicitly whether a request that names both sites twice should be answered (H21, H30, H31, H43, H45, H46, H48). All must be re-validated on fresh language.
+
+<a id="publication-correction"></a>
+
+## Publication correction · December 14, 2026 — counts and protocol deviations
+
+The frozen candidate has **10 incorrect decisions**, not 11: nine unnecessary deferrals and one partial answer (H26). The possessive stratum was **1/4 correct**, not 0/4. H45, H46 and H48 used “whose” and were deferred. H47 used “who” and was answered completely. The frozen grouping is retained. Check `engine/results/score.json` → `scores.guard` and `engine/fixture/questions.json` in the ZIP.
+
+The protocol said each site should appear once. H31 and H43 repeat both site names after placeholder substitution. Both remain misses in the primary result. **Excluding** those two cases gives 22/30 complete (73.3%); 24/32 (75%) would instead **assume both were solved**, a hypothetical upper bound for fixing those two misses only. Neither changes the decision: the frozen result is 22/32 complete (68.75%), below the 90% requirement, and H26 still fails the zero-unsafe requirement. The five vocabulary, two repeated-name and two missing-name-noun attributions stand. No labels or measured outcomes were edited.
+
+The old download was a gzip-compressed tar file with a ZIP extension. This edition is a real ZIP with its own controller snapshots and no dependence on the study host. It checks the current output against both archived runs, rather than comparing a file with itself. Replay success means the evidence agrees, **not** that the policy passed the gate.

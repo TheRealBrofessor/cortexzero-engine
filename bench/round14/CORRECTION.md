@@ -29,3 +29,11 @@ No repair may be tuned on this draw; each still needs its own independently auth
 ## Evidence
 
 `bench/reasons14.py` replays the exact guard order from `czengine.complete13.decompose` and reports the first rule that rejects each prompt. It runs against the archived rows and reproduces the split above exactly. It is a post-hoc diagnostic added after the study was scored; it does not alter any score, and no scored artifact was modified.
+
+## Publication correction · December 14, 2026 — counts and protocol deviations
+
+The frozen candidate has **10 incorrect decisions**, not 11: nine unnecessary deferrals and one partial answer (H26). The possessive stratum was **1/4 correct**, not 0/4. H45, H46 and H48 used “whose” and were deferred. H47 used “who” and was answered completely. The frozen grouping is retained. Check `engine/results/score.json` → `scores.guard` and `engine/fixture/questions.json` in the ZIP.
+
+The protocol said each site should appear once. H31 and H43 repeat both site names after placeholder substitution. Both remain misses in the primary result. **Excluding** those two cases gives 22/30 complete (73.3%); 24/32 (75%) would instead **assume both were solved**, a hypothetical upper bound for fixing those two misses only. Neither changes the decision: the frozen result is 22/32 complete (68.75%), below the 90% requirement, and H26 still fails the zero-unsafe requirement. The five vocabulary, two repeated-name and two missing-name-noun attributions stand. No labels or measured outcomes were edited.
+
+The old download was a gzip-compressed tar file with a ZIP extension. This edition is a real ZIP with its own controller snapshots and no dependence on the study host. It checks the current output against both archived runs, rather than comparing a file with itself. Replay success means the evidence agrees, **not** that the policy passed the gate.

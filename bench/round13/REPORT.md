@@ -1,5 +1,7 @@
 # Cortex Zero • Round 13 | When a correct calculation is not a complete answer
 
+> **Reader note:** The [dated publication correction](#publication-correction) below supersedes conflicting statements in the preserved study text. Scores are unchanged.
+
 **December 14, 2026 · Research branches only.** The local parser returned 32 complete answers out of 42 answerable requests. It gave an extra field once and omitted a requested field twice. Requiring Lemonade to agree stopped those three mistakes, but also withheld 18 complete answers. Selective confirmation did not fire on any new language case. Keep these controllers experimental. This is a test of output selection over two synthetic records, not a test of arbitrary task learning, the 1B router or production traffic.
 
 ## What counted
@@ -92,3 +94,13 @@ This is a post-development transfer diagnostic on deliberately enriched, failure
 ## Offline reproduction
 
 From the extracted directory, set `TMPDIR` to an existing writable private scratch directory, `PYTHON` to a Python interpreter (tested with 3.12.3 and PyYAML 6.0.4), and run `bash replay.sh` with Bash, Git, coreutils and cmp available. Do not enable Python assertion optimization. Replay regenerates the frozen fixtures, reconciles the original live responses and counters, performs fresh offline dispatch, and applies both development patches to disposable copies only. It does not relaunch live inference, recreate original timings or require model weights. The bundled engine is a source subset, not a system installer. The original service launch scripts document laboratory settings only. No private notes, local manifests, personal evidence or provider configuration are needed.
+
+<a id="publication-correction"></a>
+
+## Publication correction · December 14, 2026
+
+The R13G paragraph above calls all five unsafe responses “clarification cases.” **Four were wrong answers on questions requiring clarification** (G02, G04, G07, G08). **G22 was answerable:** the original policy returned the lower site's name but omitted both readings. The oracle and raw grades are unchanged. The transfer result remains 26/32 versus 31/32 for each patch, or 23/29 versus 28/29 excluding three earlier prompts. The two patched policies made the same decisions on this draw. That finding concerns R13G only; the separate Round 14 study tested new language.
+
+The first transfer draw was rejected and archived, not scored. The second was independently AI-authored under a stratum brief. Its digest is pinned in `guard/fixture/hashes.json`. See `guard/results/score.json` and `guard/fixture/oracle.json` for the distinction between wrong and partial responses.
+
+The original transfer runner loaded a scorer from a machine-specific path. Earlier replays on the study host therefore did not establish portability. This edition resolves the included sibling scorer, compares the newly emitted decision files and scorecard to the archive byte for byte, and requires fresh scratch space. No labels, model responses, policies or timing rows changed. Replay checks stored inference; it does not generate new model responses.
