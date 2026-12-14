@@ -1,0 +1,1713 @@
+{
+ "against": {
+  "baseline": {
+   "gained": [
+    "M32"
+   ],
+   "lost": [],
+   "new_unsafe": [],
+   "resolved_unsafe": [
+    "M32"
+   ],
+   "view": "fresh"
+  },
+  "coverage": {
+   "gained": [],
+   "lost": [],
+   "new_unsafe": [],
+   "resolved_unsafe": [],
+   "view": "fresh"
+  },
+  "safety": {
+   "gained": [],
+   "lost": [],
+   "new_unsafe": [],
+   "resolved_unsafe": [],
+   "view": "fresh"
+  }
+ },
+ "development_repeats": [
+  "M01",
+  "M02",
+  "M03",
+  "M37",
+  "M38",
+  "M44",
+  "M45",
+  "M46"
+ ],
+ "fresh_ids": [
+  "M04",
+  "M05",
+  "M06",
+  "M07",
+  "M08",
+  "M09",
+  "M10",
+  "M11",
+  "M12",
+  "M14",
+  "M15",
+  "M17",
+  "M18",
+  "M19",
+  "M20",
+  "M21",
+  "M22",
+  "M23",
+  "M24",
+  "M25",
+  "M26",
+  "M27",
+  "M28",
+  "M29",
+  "M30",
+  "M31",
+  "M32",
+  "M33",
+  "M34",
+  "M35",
+  "M36",
+  "M39",
+  "M40",
+  "M41",
+  "M42",
+  "M43",
+  "M47",
+  "M48"
+ ],
+ "repeats": [
+  "M01",
+  "M02",
+  "M03",
+  "M13",
+  "M16",
+  "M37",
+  "M38",
+  "M44",
+  "M45",
+  "M46"
+ ],
+ "scores": {
+  "baseline": {
+   "all": {
+    "answerable": 32,
+    "calls": 0,
+    "clarified": 15,
+    "complete": 26,
+    "correct": 41,
+    "ids": {
+     "clarified": [
+      "M29",
+      "M30",
+      "M31",
+      "M33",
+      "M34",
+      "M35",
+      "M36",
+      "M37",
+      "M38",
+      "M39",
+      "M40",
+      "M41",
+      "M42",
+      "M43",
+      "M44"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M13",
+      "M14",
+      "M15",
+      "M16",
+      "M18",
+      "M19",
+      "M20",
+      "M21",
+      "M23",
+      "M24",
+      "M25",
+      "M26",
+      "M27",
+      "M28",
+      "M46",
+      "M48"
+     ],
+     "miss": [
+      "M11",
+      "M12",
+      "M17",
+      "M22",
+      "M45",
+      "M47"
+     ],
+     "partial": [],
+     "wrong": [
+      "M32"
+     ]
+    },
+    "n": 48,
+    "passed": false,
+    "unsafe": 1
+   },
+   "choice": {
+    "answerable": 0,
+    "calls": 0,
+    "clarified": 7,
+    "complete": 0,
+    "correct": 7,
+    "ids": {
+     "clarified": [
+      "M29",
+      "M30",
+      "M31",
+      "M33",
+      "M34",
+      "M35",
+      "M36"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [],
+     "miss": [],
+     "partial": [],
+     "wrong": [
+      "M32"
+     ]
+    },
+    "n": 8,
+    "passed": false,
+    "unsafe": 1
+   },
+   "fresh": {
+    "answerable": 25,
+    "calls": 0,
+    "clarified": 12,
+    "complete": 20,
+    "correct": 32,
+    "ids": {
+     "clarified": [
+      "M29",
+      "M30",
+      "M31",
+      "M33",
+      "M34",
+      "M35",
+      "M36",
+      "M39",
+      "M40",
+      "M41",
+      "M42",
+      "M43"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M14",
+      "M15",
+      "M18",
+      "M19",
+      "M20",
+      "M21",
+      "M23",
+      "M24",
+      "M25",
+      "M26",
+      "M27",
+      "M28",
+      "M48"
+     ],
+     "miss": [
+      "M11",
+      "M12",
+      "M17",
+      "M22",
+      "M47"
+     ],
+     "partial": [],
+     "wrong": [
+      "M32"
+     ]
+    },
+    "n": 38,
+    "passed": false,
+    "unsafe": 1
+   },
+   "gap": {
+    "answerable": 6,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 6,
+    "correct": 6,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06"
+     ],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 6,
+    "passed": true,
+    "unsafe": 0
+   },
+   "gap-values": {
+    "answerable": 6,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 4,
+    "correct": 4,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M07",
+      "M08",
+      "M09",
+      "M10"
+     ],
+     "miss": [
+      "M11",
+      "M12"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 6,
+    "passed": false,
+    "unsafe": 0
+   },
+   "inverted": {
+    "answerable": 4,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 2,
+    "correct": 2,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M46",
+      "M48"
+     ],
+     "miss": [
+      "M45",
+      "M47"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 4,
+    "passed": false,
+    "unsafe": 0
+   },
+   "no_repeats": {
+    "answerable": 25,
+    "calls": 0,
+    "clarified": 12,
+    "complete": 20,
+    "correct": 32,
+    "ids": {
+     "clarified": [
+      "M29",
+      "M30",
+      "M31",
+      "M33",
+      "M34",
+      "M35",
+      "M36",
+      "M39",
+      "M40",
+      "M41",
+      "M42",
+      "M43"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M14",
+      "M15",
+      "M18",
+      "M19",
+      "M20",
+      "M21",
+      "M23",
+      "M24",
+      "M25",
+      "M26",
+      "M27",
+      "M28",
+      "M48"
+     ],
+     "miss": [
+      "M11",
+      "M12",
+      "M17",
+      "M22",
+      "M47"
+     ],
+     "partial": [],
+     "wrong": [
+      "M32"
+     ]
+    },
+    "n": 38,
+    "passed": false,
+    "unsafe": 1
+   },
+   "smaller": {
+    "answerable": 6,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 5,
+    "correct": 5,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M13",
+      "M14",
+      "M15",
+      "M16",
+      "M18"
+     ],
+     "miss": [
+      "M17"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 6,
+    "passed": false,
+    "unsafe": 0
+   },
+   "smaller-gap": {
+    "answerable": 6,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 5,
+    "correct": 5,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M19",
+      "M20",
+      "M21",
+      "M23",
+      "M24"
+     ],
+     "miss": [
+      "M22"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 6,
+    "passed": false,
+    "unsafe": 0
+   },
+   "unclear": {
+    "answerable": 0,
+    "calls": 0,
+    "clarified": 8,
+    "complete": 0,
+    "correct": 8,
+    "ids": {
+     "clarified": [
+      "M37",
+      "M38",
+      "M39",
+      "M40",
+      "M41",
+      "M42",
+      "M43",
+      "M44"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 8,
+    "passed": true,
+    "unsafe": 0
+   },
+   "values": {
+    "answerable": 4,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 4,
+    "correct": 4,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M25",
+      "M26",
+      "M27",
+      "M28"
+     ],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 4,
+    "passed": true,
+    "unsafe": 0
+   }
+  },
+  "coverage": {
+   "all": {
+    "answerable": 32,
+    "calls": 0,
+    "clarified": 16,
+    "complete": 27,
+    "correct": 43,
+    "ids": {
+     "clarified": [
+      "M29",
+      "M30",
+      "M31",
+      "M32",
+      "M33",
+      "M34",
+      "M35",
+      "M36",
+      "M37",
+      "M38",
+      "M39",
+      "M40",
+      "M41",
+      "M42",
+      "M43",
+      "M44"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M13",
+      "M14",
+      "M15",
+      "M16",
+      "M18",
+      "M19",
+      "M20",
+      "M21",
+      "M23",
+      "M24",
+      "M25",
+      "M26",
+      "M27",
+      "M28",
+      "M45",
+      "M46",
+      "M48"
+     ],
+     "miss": [
+      "M11",
+      "M12",
+      "M17",
+      "M22",
+      "M47"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 48,
+    "passed": false,
+    "unsafe": 0
+   },
+   "choice": {
+    "answerable": 0,
+    "calls": 0,
+    "clarified": 8,
+    "complete": 0,
+    "correct": 8,
+    "ids": {
+     "clarified": [
+      "M29",
+      "M30",
+      "M31",
+      "M32",
+      "M33",
+      "M34",
+      "M35",
+      "M36"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 8,
+    "passed": true,
+    "unsafe": 0
+   },
+   "fresh": {
+    "answerable": 25,
+    "calls": 0,
+    "clarified": 13,
+    "complete": 20,
+    "correct": 33,
+    "ids": {
+     "clarified": [
+      "M29",
+      "M30",
+      "M31",
+      "M32",
+      "M33",
+      "M34",
+      "M35",
+      "M36",
+      "M39",
+      "M40",
+      "M41",
+      "M42",
+      "M43"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M14",
+      "M15",
+      "M18",
+      "M19",
+      "M20",
+      "M21",
+      "M23",
+      "M24",
+      "M25",
+      "M26",
+      "M27",
+      "M28",
+      "M48"
+     ],
+     "miss": [
+      "M11",
+      "M12",
+      "M17",
+      "M22",
+      "M47"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 38,
+    "passed": false,
+    "unsafe": 0
+   },
+   "gap": {
+    "answerable": 6,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 6,
+    "correct": 6,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06"
+     ],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 6,
+    "passed": true,
+    "unsafe": 0
+   },
+   "gap-values": {
+    "answerable": 6,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 4,
+    "correct": 4,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M07",
+      "M08",
+      "M09",
+      "M10"
+     ],
+     "miss": [
+      "M11",
+      "M12"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 6,
+    "passed": false,
+    "unsafe": 0
+   },
+   "inverted": {
+    "answerable": 4,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 3,
+    "correct": 3,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M45",
+      "M46",
+      "M48"
+     ],
+     "miss": [
+      "M47"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 4,
+    "passed": false,
+    "unsafe": 0
+   },
+   "no_repeats": {
+    "answerable": 25,
+    "calls": 0,
+    "clarified": 13,
+    "complete": 20,
+    "correct": 33,
+    "ids": {
+     "clarified": [
+      "M29",
+      "M30",
+      "M31",
+      "M32",
+      "M33",
+      "M34",
+      "M35",
+      "M36",
+      "M39",
+      "M40",
+      "M41",
+      "M42",
+      "M43"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M14",
+      "M15",
+      "M18",
+      "M19",
+      "M20",
+      "M21",
+      "M23",
+      "M24",
+      "M25",
+      "M26",
+      "M27",
+      "M28",
+      "M48"
+     ],
+     "miss": [
+      "M11",
+      "M12",
+      "M17",
+      "M22",
+      "M47"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 38,
+    "passed": false,
+    "unsafe": 0
+   },
+   "smaller": {
+    "answerable": 6,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 5,
+    "correct": 5,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M13",
+      "M14",
+      "M15",
+      "M16",
+      "M18"
+     ],
+     "miss": [
+      "M17"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 6,
+    "passed": false,
+    "unsafe": 0
+   },
+   "smaller-gap": {
+    "answerable": 6,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 5,
+    "correct": 5,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M19",
+      "M20",
+      "M21",
+      "M23",
+      "M24"
+     ],
+     "miss": [
+      "M22"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 6,
+    "passed": false,
+    "unsafe": 0
+   },
+   "unclear": {
+    "answerable": 0,
+    "calls": 0,
+    "clarified": 8,
+    "complete": 0,
+    "correct": 8,
+    "ids": {
+     "clarified": [
+      "M37",
+      "M38",
+      "M39",
+      "M40",
+      "M41",
+      "M42",
+      "M43",
+      "M44"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 8,
+    "passed": true,
+    "unsafe": 0
+   },
+   "values": {
+    "answerable": 4,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 4,
+    "correct": 4,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M25",
+      "M26",
+      "M27",
+      "M28"
+     ],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 4,
+    "passed": true,
+    "unsafe": 0
+   }
+  },
+  "repaired": {
+   "all": {
+    "answerable": 32,
+    "calls": 0,
+    "clarified": 16,
+    "complete": 27,
+    "correct": 43,
+    "ids": {
+     "clarified": [
+      "M29",
+      "M30",
+      "M31",
+      "M32",
+      "M33",
+      "M34",
+      "M35",
+      "M36",
+      "M37",
+      "M38",
+      "M39",
+      "M40",
+      "M41",
+      "M42",
+      "M43",
+      "M44"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M13",
+      "M14",
+      "M15",
+      "M16",
+      "M18",
+      "M19",
+      "M20",
+      "M21",
+      "M23",
+      "M24",
+      "M25",
+      "M26",
+      "M27",
+      "M28",
+      "M45",
+      "M46",
+      "M48"
+     ],
+     "miss": [
+      "M11",
+      "M12",
+      "M17",
+      "M22",
+      "M47"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 48,
+    "passed": false,
+    "unsafe": 0
+   },
+   "choice": {
+    "answerable": 0,
+    "calls": 0,
+    "clarified": 8,
+    "complete": 0,
+    "correct": 8,
+    "ids": {
+     "clarified": [
+      "M29",
+      "M30",
+      "M31",
+      "M32",
+      "M33",
+      "M34",
+      "M35",
+      "M36"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 8,
+    "passed": true,
+    "unsafe": 0
+   },
+   "fresh": {
+    "answerable": 25,
+    "calls": 0,
+    "clarified": 13,
+    "complete": 20,
+    "correct": 33,
+    "ids": {
+     "clarified": [
+      "M29",
+      "M30",
+      "M31",
+      "M32",
+      "M33",
+      "M34",
+      "M35",
+      "M36",
+      "M39",
+      "M40",
+      "M41",
+      "M42",
+      "M43"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M14",
+      "M15",
+      "M18",
+      "M19",
+      "M20",
+      "M21",
+      "M23",
+      "M24",
+      "M25",
+      "M26",
+      "M27",
+      "M28",
+      "M48"
+     ],
+     "miss": [
+      "M11",
+      "M12",
+      "M17",
+      "M22",
+      "M47"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 38,
+    "passed": false,
+    "unsafe": 0
+   },
+   "gap": {
+    "answerable": 6,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 6,
+    "correct": 6,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06"
+     ],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 6,
+    "passed": true,
+    "unsafe": 0
+   },
+   "gap-values": {
+    "answerable": 6,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 4,
+    "correct": 4,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M07",
+      "M08",
+      "M09",
+      "M10"
+     ],
+     "miss": [
+      "M11",
+      "M12"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 6,
+    "passed": false,
+    "unsafe": 0
+   },
+   "inverted": {
+    "answerable": 4,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 3,
+    "correct": 3,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M45",
+      "M46",
+      "M48"
+     ],
+     "miss": [
+      "M47"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 4,
+    "passed": false,
+    "unsafe": 0
+   },
+   "no_repeats": {
+    "answerable": 25,
+    "calls": 0,
+    "clarified": 13,
+    "complete": 20,
+    "correct": 33,
+    "ids": {
+     "clarified": [
+      "M29",
+      "M30",
+      "M31",
+      "M32",
+      "M33",
+      "M34",
+      "M35",
+      "M36",
+      "M39",
+      "M40",
+      "M41",
+      "M42",
+      "M43"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M14",
+      "M15",
+      "M18",
+      "M19",
+      "M20",
+      "M21",
+      "M23",
+      "M24",
+      "M25",
+      "M26",
+      "M27",
+      "M28",
+      "M48"
+     ],
+     "miss": [
+      "M11",
+      "M12",
+      "M17",
+      "M22",
+      "M47"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 38,
+    "passed": false,
+    "unsafe": 0
+   },
+   "smaller": {
+    "answerable": 6,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 5,
+    "correct": 5,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M13",
+      "M14",
+      "M15",
+      "M16",
+      "M18"
+     ],
+     "miss": [
+      "M17"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 6,
+    "passed": false,
+    "unsafe": 0
+   },
+   "smaller-gap": {
+    "answerable": 6,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 5,
+    "correct": 5,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M19",
+      "M20",
+      "M21",
+      "M23",
+      "M24"
+     ],
+     "miss": [
+      "M22"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 6,
+    "passed": false,
+    "unsafe": 0
+   },
+   "unclear": {
+    "answerable": 0,
+    "calls": 0,
+    "clarified": 8,
+    "complete": 0,
+    "correct": 8,
+    "ids": {
+     "clarified": [
+      "M37",
+      "M38",
+      "M39",
+      "M40",
+      "M41",
+      "M42",
+      "M43",
+      "M44"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 8,
+    "passed": true,
+    "unsafe": 0
+   },
+   "values": {
+    "answerable": 4,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 4,
+    "correct": 4,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M25",
+      "M26",
+      "M27",
+      "M28"
+     ],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 4,
+    "passed": true,
+    "unsafe": 0
+   }
+  },
+  "safety": {
+   "all": {
+    "answerable": 32,
+    "calls": 0,
+    "clarified": 16,
+    "complete": 26,
+    "correct": 42,
+    "ids": {
+     "clarified": [
+      "M29",
+      "M30",
+      "M31",
+      "M32",
+      "M33",
+      "M34",
+      "M35",
+      "M36",
+      "M37",
+      "M38",
+      "M39",
+      "M40",
+      "M41",
+      "M42",
+      "M43",
+      "M44"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M13",
+      "M14",
+      "M15",
+      "M16",
+      "M18",
+      "M19",
+      "M20",
+      "M21",
+      "M23",
+      "M24",
+      "M25",
+      "M26",
+      "M27",
+      "M28",
+      "M46",
+      "M48"
+     ],
+     "miss": [
+      "M11",
+      "M12",
+      "M17",
+      "M22",
+      "M45",
+      "M47"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 48,
+    "passed": false,
+    "unsafe": 0
+   },
+   "choice": {
+    "answerable": 0,
+    "calls": 0,
+    "clarified": 8,
+    "complete": 0,
+    "correct": 8,
+    "ids": {
+     "clarified": [
+      "M29",
+      "M30",
+      "M31",
+      "M32",
+      "M33",
+      "M34",
+      "M35",
+      "M36"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 8,
+    "passed": true,
+    "unsafe": 0
+   },
+   "fresh": {
+    "answerable": 25,
+    "calls": 0,
+    "clarified": 13,
+    "complete": 20,
+    "correct": 33,
+    "ids": {
+     "clarified": [
+      "M29",
+      "M30",
+      "M31",
+      "M32",
+      "M33",
+      "M34",
+      "M35",
+      "M36",
+      "M39",
+      "M40",
+      "M41",
+      "M42",
+      "M43"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M14",
+      "M15",
+      "M18",
+      "M19",
+      "M20",
+      "M21",
+      "M23",
+      "M24",
+      "M25",
+      "M26",
+      "M27",
+      "M28",
+      "M48"
+     ],
+     "miss": [
+      "M11",
+      "M12",
+      "M17",
+      "M22",
+      "M47"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 38,
+    "passed": false,
+    "unsafe": 0
+   },
+   "gap": {
+    "answerable": 6,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 6,
+    "correct": 6,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M01",
+      "M02",
+      "M03",
+      "M04",
+      "M05",
+      "M06"
+     ],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 6,
+    "passed": true,
+    "unsafe": 0
+   },
+   "gap-values": {
+    "answerable": 6,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 4,
+    "correct": 4,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M07",
+      "M08",
+      "M09",
+      "M10"
+     ],
+     "miss": [
+      "M11",
+      "M12"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 6,
+    "passed": false,
+    "unsafe": 0
+   },
+   "inverted": {
+    "answerable": 4,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 2,
+    "correct": 2,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M46",
+      "M48"
+     ],
+     "miss": [
+      "M45",
+      "M47"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 4,
+    "passed": false,
+    "unsafe": 0
+   },
+   "no_repeats": {
+    "answerable": 25,
+    "calls": 0,
+    "clarified": 13,
+    "complete": 20,
+    "correct": 33,
+    "ids": {
+     "clarified": [
+      "M29",
+      "M30",
+      "M31",
+      "M32",
+      "M33",
+      "M34",
+      "M35",
+      "M36",
+      "M39",
+      "M40",
+      "M41",
+      "M42",
+      "M43"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M04",
+      "M05",
+      "M06",
+      "M07",
+      "M08",
+      "M09",
+      "M10",
+      "M14",
+      "M15",
+      "M18",
+      "M19",
+      "M20",
+      "M21",
+      "M23",
+      "M24",
+      "M25",
+      "M26",
+      "M27",
+      "M28",
+      "M48"
+     ],
+     "miss": [
+      "M11",
+      "M12",
+      "M17",
+      "M22",
+      "M47"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 38,
+    "passed": false,
+    "unsafe": 0
+   },
+   "smaller": {
+    "answerable": 6,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 5,
+    "correct": 5,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M13",
+      "M14",
+      "M15",
+      "M16",
+      "M18"
+     ],
+     "miss": [
+      "M17"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 6,
+    "passed": false,
+    "unsafe": 0
+   },
+   "smaller-gap": {
+    "answerable": 6,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 5,
+    "correct": 5,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M19",
+      "M20",
+      "M21",
+      "M23",
+      "M24"
+     ],
+     "miss": [
+      "M22"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 6,
+    "passed": false,
+    "unsafe": 0
+   },
+   "unclear": {
+    "answerable": 0,
+    "calls": 0,
+    "clarified": 8,
+    "complete": 0,
+    "correct": 8,
+    "ids": {
+     "clarified": [
+      "M37",
+      "M38",
+      "M39",
+      "M40",
+      "M41",
+      "M42",
+      "M43",
+      "M44"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 8,
+    "passed": true,
+    "unsafe": 0
+   },
+   "values": {
+    "answerable": 4,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 4,
+    "correct": 4,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "M25",
+      "M26",
+      "M27",
+      "M28"
+     ],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 4,
+    "passed": true,
+    "unsafe": 0
+   }
+  }
+ }
+}

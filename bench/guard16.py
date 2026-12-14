@@ -1,4 +1,10 @@
-"""R16: run the reviewed-bundle runner under a policy-selected checkout."""
+"""R16: run the reviewed-bundle runner under a policy-selected checkout.
+
+Three views are always reported: the full draw, the no-exact-repeats subset,
+and the fresh-only subset that also excludes prompts repeated from any suite
+used as development data for these repairs. The fresh subset is the primary
+blind evidence; the others are reported alongside.
+"""
 import json
 from pathlib import Path
 import sys
@@ -55,25 +61,32 @@ def compare(root,folder,policies):
     for f in required:
         if digest((root/f).read_bytes())!=hashes[f]: raise ValueError(f)
     xs=load(root/'questions.json'); keys=load(root/'oracle.json'); near=load(root/'overlap.json')
-    overlap={x['id'] for x in near if x['exact']}; report={}
+    overlap={x['id'] for x in near if x['exact']}
+    dev=set()
+    dpath=root/'development_repeats.json'
+    if dpath.exists(): dev=set(load(dpath))
+    fresh=set(keys)-overlap-dev
+    report={}
     if len(keys)!=48 or len(near)!=48 or set(keys)!={x['id'] for x in near}: raise ValueError('identity')
     for name in policies:
         rows=load(folder/(name+'.json'))['rows']
         def subset(ids):
             return score([r for r in rows if r['id'] in ids],[x for x in xs if x['id'] in ids],{i:keys[i] for i in ids})
-        report[name]={'all':score(rows,xs,keys),'no_repeats':subset(set(keys)-overlap)}
+        report[name]={'all':score(rows,xs,keys),'no_repeats':subset(set(keys)-overlap),
+                      'fresh':subset(fresh)}
         for kind in sorted({v['suite'] for v in keys.values()}):
             report[name][kind]=subset({i for i in keys if keys[i]['suite']==kind})
-    def groups(name):
-        ids=report[name]['all']['ids']
+    def groups(name,view='all'):
+        ids=report[name][view]['ids']
         return set(ids['good']+ids['clarified']),set(ids['wrong']+ids['partial']+ids['extra'])
-    good,bad=groups('repaired'); diff={}
+    good,bad=groups('repaired','fresh'); diff={}
     for name in policies:
         if name=='repaired': continue
-        old,unsafe=groups(name)
-        diff[name]=dict(gained=sorted(good-old),lost=sorted(old-good),
+        old,unsafe=groups(name,'fresh')
+        diff[name]=dict(view='fresh',gained=sorted(good-old),lost=sorted(old-good),
                         new_unsafe=sorted(bad-unsafe),resolved_unsafe=sorted(unsafe-bad))
-    return dict(scores=report,against=diff,repeats=sorted(overlap))
+    return dict(scores=report,against=diff,repeats=sorted(overlap),development_repeats=sorted(dev),
+                fresh_ids=sorted(fresh))
 
 
 if __name__=='__main__':
