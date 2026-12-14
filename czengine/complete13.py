@@ -88,13 +88,26 @@ def decompose(q):
     # Reject the whole request even if one other clause could be executed.
     # Preserve the subject in “Which of North and South is smaller?”
     auxiliary = r'(?:is|are|do|does|has|have)\b'
-    if (re.search(r'(?:^|\b(?:and|plus|also|then) )' + auxiliary, text)
+    # R16B: an inverted question with two named candidates and a comparison
+    # word is an entity choice, not a yes/no proposition: "Is it North or South
+    # that is lower?" asks which one is lower. The candidate must be the site
+    # pair itself; a yes/no question with no candidates stays out of scope.
+    inverted=re.search(r'\b(?:is|are|was|were)\s+(?:it\s+)?(?:north\s+or\s+south|south\s+or\s+north)\b',text)
+    if (inverted and bag & (LOW|WEAK_LOW)
+            and not re.search(r'\b(?:more|less|greater|bigger|larger|higher)\b',text)):
+        # An inverted entity choice names its candidates, so it satisfies the
+        # name requirement below and is not a yes/no proposition.
+        inverted=True
+    elif (re.search(r'(?:^|\b(?:and|plus|also|then) )' + auxiliary, text)
             or re.search(r'[.:;?!]\s*' + auxiliary, q, re.I)
             or re.match(r'^(?:(?:for|between|at) )?north and south ' + auxiliary, text)):
         return reject
+    else:
+        inverted=False
     gap=bool(bag & (GAPS|WEAK_GAP))
     lower=bool(bag & (LOW|WEAK_LOW))
-    if lower and not bag & NAMES and not SITE_REQUEST.search(text) and not LOWER_ONE.search(text):
+    if (lower and not bag & NAMES and not SITE_REQUEST.search(text)
+            and not LOWER_ONE.search(text) and not inverted):
         return reject
     if lower and re.search(r'\bhow (?:many|much) (?:less|fewer|lower|smaller)\b',text):
         return reject
