@@ -81,6 +81,7 @@ def measure(folder,b,block,rev):
         policy.approve('gap','Absolute difference between North and South?',5)
         policy.approve('smaller','Which is smaller, North or South?','North')
         for mode in ([b.name] if b else ['grammar','concept','bayes']):
+            path.write_text('North X1 verified stock units 3\nSouth Y2 verified stock units 8\n')
             q='Absolute difference between North and South?'
             warm=infer(b,q) if b else dict(op=intent(q,mode))
             (folder/(mode+'-warm.json')).write_text(json.dumps(warm))
