@@ -58,6 +58,14 @@ def decompose(q):
         return reject
     if re.search(r'\b(?:first|second|third) (?:one|site|entity|value|reading)\b',text):
         return reject
+    # A yes/no proposition cannot be answered by any reviewed numeric/name plan.
+    # Reject the whole request even if one other clause could be executed.
+    # Preserve the subject in “Which of North and South is smaller?”
+    auxiliary = r'(?:is|are|do|does|has|have)\b'
+    if (re.search(r'(?:^|\b(?:and|plus|also|then) )' + auxiliary, text)
+            or re.search(r'[.:;?!]\s*' + auxiliary, q, re.I)
+            or re.match(r'^(?:(?:for|between|at) )?north and south ' + auxiliary, text)):
+        return reject
     gap=bool(bag & (GAPS|WEAK_GAP))
     lower=bool(bag & (LOW|WEAK_LOW))
     if lower and not bag & NAMES and not SITE_REQUEST.search(text):
@@ -71,7 +79,9 @@ def decompose(q):
         gap=True
     primary=OPERANDS.sub(' ',primary)
     values=bool(BOTH.search(primary) or PAIR_REQUEST.search(primary))
-    if values and 'or' in bag and not lower:
+    # Only an entity choice can use "or"; output alternatives are not a union.
+    if 'or' in bag and not (lower and tokens.count('or') == 1 and
+                            'north or south' in text):
         return reject
     if re.search(r'\b(?:the |its |a )?(?:lower|smaller|lesser|lowest) '+QUANT+r'\b',text) and not bag & {'which','who','name','identify','entity','site'}:
         return reject
