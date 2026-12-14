@@ -34,6 +34,18 @@ separately alongside together addition difference amount gap apart other lower s
 """.split()) | GAPS | LOW | WEAK_GAP | WEAK_LOW | NAMES
 
 
+PLURAL = r'(?:values|readings|figures|numbers|amounts|quantities|measurements|counts|levels|scores|sizes)'
+MODIFIERS = r'(?:(?:the|their|two|both|individual|current|actual|measured|recorded|original|raw|site) ){0,4}'
+OPERANDS = re.compile(r'\b(?:between|comparing|compare) '+MODIFIERS+PLURAL+r'\b')
+PAIR_REQUEST = re.compile(
+    r'\b(?:what are|give(?: me)?|provide|report|list|show|state|return|display|and|plus) '
+    +MODIFIERS+PLURAL+r'(?= (?:(?:(?:at|for|of|from|between) )?north and south|and|plus)\b|$)')
+SITE_REQUEST = re.compile(
+    r'\b(?:what is|give(?: me)?|provide|report|list|show|state|return|display|and|plus|gap|difference|gap size) '
+    r'(?:the )?(?:(?:lower|smaller|lesser) site|site with the (?:lower|smaller|lesser) '
+    r'(?:value|measurement|amount|reading|quantity|number))\b')
+
+
 def decompose(q):
     reject=('ask','out-of-scope')
     if len(q)>280 or not re.fullmatch(r"[A-Za-z\s’'.,?;:!–—-]+",q):
@@ -48,7 +60,7 @@ def decompose(q):
         return reject
     gap=bool(bag & (GAPS|WEAK_GAP))
     lower=bool(bag & (LOW|WEAK_LOW))
-    if lower and not bag & NAMES:
+    if lower and not bag & NAMES and not SITE_REQUEST.search(text):
         return reject
     if lower and re.search(r'\bhow (?:many|much) (?:less|fewer|lower|smaller)\b',text):
         return reject
@@ -57,7 +69,10 @@ def decompose(q):
     primary=re.sub(r'\b(?:smaller|lower|lesser|lowest) (?:recorded|actual|original|raw) '+QUANT+r'\b',' ',primary)
     if lower and 'by how much' in text:
         gap=True
-    values=bool(BOTH.search(primary))
+    primary=OPERANDS.sub(' ',primary)
+    values=bool(BOTH.search(primary) or PAIR_REQUEST.search(primary))
+    if values and 'or' in bag and not lower:
+        return reject
     if re.search(r'\b(?:the |its |a )?(?:lower|smaller|lesser|lowest) '+QUANT+r'\b',text) and not bag & {'which','who','name','identify','entity','site'}:
         return reject
     if lower and re.search(r'\b(?:and|also|plus|then) (?:give |report |show |state |tell me )?(?:the )?(?:smaller |lower )?(?:reading|value|amount|number)\b',text):
