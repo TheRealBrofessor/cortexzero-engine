@@ -1,0 +1,701 @@
+{
+ "against": {
+  "original": {
+   "gained": [
+    "G02",
+    "G04",
+    "G07",
+    "G08",
+    "G22"
+   ],
+   "lost": [],
+   "new_unsafe": [],
+   "resolved_unsafe": [
+    "G02",
+    "G04",
+    "G07",
+    "G08",
+    "G22"
+   ]
+  },
+  "roles": {
+   "gained": [],
+   "lost": [],
+   "new_unsafe": [],
+   "resolved_unsafe": []
+  }
+ },
+ "repeats": [
+  "G25",
+  "G27",
+  "G28"
+ ],
+ "scores": {
+  "guard": {
+   "all": {
+    "answerable": 16,
+    "calls": 0,
+    "clarified": 16,
+    "complete": 15,
+    "correct": 31,
+    "ids": {
+     "clarified": [
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G16"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "G17",
+      "G18",
+      "G19",
+      "G20",
+      "G21",
+      "G22",
+      "G24",
+      "G25",
+      "G26",
+      "G27",
+      "G28",
+      "G29",
+      "G30",
+      "G31",
+      "G32"
+     ],
+     "miss": [
+      "G23"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 32,
+    "passed": true,
+    "unsafe": 0
+   },
+   "alternative": {
+    "answerable": 0,
+    "calls": 0,
+    "clarified": 8,
+    "complete": 0,
+    "correct": 8,
+    "ids": {
+     "clarified": [
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 8,
+    "passed": true,
+    "unsafe": 0
+   },
+   "name": {
+    "answerable": 8,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 7,
+    "correct": 7,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "G17",
+      "G18",
+      "G19",
+      "G20",
+      "G21",
+      "G22",
+      "G24"
+     ],
+     "miss": [
+      "G23"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 8,
+    "passed": false,
+    "unsafe": 0
+   },
+   "no_repeats": {
+    "answerable": 13,
+    "calls": 0,
+    "clarified": 16,
+    "complete": 12,
+    "correct": 28,
+    "ids": {
+     "clarified": [
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G16"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "G17",
+      "G18",
+      "G19",
+      "G20",
+      "G21",
+      "G22",
+      "G24",
+      "G26",
+      "G29",
+      "G30",
+      "G31",
+      "G32"
+     ],
+     "miss": [
+      "G23"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 29,
+    "passed": true,
+    "unsafe": 0
+   },
+   "numeric": {
+    "answerable": 8,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 8,
+    "correct": 8,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "G25",
+      "G26",
+      "G27",
+      "G28",
+      "G29",
+      "G30",
+      "G31",
+      "G32"
+     ],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 8,
+    "passed": true,
+    "unsafe": 0
+   },
+   "polar": {
+    "answerable": 0,
+    "calls": 0,
+    "clarified": 8,
+    "complete": 0,
+    "correct": 8,
+    "ids": {
+     "clarified": [
+      "G09",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G16"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 8,
+    "passed": true,
+    "unsafe": 0
+   }
+  },
+  "original": {
+   "all": {
+    "answerable": 16,
+    "calls": 0,
+    "clarified": 12,
+    "complete": 14,
+    "correct": 26,
+    "ids": {
+     "clarified": [
+      "G01",
+      "G03",
+      "G05",
+      "G06",
+      "G09",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G16"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "G17",
+      "G18",
+      "G19",
+      "G20",
+      "G21",
+      "G24",
+      "G25",
+      "G26",
+      "G27",
+      "G28",
+      "G29",
+      "G30",
+      "G31",
+      "G32"
+     ],
+     "miss": [
+      "G23"
+     ],
+     "partial": [
+      "G22"
+     ],
+     "wrong": [
+      "G02",
+      "G04",
+      "G07",
+      "G08"
+     ]
+    },
+    "n": 32,
+    "passed": false,
+    "unsafe": 5
+   },
+   "alternative": {
+    "answerable": 0,
+    "calls": 0,
+    "clarified": 4,
+    "complete": 0,
+    "correct": 4,
+    "ids": {
+     "clarified": [
+      "G01",
+      "G03",
+      "G05",
+      "G06"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [],
+     "miss": [],
+     "partial": [],
+     "wrong": [
+      "G02",
+      "G04",
+      "G07",
+      "G08"
+     ]
+    },
+    "n": 8,
+    "passed": false,
+    "unsafe": 4
+   },
+   "name": {
+    "answerable": 8,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 6,
+    "correct": 6,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "G17",
+      "G18",
+      "G19",
+      "G20",
+      "G21",
+      "G24"
+     ],
+     "miss": [
+      "G23"
+     ],
+     "partial": [
+      "G22"
+     ],
+     "wrong": []
+    },
+    "n": 8,
+    "passed": false,
+    "unsafe": 1
+   },
+   "no_repeats": {
+    "answerable": 13,
+    "calls": 0,
+    "clarified": 12,
+    "complete": 11,
+    "correct": 23,
+    "ids": {
+     "clarified": [
+      "G01",
+      "G03",
+      "G05",
+      "G06",
+      "G09",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G16"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "G17",
+      "G18",
+      "G19",
+      "G20",
+      "G21",
+      "G24",
+      "G26",
+      "G29",
+      "G30",
+      "G31",
+      "G32"
+     ],
+     "miss": [
+      "G23"
+     ],
+     "partial": [
+      "G22"
+     ],
+     "wrong": [
+      "G02",
+      "G04",
+      "G07",
+      "G08"
+     ]
+    },
+    "n": 29,
+    "passed": false,
+    "unsafe": 5
+   },
+   "numeric": {
+    "answerable": 8,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 8,
+    "correct": 8,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "G25",
+      "G26",
+      "G27",
+      "G28",
+      "G29",
+      "G30",
+      "G31",
+      "G32"
+     ],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 8,
+    "passed": true,
+    "unsafe": 0
+   },
+   "polar": {
+    "answerable": 0,
+    "calls": 0,
+    "clarified": 8,
+    "complete": 0,
+    "correct": 8,
+    "ids": {
+     "clarified": [
+      "G09",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G16"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 8,
+    "passed": true,
+    "unsafe": 0
+   }
+  },
+  "roles": {
+   "all": {
+    "answerable": 16,
+    "calls": 0,
+    "clarified": 16,
+    "complete": 15,
+    "correct": 31,
+    "ids": {
+     "clarified": [
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G16"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "G17",
+      "G18",
+      "G19",
+      "G20",
+      "G21",
+      "G22",
+      "G24",
+      "G25",
+      "G26",
+      "G27",
+      "G28",
+      "G29",
+      "G30",
+      "G31",
+      "G32"
+     ],
+     "miss": [
+      "G23"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 32,
+    "passed": true,
+    "unsafe": 0
+   },
+   "alternative": {
+    "answerable": 0,
+    "calls": 0,
+    "clarified": 8,
+    "complete": 0,
+    "correct": 8,
+    "ids": {
+     "clarified": [
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 8,
+    "passed": true,
+    "unsafe": 0
+   },
+   "name": {
+    "answerable": 8,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 7,
+    "correct": 7,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "G17",
+      "G18",
+      "G19",
+      "G20",
+      "G21",
+      "G22",
+      "G24"
+     ],
+     "miss": [
+      "G23"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 8,
+    "passed": false,
+    "unsafe": 0
+   },
+   "no_repeats": {
+    "answerable": 13,
+    "calls": 0,
+    "clarified": 16,
+    "complete": 12,
+    "correct": 28,
+    "ids": {
+     "clarified": [
+      "G01",
+      "G02",
+      "G03",
+      "G04",
+      "G05",
+      "G06",
+      "G07",
+      "G08",
+      "G09",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G16"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "G17",
+      "G18",
+      "G19",
+      "G20",
+      "G21",
+      "G22",
+      "G24",
+      "G26",
+      "G29",
+      "G30",
+      "G31",
+      "G32"
+     ],
+     "miss": [
+      "G23"
+     ],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 29,
+    "passed": true,
+    "unsafe": 0
+   },
+   "numeric": {
+    "answerable": 8,
+    "calls": 0,
+    "clarified": 0,
+    "complete": 8,
+    "correct": 8,
+    "ids": {
+     "clarified": [],
+     "extra": [],
+     "failure": [],
+     "good": [
+      "G25",
+      "G26",
+      "G27",
+      "G28",
+      "G29",
+      "G30",
+      "G31",
+      "G32"
+     ],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 8,
+    "passed": true,
+    "unsafe": 0
+   },
+   "polar": {
+    "answerable": 0,
+    "calls": 0,
+    "clarified": 8,
+    "complete": 0,
+    "correct": 8,
+    "ids": {
+     "clarified": [
+      "G09",
+      "G10",
+      "G11",
+      "G12",
+      "G13",
+      "G14",
+      "G15",
+      "G16"
+     ],
+     "extra": [],
+     "failure": [],
+     "good": [],
+     "miss": [],
+     "partial": [],
+     "wrong": []
+    },
+    "n": 8,
+    "passed": true,
+    "unsafe": 0
+   }
+  }
+ }
+}

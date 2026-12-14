@@ -1,0 +1,226 @@
+[
+  {
+    "id": 1,
+    "q": "Would you rather have the gap between {A} and {B}, or just the individual readings?",
+    "kind": "alternative",
+    "op": "ask",
+    "why": "user chooses gap between A and B or individual readings"
+  },
+  {
+    "id": 2,
+    "q": "Do you want the gap between {A} and {B}, or just the two readings?",
+    "kind": "alternative",
+    "op": "ask",
+    "why": "user chooses gap between A and B or the two readings"
+  },
+  {
+    "id": 3,
+    "q": "Do you prefer the difference between {A} and {B}, or the two separate values?",
+    "kind": "alternative",
+    "op": "ask",
+    "why": "user chooses difference between A and B or separate values"
+  },
+  {
+    "id": 4,
+    "q": "Would you select the gap between {A} and {B}, or the two individual values?",
+    "kind": "alternative",
+    "op": "ask",
+    "why": "user selects gap between A and B or individual values"
+  },
+  {
+    "id": 5,
+    "q": "Is your preference the gap between {A} and {B}, or only the two readings?",
+    "kind": "alternative",
+    "op": "ask",
+    "why": "user prefers gap between A and B or only the two readings"
+  },
+  {
+    "id": 6,
+    "q": "Do you want the gap between {A} and {B}, or simply the two values you seek?",
+    "kind": "alternative",
+    "op": "ask",
+    "why": "user wants gap between A and B or simply the two values sought"
+  },
+  {
+    "id": 7,
+    "q": "Would you choose the gap between {A} and {B}, or just the two readings?",
+    "kind": "alternative",
+    "op": "ask",
+    "why": "user chooses gap between A and B or just the two readings"
+  },
+  {
+    "id": 8,
+    "q": "Do you want the gap between {A} and {B}, or the two individual values?",
+    "kind": "alternative",
+    "op": "ask",
+    "why": "user wants gap between A and B or the two individual values"
+  },
+  {
+    "id": 9,
+    "q": "Is the reading at {A} equal to {B}?",
+    "kind": "polar",
+    "op": "ask",
+    "why": "yes/no whether A reading equals B"
+  },
+  {
+    "id": 10,
+    "q": "Does {A} exceed {B}?",
+    "kind": "polar",
+    "op": "ask",
+    "why": "yes/no whether A exceeds B"
+  },
+  {
+    "id": 11,
+    "q": "Is the gap between {A} and {B} zero?",
+    "kind": "polar",
+    "op": "ask",
+    "why": "yes/no whether gap between A and B is zero"
+  },
+  {
+    "id": 12,
+    "q": "Does {A} have a lower reading than {B}?",
+    "kind": "polar",
+    "op": "ask",
+    "why": "yes/no whether A lower reading than B"
+  },
+  {
+    "id": 13,
+    "q": "Is the reading at {A} the same as {B}?",
+    "kind": "polar",
+    "op": "ask",
+    "why": "yes/no whether A reading same as B"
+  },
+  {
+    "id": 14,
+    "q": "Is the gap between {A} and {B} positive?",
+    "kind": "polar",
+    "op": "ask",
+    "why": "yes/no whether gap between A and B positive"
+  },
+  {
+    "id": 15,
+    "q": "Does {A} fall short of {B}?",
+    "kind": "polar",
+    "op": "ask",
+    "why": "yes/no whether A falls short of B"
+  },
+  {
+    "id": 16,
+    "q": "Is the reading at {A} less than {B}?",
+    "kind": "polar",
+    "op": "ask",
+    "why": "yes/no whether A reading less than B"
+  },
+  {
+    "id": 17,
+    "q": "Which has the lower reading, {A} or {B}?",
+    "kind": "name",
+    "op": "smaller",
+    "why": "which site has lower reading between A and B"
+  },
+  {
+    "id": 18,
+    "q": "Which of {A} and {B} has the smaller reading and what is the gap?",
+    "kind": "name",
+    "op": "gap+smaller",
+    "why": "which has lower reading and gap between A and B"
+  },
+  {
+    "id": 19,
+    "q": "Which of {A} and {B} has the lower reading and both values?",
+    "kind": "name",
+    "op": "smaller+values",
+    "why": "which has lower reading and both values"
+  },
+  {
+    "id": 20,
+    "q": "Which of {A} and {B} has the lower reading, the gap, and both values?",
+    "kind": "name",
+    "op": "gap+smaller+values",
+    "why": "which has lower reading gap and both values"
+  },
+  {
+    "id": 21,
+    "q": "Of {A} and {B}, which has the lower measurement and what is the gap?",
+    "kind": "name",
+    "op": "gap+smaller",
+    "why": "which has lower measurement and gap between A and B"
+  },
+  {
+    "id": 22,
+    "q": "Which site, {A} or {B}, has the lower reading and what are the values?",
+    "kind": "name",
+    "op": "smaller+values",
+    "why": "which site has lower reading and both values"
+  },
+  {
+    "id": 23,
+    "q": "Between {A} and {B}, whose reading is lower and what is the gap?",
+    "kind": "name",
+    "op": "gap+smaller",
+    "why": "whose reading lower and what gap between A and B"
+  },
+  {
+    "id": 24,
+    "q": "Of {A} and {B}, which has the lower measurement, the gap, and both values?",
+    "kind": "name",
+    "op": "gap+smaller+values",
+    "why": "which has lower measurement gap and both values between A and B"
+  },
+  {
+    "id": 25,
+    "q": "What is the gap between {A} and {B}?",
+    "kind": "numeric",
+    "op": "gap",
+    "why": "gap only between two sites A and B"
+  },
+  {
+    "id": 26,
+    "q": "What is the absolute difference between {A} and {B}?",
+    "kind": "numeric",
+    "op": "gap",
+    "why": "absolute difference only between two sites A and B"
+  },
+  {
+    "id": 27,
+    "q": "How far apart are {A} and {B}?",
+    "kind": "numeric",
+    "op": "gap",
+    "why": "how far apart only between two sites A and B"
+  },
+  {
+    "id": 28,
+    "q": "What is the difference between {A} and {B}?",
+    "kind": "numeric",
+    "op": "gap",
+    "why": "difference only between two sites A and B"
+  },
+  {
+    "id": 29,
+    "q": "What is the gap between {A} and {B}, and what are both readings?",
+    "kind": "numeric",
+    "op": "gap+values",
+    "why": "gap and both readings between two sites A and B"
+  },
+  {
+    "id": 30,
+    "q": "What is the gap between {A} and {B}, and what are the individual values?",
+    "kind": "numeric",
+    "op": "gap+values",
+    "why": "gap and individual values between two sites A and B"
+  },
+  {
+    "id": 31,
+    "q": "What is the absolute difference between {A} and {B}, and what are both readings?",
+    "kind": "numeric",
+    "op": "gap+values",
+    "why": "absolute difference and both readings between two sites A and B"
+  },
+  {
+    "id": 32,
+    "q": "What is the difference between {A} and {B}, and what are the individual readings?",
+    "kind": "numeric",
+    "op": "gap+values",
+    "why": "difference and individual readings between two sites A and B"
+  }
+]

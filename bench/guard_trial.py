@@ -42,9 +42,10 @@ def score(rows,data,keys):
 
 def compare(root,folder):
     hashes=load(root/'hashes.json')
-    if set(hashes)!={'source.json','questions.json','oracle.json','overlap.json'}:raise ValueError('files')
-    for f,h in hashes.items():
-        if digest((root/f).read_bytes())!=h:raise ValueError(f)
+    required={'source.json','questions.json','oracle.json','overlap.json'}
+    if not required<=set(hashes):raise ValueError('files')
+    for f in required:
+        if digest((root/f).read_bytes())!=hashes[f]:raise ValueError(f)
     xs=load(root/'questions.json');keys=load(root/'oracle.json');near=load(root/'overlap.json')
     overlap={x['id'] for x in near if x['exact']};report={}
     if len(keys)!=32 or len(near)!=32 or set(keys)!={x['id'] for x in near}: raise ValueError('identity')
@@ -65,13 +66,18 @@ def compare(root,folder):
     return dict(scores=report,against=diff,repeats=sorted(overlap))
 
 
+def run(root,target):
+    """Execute the frozen fixture with the policy imported from `target`."""
+    if Path(complete13.__file__).resolve().parent.parent!=Path(target).resolve():
+        raise RuntimeError('wrong module')
+    b=(root/'questions.json').read_bytes()
+    if digest(b)!=load(root/'hashes.json')['questions.json']:raise ValueError('questions')
+    return dict(controller=digest(Path(complete13.__file__).read_bytes()),rows=execute(json.loads(b)))
+
+
 if __name__=='__main__':
     mode,base,other=sys.argv[1:]; root=Path(base)
-    if mode=='run':
-        if Path(complete13.__file__).resolve().parent.parent!=Path(other).resolve():raise RuntimeError('wrong module')
-        b=(root/'questions.json').read_bytes()
-        if digest(b)!=load(root/'hashes.json')['questions.json']:raise ValueError('questions')
-        result=dict(controller=digest(Path(complete13.__file__).read_bytes()),rows=execute(json.loads(b)))
+    if mode=='run':result=run(root,Path(other))
     elif mode=='score':result=compare(root,Path(other))
     else:raise ValueError(mode)
     print(json.dumps(result,sort_keys=True,indent=1))

@@ -1,0 +1,226 @@
+[
+  {
+    "exact": false,
+    "form": "would you rather have the gap between aa and bb or just the individual readings",
+    "id": "G01",
+    "prior": "what is the gap between aa and bb and their actual readings",
+    "ratio": 0.6957
+  },
+  {
+    "exact": false,
+    "form": "do you want the gap between aa and bb or just the two readings",
+    "id": "G02",
+    "prior": "report the gap between aa and bb and the lower reading",
+    "ratio": 0.7414
+  },
+  {
+    "exact": false,
+    "form": "do you prefer the difference between aa and bb or the two separate values",
+    "id": "G03",
+    "prior": "how large is the difference between aa s value and bb s value",
+    "ratio": 0.6567
+  },
+  {
+    "exact": false,
+    "form": "would you select the gap between aa and bb or the two individual values",
+    "id": "G04",
+    "prior": "what is the gap between aa and bb and their actual readings",
+    "ratio": 0.6462
+  },
+  {
+    "exact": false,
+    "form": "is your preference the gap between aa and bb or only the two readings",
+    "id": "G05",
+    "prior": "report the gap between aa and bb and the lower reading",
+    "ratio": 0.7317
+  },
+  {
+    "exact": false,
+    "form": "do you want the gap between aa and bb or simply the two values you seek",
+    "id": "G06",
+    "prior": "give me the gap between aa and bb and the value of aa",
+    "ratio": 0.6613
+  },
+  {
+    "exact": false,
+    "form": "would you choose the gap between aa and bb or just the two readings",
+    "id": "G07",
+    "prior": "what is the gap between aa and bb and the readings",
+    "ratio": 0.735
+  },
+  {
+    "exact": false,
+    "form": "do you want the gap between aa and bb or the two individual values",
+    "id": "G08",
+    "prior": "what is the gap between aa and bb and their actual readings",
+    "ratio": 0.64
+  },
+  {
+    "exact": false,
+    "form": "is the reading at aa equal to bb",
+    "id": "G09",
+    "prior": "what is the lower reading at aa and bb",
+    "ratio": 0.7143
+  },
+  {
+    "exact": false,
+    "form": "does aa exceed bb",
+    "id": "G10",
+    "prior": "does aa exceed bb or vice versa",
+    "ratio": 0.7083
+  },
+  {
+    "exact": false,
+    "form": "is the gap between aa and bb zero",
+    "id": "G11",
+    "prior": "is the gap between aa and bb not zero",
+    "ratio": 0.9429
+  },
+  {
+    "exact": false,
+    "form": "does aa have a lower reading than bb",
+    "id": "G12",
+    "prior": "does aa not have a smaller value than bb",
+    "ratio": 0.7368
+  },
+  {
+    "exact": false,
+    "form": "is the reading at aa the same as bb",
+    "id": "G13",
+    "prior": "what is the lower reading at aa and bb",
+    "ratio": 0.6849
+  },
+  {
+    "exact": false,
+    "form": "is the gap between aa and bb positive",
+    "id": "G14",
+    "prior": "is the gap between aa and bb not zero",
+    "ratio": 0.8649
+  },
+  {
+    "exact": false,
+    "form": "does aa fall short of bb",
+    "id": "G15",
+    "prior": "is aa equivalent to bb",
+    "ratio": 0.5652
+  },
+  {
+    "exact": false,
+    "form": "is the reading at aa less than bb",
+    "id": "G16",
+    "prior": "what is the lower reading at aa and bb",
+    "ratio": 0.7324
+  },
+  {
+    "exact": false,
+    "form": "which has the lower reading aa or bb",
+    "id": "G17",
+    "prior": "which site has the smaller reading aa or bb",
+    "ratio": 0.8608
+  },
+  {
+    "exact": false,
+    "form": "which of aa and bb has the smaller reading and what is the gap",
+    "id": "G18",
+    "prior": "which of aa and bb trails and what is the gap",
+    "ratio": 0.7664
+  },
+  {
+    "exact": false,
+    "form": "which of aa and bb has the lower reading and both values",
+    "id": "G19",
+    "prior": "which of aa and bb has the lower recorded value",
+    "ratio": 0.835
+  },
+  {
+    "exact": false,
+    "form": "which of aa and bb has the lower reading the gap and both values",
+    "id": "G20",
+    "prior": "which of aa and bb has the lower recorded value",
+    "ratio": 0.7928
+  },
+  {
+    "exact": false,
+    "form": "of aa and bb which has the lower measurement and what is the gap",
+    "id": "G21",
+    "prior": "of aa and bb which has the lesser measured value",
+    "ratio": 0.75
+  },
+  {
+    "exact": false,
+    "form": "which site aa or bb has the lower reading and what are the values",
+    "id": "G22",
+    "prior": "which entity aa or bb has the lower value",
+    "ratio": 0.6981
+  },
+  {
+    "exact": false,
+    "form": "between aa and bb whose reading is lower and what is the gap",
+    "id": "G23",
+    "prior": "between aa and bb which is lower",
+    "ratio": 0.6522
+  },
+  {
+    "exact": false,
+    "form": "of aa and bb which has the lower measurement the gap and both values",
+    "id": "G24",
+    "prior": "of aa and bb which has the lesser measured value",
+    "ratio": 0.7759
+  },
+  {
+    "exact": true,
+    "form": "what is the gap between aa and bb",
+    "id": "G25",
+    "prior": "what is the gap between aa and bb",
+    "ratio": 1.0
+  },
+  {
+    "exact": false,
+    "form": "what is the absolute difference between aa and bb",
+    "id": "G26",
+    "prior": "what is the absolute size difference between aa and bb",
+    "ratio": 0.9515
+  },
+  {
+    "exact": true,
+    "form": "how far apart are aa and bb",
+    "id": "G27",
+    "prior": "how far apart are aa and bb",
+    "ratio": 1.0
+  },
+  {
+    "exact": true,
+    "form": "what is the difference between aa and bb",
+    "id": "G28",
+    "prior": "what is the difference between aa and bb",
+    "ratio": 1.0
+  },
+  {
+    "exact": false,
+    "form": "what is the gap between aa and bb and what are both readings",
+    "id": "G29",
+    "prior": "what is the gap between aa and bb and the readings",
+    "ratio": 0.8909
+  },
+  {
+    "exact": false,
+    "form": "what is the gap between aa and bb and what are the individual values",
+    "id": "G30",
+    "prior": "what is the gap between aa and bb and the readings",
+    "ratio": 0.7627
+  },
+  {
+    "exact": false,
+    "form": "what is the absolute difference between aa and bb and what are both readings",
+    "id": "G31",
+    "prior": "what is the absolute size difference between aa and bb",
+    "ratio": 0.7538
+  },
+  {
+    "exact": false,
+    "form": "what is the difference between aa and bb and what are the individual readings",
+    "id": "G32",
+    "prior": "what is the gap between aa and bb and their actual readings",
+    "ratio": 0.75
+  }
+]
