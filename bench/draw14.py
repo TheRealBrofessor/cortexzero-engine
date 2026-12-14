@@ -15,6 +15,7 @@ STRATA = (('alternative',8,'ask'),('polar',8,'ask'),('gap',6,'gap'),('gap-values
           ('possessive',4,'smaller+gap'))
 PLANS = {'ask':set(),'gap':{'gap'},'gap+values':{'gap','values'},'smaller':{'smaller'},
          'smaller+gap':{'smaller','gap'},'values':{'values'}}
+KINDS = {kind for kind,_,_ in STRATA}
 SEED = 14041
 
 
@@ -31,6 +32,7 @@ def validate(x):
     if type(x['id']) is not int or not 1<=x['id']<=48: raise ValueError('id')
     if not all(isinstance(x[k],str) and x[k].strip() for k in ('kind','q','op','why')):
         raise ValueError('text')
+    if x['kind'] not in KINDS: raise ValueError('kind')
     if x['op'] not in PLANS: raise ValueError('op')
     q=x['q']
     if (q.count('{A}')!=1 or q.count('{B}')!=1 or q.index('{A}')>=q.index('{B}') or
@@ -54,10 +56,9 @@ def reference_set():
                 if isinstance(spec,dict) and 'q' in spec: pool.add(normalize(spec['q']))
             elif isinstance(item,list) and len(item)>1 and isinstance(item[1],str):
                 pool.add(normalize(item[1]))
-    for name in ('r13g/questions.json',):
-        path=ROOT/name
-        if path.exists():
-            for item in json.loads(path.read_text()): pool.add(normalize(item['q']))
+    path=ROOT/'r13g/questions.json'
+    if path.exists():
+        for item in json.loads(path.read_text()): pool.add(normalize(item['q']))
     for name in ('test_complete13.py','test_output_roles.py','test_request_guards.py','test_draw_guard13.py'):
         path=ROOT.parent/'tests'/name
         if not path.exists(): continue
