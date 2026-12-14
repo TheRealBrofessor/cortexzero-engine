@@ -45,7 +45,7 @@ def main(root,folder):
             n=sum(bool(oracle[i]['outputs']) for i in ids)
             good=counts['good']; ask=counts['clarified']
             bad=counts['wrong']+counts['partial']+counts['extra']
-            res[label]=dict(correct=good+ask,complete=good,clarified=ask,unsafe=bad,
+            res[label]=dict(n=len(ids),correct=good+ask,complete=good,clarified=ask,unsafe=bad,
                             answerable=n,miss=counts['miss'],failure=counts['failure'],
                             passed=not bad and not counts['failure'] and 10*good>=9*n
                                    and ask==len(ids)-n)

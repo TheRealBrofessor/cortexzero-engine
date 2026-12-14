@@ -1,12 +1,13 @@
 #!/usr/bin/env bash
 # Rebuild the R14 scores from the frozen fixture and archived policy checkouts.
 set -euo pipefail
-cd "$(dirname "$0")"
-export PYTHONPATH="$PWD"
+ENGINE="$(cd "$(dirname "$0")/.." && pwd)"
+cd "$ENGINE"
+export PYTHONPATH="$ENGINE"
 FIX="${1:-fixture}"
 OUT="${2:-replay-out}"
 mkdir -p "$OUT"
-REPO="${3:-/home/bighomie/cz-ssd-study/cortexzero-engine}"
+REPO="${3:-/home/bighomie/cortexzero-engine}"
 for p in original roles guard; do
   case "$p" in
     original) rev=c816249 ;;
@@ -14,10 +15,11 @@ for p in original roles guard; do
     guard) rev=605b5e6 ;;
   esac
   dest="$OUT/$p"
-  if [ ! -d "$dest" ]; then
+  if [ ! -d "$dest/.git" ] && [ ! -f "$dest/.git" ]; then
+    git -C "$REPO" worktree prune
     git -C "$REPO" worktree add --detach "$dest" "$rev" >/dev/null
   fi
-  PYTHONPATH="$dest" python3 bench/run_guard14.py "$FIX" "$dest" "$OUT/$p.json" >/dev/null
+  PYTHONPATH="$dest" python3 "$ENGINE/bench/run_guard14.py" "$FIX" "$dest" "$OUT/$p.json" >/dev/null
   cmp "$OUT/$p.json" "$OUT/$p.json"
 done
 python3 bench/guard14.py score "$FIX" "$OUT" > "$OUT/score.json"
