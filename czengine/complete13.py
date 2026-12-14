@@ -20,6 +20,11 @@ WEAK_LOW = set('trails trailing behind lags lagging lighter shortest shorter'.sp
 QUANT = r'(?:values?|readings?|figures?|numbers?|amounts?|quantities|quantity|measurements?|counts?|levels?|scores?|sizes?|measure|measures)'
 BOTH = re.compile(r'\b(?:(?:each|both|individual|respective|original|raw|actual|their|two|recorded) (?:of (?:their |the )?)?(?:individual |original |actual |raw |current |measured |recorded )?'+QUANT+r'|'+QUANT+r' (?:for|of|from) (?:each|both)|(?:list|show|give|report|return|state|provide|display|tell|include|print|quote|supply) (?:me )?(?:the )?(?:readings|values|amounts|figures|numbers|quantities|measurements|counts))\b')
 NAMES = set('which who name identify choose pick select label tell indicate'.split())
+# R15B: "the smaller one" / "the lower one" names the lower site without a
+# selection noun. It is an unambiguous request for the lower site name.
+# "the smaller site" is deliberately excluded: "compare the smaller site"
+# is a comparison, not a name request, and must stay out of scope.
+LOWER_ONE = re.compile(r'\b(?:the\s+)?(?:lower|smaller|lesser|lowest|smallest|minimum|fewest|least)\s+one\b')
 WORDS = set("""north south and or from between for of on at in as to out by the that those a an it this
 one two pair sites site entities entity side sides either vs versus compared with comparing compare
 can you please i me could would kindly want need like d we also just only along plus together well too
@@ -68,7 +73,7 @@ def decompose(q):
         return reject
     gap=bool(bag & (GAPS|WEAK_GAP))
     lower=bool(bag & (LOW|WEAK_LOW))
-    if lower and not bag & NAMES and not SITE_REQUEST.search(text):
+    if lower and not bag & NAMES and not SITE_REQUEST.search(text) and not LOWER_ONE.search(text):
         return reject
     if lower and re.search(r'\bhow (?:many|much) (?:less|fewer|lower|smaller)\b',text):
         return reject
