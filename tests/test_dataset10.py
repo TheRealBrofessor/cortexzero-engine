@@ -15,3 +15,4 @@ def test_frozen_dataset():
         assert x['q'].count('{A}')==x['q'].count('{B}')==1
         assert x['q'].index('{A}')<x['q'].index('{B}')
         assert isinstance(x['why'],str) and x['why']
+        assert x['op'] in ('gap','smaller','ask')
