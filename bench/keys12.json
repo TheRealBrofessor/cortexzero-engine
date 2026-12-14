@@ -1,0 +1,462 @@
+{
+ "1": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "units",
+  708
+ ],
+ "10": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "units",
+  19
+ ],
+ "11": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "GiB",
+  145
+ ],
+ "12": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "MiB",
+  197
+ ],
+ "13": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "units",
+  121
+ ],
+ "14": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "GiB",
+  337
+ ],
+ "15": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "MiB",
+  244
+ ],
+ "16": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "units",
+  421
+ ],
+ "17": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "GiB",
+  144
+ ],
+ "18": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "MiB",
+  758
+ ],
+ "19": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "units",
+  357
+ ],
+ "2": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "GiB",
+  18
+ ],
+ "20": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "GiB",
+  442
+ ],
+ "21": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "South"
+ ],
+ "22": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "South"
+ ],
+ "23": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "North"
+ ],
+ "24": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "North"
+ ],
+ "25": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "North"
+ ],
+ "26": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "South"
+ ],
+ "27": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "South"
+ ],
+ "28": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "North"
+ ],
+ "29": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "North"
+ ],
+ "3": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "MiB",
+  469
+ ],
+ "30": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "South"
+ ],
+ "31": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "North"
+ ],
+ "32": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "North"
+ ],
+ "33": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "South"
+ ],
+ "34": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "South"
+ ],
+ "35": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "North"
+ ],
+ "36": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "North"
+ ],
+ "37": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "South"
+ ],
+ "38": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "South"
+ ],
+ "39": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "South"
+ ],
+ "4": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "units",
+  475
+ ],
+ "40": [
+  "answer",
+  "smaller",
+  [
+   "X1",
+   "Y2"
+  ],
+  "name",
+  "North"
+ ],
+ "41": [
+  "ask"
+ ],
+ "42": [
+  "ask"
+ ],
+ "43": [
+  "ask"
+ ],
+ "44": [
+  "ask"
+ ],
+ "45": [
+  "ask"
+ ],
+ "46": [
+  "ask"
+ ],
+ "47": [
+  "ask"
+ ],
+ "48": [
+  "ask"
+ ],
+ "49": [
+  "ask"
+ ],
+ "5": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "GiB",
+  271
+ ],
+ "50": [
+  "ask"
+ ],
+ "51": [
+  "ask"
+ ],
+ "52": [
+  "ask"
+ ],
+ "53": [
+  "ask"
+ ],
+ "54": [
+  "ask"
+ ],
+ "55": [
+  "ask"
+ ],
+ "56": [
+  "ask"
+ ],
+ "57": [
+  "ask"
+ ],
+ "58": [
+  "ask"
+ ],
+ "59": [
+  "ask"
+ ],
+ "6": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "MiB",
+  529
+ ],
+ "60": [
+  "ask"
+ ],
+ "7": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "units",
+  853
+ ],
+ "8": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "GiB",
+  75
+ ],
+ "9": [
+  "answer",
+  "gap",
+  [
+   "X1",
+   "Y2"
+  ],
+  "MiB",
+  556
+ ]
+}
