@@ -2,6 +2,8 @@
 
 **More capability. Same model.**
 
+**Round 14 · offline validation.** The candidate completed 22/32 answerable requests and returned one partial answer. It failed the [predeclared gate](bench/PROTOCOL14.md). See [the scorecard](results/score.json) and [the independent audit](results/audit.json). Run `bash bench/replay14.sh` from this branch in a full clone with Python 3.12, Git, Bash and `cmp`. It reads the three historical controllers from Git and writes a fresh output directory; no model is launched. [Standalone ZIP and corrections](https://github.com/TheRealBrofessor/cortexzero-engine/tree/research/round13-evidence/bench/round14) are on the evidence branch.
+
 Research branch: [Reviewed procedure memory, InferSSD compatibility and CPU experiments](docs/procedure-memory.md). Opt-in, not a release or a change to default routing.
 
 CortexZero is a help engine that lets a *tiny* language model, about 1 billion parameters, small enough to run
