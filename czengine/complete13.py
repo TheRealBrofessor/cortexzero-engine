@@ -79,6 +79,21 @@ def decompose(q):
         gap=True
     primary=OPERANDS.sub(' ',primary)
     values=bool(BOTH.search(primary) or PAIR_REQUEST.search(primary))
+    # R15A: a coordinated plural output noun is itself a request for both readings.
+    # "difference and values please." carries no verb, so the paired-request rule
+    # missed it and the engine returned only the gap. A partial answer is unsafe.
+    coordinated=re.compile(r'\b(?:and|plus|also|along with|alongside|together with) '
+                           r'(?:the )?(?:both |two |individual |respective |recorded |original |raw )?'
+                           +PLURAL+r'\b')
+    if not values and (gap or lower) and coordinated.search(primary):
+        values=True
+    # R15A: never answer a compound request partially. If a plural output noun is
+    # coordinated with another output request but no values plan was selected,
+    # abstain rather than returning a single field.
+    if not values and (gap or lower) and re.search(
+            r'\b(?:and|plus|also|with) (?:the )?(?:both |two |individual |respective )?'
+            +PLURAL+r'\b',primary):
+        return reject
     # Only an entity choice can use "or"; output alternatives are not a union.
     if 'or' in bag and not (lower and tokens.count('or') == 1 and
                             'north or south' in text):
