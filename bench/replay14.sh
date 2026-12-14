@@ -1,10 +1,13 @@
 #!/usr/bin/env bash
 # Rebuild the R14 scores from the frozen fixture and archived policy checkouts.
 set -euo pipefail
+ORIG="$PWD"
+FIX="${1:-fixture}"
+if [ ! -e "$FIX" ] && [ -e "$ORIG/$FIX" ]; then FIX="$ORIG/$FIX"; fi
+FIX="$(cd "$(dirname "$FIX")" && pwd)/$(basename "$FIX")"
 ENGINE="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ENGINE"
 export PYTHONPATH="$ENGINE"
-FIX="${1:-fixture}"
 OUT="${2:-replay-out}"
 mkdir -p "$OUT"
 REPO="${3:-/home/bighomie/cortexzero-engine}"
