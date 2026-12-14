@@ -1,0 +1,338 @@
+[
+  {
+    "exact": false,
+    "form": "aa and bb the gap or the smaller one",
+    "id": "H01",
+    "prior": "aa or bb the smaller one",
+    "ratio": 0.7333
+  },
+  {
+    "exact": false,
+    "form": "aa and bb the difference or both readings",
+    "id": "H02",
+    "prior": "for aa and bb give me the differential and both readings",
+    "ratio": 0.7629
+  },
+  {
+    "exact": false,
+    "form": "aa and bb smaller or values",
+    "id": "H03",
+    "prior": "of aa and bb which has the smaller value",
+    "ratio": 0.6866
+  },
+  {
+    "exact": false,
+    "form": "aa and bb gap or values",
+    "id": "H04",
+    "prior": "which of aa and bb has the lower value",
+    "ratio": 0.6557
+  },
+  {
+    "exact": false,
+    "form": "aa and bb smaller or gap",
+    "id": "H05",
+    "prior": "aa and bb magnitude gap",
+    "ratio": 0.7234
+  },
+  {
+    "exact": false,
+    "form": "aa and bb values or gap",
+    "id": "H06",
+    "prior": "aa and bb magnitude gap",
+    "ratio": 0.7391
+  },
+  {
+    "exact": false,
+    "form": "aa and bb what the gap or the smaller one",
+    "id": "H07",
+    "prior": "what is the name of the smaller one",
+    "ratio": 0.7368
+  },
+  {
+    "exact": false,
+    "form": "aa and bb tell me the gap or the smaller one or the values",
+    "id": "H08",
+    "prior": "of aa and bb which has the smaller value",
+    "ratio": 0.6327
+  },
+  {
+    "exact": false,
+    "form": "aa and bb is the difference non zero",
+    "id": "H09",
+    "prior": "aa and bb the difference",
+    "ratio": 0.8
+  },
+  {
+    "exact": false,
+    "form": "aa and bb is one larger than the other",
+    "id": "H10",
+    "prior": "of aa and bb which is the lower",
+    "ratio": 0.5797
+  },
+  {
+    "exact": false,
+    "form": "aa and bb are they equal",
+    "id": "H11",
+    "prior": "aa and bb the outcome",
+    "ratio": 0.6667
+  },
+  {
+    "exact": false,
+    "form": "aa and bb is one the smaller one",
+    "id": "H12",
+    "prior": "aa or bb the smaller one",
+    "ratio": 0.7857
+  },
+  {
+    "exact": false,
+    "form": "aa and bb is the gap zero",
+    "id": "H13",
+    "prior": "aa and bb is the gap big",
+    "ratio": 0.8571
+  },
+  {
+    "exact": false,
+    "form": "aa and bb is one lower",
+    "id": "H14",
+    "prior": "of aa and bb which is the lower",
+    "ratio": 0.7547
+  },
+  {
+    "exact": false,
+    "form": "aa and bb is the reading different",
+    "id": "H15",
+    "prior": "aa and bb the difference",
+    "ratio": 0.7586
+  },
+  {
+    "exact": false,
+    "form": "aa and bb is one higher than the other",
+    "id": "H16",
+    "prior": "aa and bb negated not the larger",
+    "ratio": 0.6
+  },
+  {
+    "exact": false,
+    "form": "aa and bb what is the gap",
+    "id": "H17",
+    "prior": "aa and bb is the gap big",
+    "ratio": 0.8163
+  },
+  {
+    "exact": false,
+    "form": "aa and bb what is the difference",
+    "id": "H18",
+    "prior": "for aa and bb what is the difference",
+    "ratio": 0.9412
+  },
+  {
+    "exact": false,
+    "form": "aa and bb how many units difference",
+    "id": "H19",
+    "prior": "aa and bb the difference",
+    "ratio": 0.7458
+  },
+  {
+    "exact": false,
+    "form": "aa and bb what s the difference between them",
+    "id": "H20",
+    "prior": "for aa and bb what is the difference",
+    "ratio": 0.775
+  },
+  {
+    "exact": false,
+    "form": "aa and bb how far apart are they",
+    "id": "H21",
+    "prior": "how far apart are",
+    "ratio": 0.6939
+  },
+  {
+    "exact": false,
+    "form": "aa and bb what s the unsigned difference",
+    "id": "H22",
+    "prior": "aa and bb what is the magnitude difference",
+    "ratio": 0.8537
+  },
+  {
+    "exact": false,
+    "form": "aa and bb what is the gap and what are the values",
+    "id": "H23",
+    "prior": "of aa and bb which is smaller and what are their values",
+    "ratio": 0.7885
+  },
+  {
+    "exact": false,
+    "form": "aa and bb give me the difference and both readings",
+    "id": "H24",
+    "prior": "for aa and bb give me the differential and both readings",
+    "ratio": 0.9057
+  },
+  {
+    "exact": false,
+    "form": "aa and bb the gap plus the readings",
+    "id": "H25",
+    "prior": "aa and bb is the gap big",
+    "ratio": 0.678
+  },
+  {
+    "exact": false,
+    "form": "aa and bb difference and values please",
+    "id": "H26",
+    "prior": "aa and bb the difference",
+    "ratio": 0.6452
+  },
+  {
+    "exact": false,
+    "form": "aa and bb gap and values",
+    "id": "H27",
+    "prior": "show aa and bb and its gap and total",
+    "ratio": 0.6667
+  },
+  {
+    "exact": false,
+    "form": "aa and bb what s the difference and both readings",
+    "id": "H28",
+    "prior": "for aa and bb give me the differential and both readings",
+    "ratio": 0.8
+  },
+  {
+    "exact": false,
+    "form": "aa and bb which is smaller",
+    "id": "H29",
+    "prior": "of aa and bb which is smaller",
+    "ratio": 0.9455
+  },
+  {
+    "exact": false,
+    "form": "aa and bb which record has the lower reading",
+    "id": "H30",
+    "prior": "of aa and bb which has the lower amount",
+    "ratio": 0.7711
+  },
+  {
+    "exact": false,
+    "form": "aa and bb who is lower aa or bb",
+    "id": "H31",
+    "prior": "of aa and bb which is lower",
+    "ratio": 0.7241
+  },
+  {
+    "exact": false,
+    "form": "aa and bb which is the smaller one",
+    "id": "H32",
+    "prior": "of aa and bb which is the smaller measure",
+    "ratio": 0.8533
+  },
+  {
+    "exact": false,
+    "form": "aa and bb give me the name of the lower one",
+    "id": "H33",
+    "prior": "what is the name of the smaller one",
+    "ratio": 0.6923
+  },
+  {
+    "exact": false,
+    "form": "aa and bb which has the lower reading",
+    "id": "H34",
+    "prior": "of aa and bb which has the lower amount",
+    "ratio": 0.8421
+  },
+  {
+    "exact": false,
+    "form": "aa and bb which is smaller and what s the gap",
+    "id": "H35",
+    "prior": "of aa and bb which is smaller and what are their values",
+    "ratio": 0.84
+  },
+  {
+    "exact": false,
+    "form": "aa and bb who is lower and the difference",
+    "id": "H36",
+    "prior": "for aa and bb what is the difference",
+    "ratio": 0.7792
+  },
+  {
+    "exact": false,
+    "form": "aa and bb the smaller one and the gap",
+    "id": "H37",
+    "prior": "aa or bb the smaller one",
+    "ratio": 0.7213
+  },
+  {
+    "exact": false,
+    "form": "aa and bb who is lower and the difference between them",
+    "id": "H38",
+    "prior": "for aa and bb what is the difference",
+    "ratio": 0.6667
+  },
+  {
+    "exact": false,
+    "form": "aa and bb which is smaller plus the gap",
+    "id": "H39",
+    "prior": "of aa and bb which is smaller",
+    "ratio": 0.7647
+  },
+  {
+    "exact": false,
+    "form": "aa and bb the lower one and the difference",
+    "id": "H40",
+    "prior": "aa and bb the difference",
+    "ratio": 0.7273
+  },
+  {
+    "exact": false,
+    "form": "aa and bb what are the values",
+    "id": "H41",
+    "prior": "of aa and bb which is smaller and what are their values",
+    "ratio": 0.6905
+  },
+  {
+    "exact": false,
+    "form": "aa and bb give me both readings",
+    "id": "H42",
+    "prior": "for aa and bb give me the differential and both readings",
+    "ratio": 0.7126
+  },
+  {
+    "exact": false,
+    "form": "aa and bb aa and bb readings",
+    "id": "H43",
+    "prior": "aa and bb the relationship",
+    "ratio": 0.6296
+  },
+  {
+    "exact": false,
+    "form": "aa and bb what are the readings",
+    "id": "H44",
+    "prior": "for aa and bb what are the two readings and the gap",
+    "ratio": 0.7561
+  },
+  {
+    "exact": false,
+    "form": "aa and bb whose reading is lower",
+    "id": "H45",
+    "prior": "of aa and bb which is lower",
+    "ratio": 0.7458
+  },
+  {
+    "exact": false,
+    "form": "aa and bb whose reading is lower and the difference",
+    "id": "H46",
+    "prior": "for aa and bb what is the difference",
+    "ratio": 0.7126
+  },
+  {
+    "exact": false,
+    "form": "aa and bb who has the lower reading and the gap",
+    "id": "H47",
+    "prior": "for aa and bb what are the two readings and the gap",
+    "ratio": 0.8163
+  },
+  {
+    "exact": false,
+    "form": "aa and bb whose is lower and the gap between them",
+    "id": "H48",
+    "prior": "aa and bb is the gap big",
+    "ratio": 0.6027
+  }
+]

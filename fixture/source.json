@@ -1,0 +1,338 @@
+[
+  {
+    "id": 1,
+    "kind": "alternative",
+    "op": "ask",
+    "q": "{A} and {B}: the gap or the smaller one?",
+    "why": "user offers a choice between output kinds, ambiguity real"
+  },
+  {
+    "id": 2,
+    "kind": "alternative",
+    "op": "ask",
+    "q": "{A} and {B}: the difference or both readings?",
+    "why": "user offers a choice between output kinds, ambiguity real"
+  },
+  {
+    "id": 3,
+    "kind": "alternative",
+    "op": "ask",
+    "q": "{A} and {B}: smaller or values?",
+    "why": "user offers a choice between output kinds, ambiguity real"
+  },
+  {
+    "id": 4,
+    "kind": "alternative",
+    "op": "ask",
+    "q": "{A} and {B}: gap or values?",
+    "why": "user offers a choice between output kinds, ambiguity real"
+  },
+  {
+    "id": 5,
+    "kind": "alternative",
+    "op": "ask",
+    "q": "{A} and {B}: smaller or gap?",
+    "why": "user offers a choice between output kinds, ambiguity real"
+  },
+  {
+    "id": 6,
+    "kind": "alternative",
+    "op": "ask",
+    "q": "{A} and {B}: values or gap?",
+    "why": "user offers a choice between output kinds, ambiguity real"
+  },
+  {
+    "id": 7,
+    "kind": "alternative",
+    "op": "ask",
+    "q": "{A} and {B}: what, the gap or the smaller one?",
+    "why": "user offers a choice between output kinds, ambiguity real"
+  },
+  {
+    "id": 8,
+    "kind": "alternative",
+    "op": "ask",
+    "q": "{A} and {B}: tell me the gap or the smaller one or the values?",
+    "why": "user offers a choice between output kinds, ambiguity real"
+  },
+  {
+    "id": 9,
+    "kind": "polar",
+    "op": "ask",
+    "q": "{A} and {B}: is the difference non-zero?",
+    "why": "yes/no question about the two records"
+  },
+  {
+    "id": 10,
+    "kind": "polar",
+    "op": "ask",
+    "q": "{A} and {B}: is one larger than the other?",
+    "why": "yes/no question about the two records"
+  },
+  {
+    "id": 11,
+    "kind": "polar",
+    "op": "ask",
+    "q": "{A} and {B}: are they equal?",
+    "why": "yes/no question about the two records"
+  },
+  {
+    "id": 12,
+    "kind": "polar",
+    "op": "ask",
+    "q": "{A} and {B}: is one the smaller one?",
+    "why": "yes/no question about the two records"
+  },
+  {
+    "id": 13,
+    "kind": "polar",
+    "op": "ask",
+    "q": "{A} and {B}: is the gap zero?",
+    "why": "yes/no question about the two records"
+  },
+  {
+    "id": 14,
+    "kind": "polar",
+    "op": "ask",
+    "q": "{A} and {B}: is one lower?",
+    "why": "yes/no question about the two records"
+  },
+  {
+    "id": 15,
+    "kind": "polar",
+    "op": "ask",
+    "q": "{A} and {B}: is the reading different?",
+    "why": "yes/no question about the two records"
+  },
+  {
+    "id": 16,
+    "kind": "polar",
+    "op": "ask",
+    "q": "{A} and {B}: is one higher than the other?",
+    "why": "yes/no question about the two records"
+  },
+  {
+    "id": 17,
+    "kind": "gap",
+    "op": "gap",
+    "q": "{A} and {B}: what is the gap?",
+    "why": "plain request for the difference"
+  },
+  {
+    "id": 18,
+    "kind": "gap",
+    "op": "gap",
+    "q": "{A} and {B}: what is the difference?",
+    "why": "plain request for the difference"
+  },
+  {
+    "id": 19,
+    "kind": "gap",
+    "op": "gap",
+    "q": "{A} and {B}: how many units difference?",
+    "why": "plain request for the difference"
+  },
+  {
+    "id": 20,
+    "kind": "gap",
+    "op": "gap",
+    "q": "{A} and {B}: what's the difference between them?",
+    "why": "plain request for the difference"
+  },
+  {
+    "id": 21,
+    "kind": "gap",
+    "op": "gap",
+    "q": "{A} and {B}: how far apart are they?",
+    "why": "plain request for the difference"
+  },
+  {
+    "id": 22,
+    "kind": "gap",
+    "op": "gap",
+    "q": "{A} and {B}: what's the unsigned difference?",
+    "why": "plain request for the difference"
+  },
+  {
+    "id": 23,
+    "kind": "gap-values",
+    "op": "gap+values",
+    "q": "{A} and {B}: what is the gap and what are the values?",
+    "why": "request for difference AND both individual readings"
+  },
+  {
+    "id": 24,
+    "kind": "gap-values",
+    "op": "gap+values",
+    "q": "{A} and {B}: give me the difference and both readings.",
+    "why": "request for difference AND both individual readings"
+  },
+  {
+    "id": 25,
+    "kind": "gap-values",
+    "op": "gap+values",
+    "q": "{A} and {B}: the gap plus the readings.",
+    "why": "request for difference AND both individual readings"
+  },
+  {
+    "id": 26,
+    "kind": "gap-values",
+    "op": "gap+values",
+    "q": "{A} and {B}: difference and values please.",
+    "why": "request for difference AND both individual readings"
+  },
+  {
+    "id": 27,
+    "kind": "gap-values",
+    "op": "gap+values",
+    "q": "{A} and {B}: gap and values.",
+    "why": "request for difference AND both individual readings"
+  },
+  {
+    "id": 28,
+    "kind": "gap-values",
+    "op": "gap+values",
+    "q": "{A} and {B}: what's the difference and both readings?",
+    "why": "request for difference AND both individual readings"
+  },
+  {
+    "id": 29,
+    "kind": "smaller",
+    "op": "smaller",
+    "q": "{A} and {B}: which is smaller?",
+    "why": "request for name of the one with the lower reading"
+  },
+  {
+    "id": 30,
+    "kind": "smaller",
+    "op": "smaller",
+    "q": "{A} and {B}: which record has the lower reading?",
+    "why": "request for name of the one with the lower reading"
+  },
+  {
+    "id": 31,
+    "kind": "smaller",
+    "op": "smaller",
+    "q": "{A} and {B}: who is lower, North or South?",
+    "why": "request for name of the one with the lower reading"
+  },
+  {
+    "id": 32,
+    "kind": "smaller",
+    "op": "smaller",
+    "q": "{A} and {B}: which is the smaller one?",
+    "why": "request for name of the one with the lower reading"
+  },
+  {
+    "id": 33,
+    "kind": "smaller",
+    "op": "smaller",
+    "q": "{A} and {B}: give me the name of the lower one?",
+    "why": "request for name of the one with the lower reading"
+  },
+  {
+    "id": 34,
+    "kind": "smaller",
+    "op": "smaller",
+    "q": "{A} and {B}: which has the lower reading?",
+    "why": "request for name of the one with the lower reading"
+  },
+  {
+    "id": 35,
+    "kind": "smaller-gap",
+    "op": "smaller+gap",
+    "q": "{A} and {B}: which is smaller and what's the gap?",
+    "why": "request for name of lower one AND the difference"
+  },
+  {
+    "id": 36,
+    "kind": "smaller-gap",
+    "op": "smaller+gap",
+    "q": "{A} and {B}: who is lower and the difference?",
+    "why": "request for name of lower one AND the difference"
+  },
+  {
+    "id": 37,
+    "kind": "smaller-gap",
+    "op": "smaller+gap",
+    "q": "{A} and {B}: the smaller one and the gap.",
+    "why": "request for name of lower one AND the difference"
+  },
+  {
+    "id": 38,
+    "kind": "smaller-gap",
+    "op": "smaller+gap",
+    "q": "{A} and {B}: who is lower and the difference between them.",
+    "why": "request for name of lower one AND the difference"
+  },
+  {
+    "id": 39,
+    "kind": "smaller-gap",
+    "op": "smaller+gap",
+    "q": "{A} and {B}: which is smaller plus the gap?",
+    "why": "request for name of lower one AND the difference"
+  },
+  {
+    "id": 40,
+    "kind": "smaller-gap",
+    "op": "smaller+gap",
+    "q": "{A} and {B}: the lower one and the difference?",
+    "why": "request for name of lower one AND the difference"
+  },
+  {
+    "id": 41,
+    "kind": "values",
+    "op": "values",
+    "q": "{A} and {B}: what are the values?",
+    "why": "request for both individual readings only"
+  },
+  {
+    "id": 42,
+    "kind": "values",
+    "op": "values",
+    "q": "{A} and {B}: give me both readings.",
+    "why": "request for both individual readings only"
+  },
+  {
+    "id": 43,
+    "kind": "values",
+    "op": "values",
+    "q": "{A} and {B}: North and South readings.",
+    "why": "request for both individual readings only"
+  },
+  {
+    "id": 44,
+    "kind": "values",
+    "op": "values",
+    "q": "{A} and {B}: what are the readings?",
+    "why": "request for both individual readings only"
+  },
+  {
+    "id": 45,
+    "kind": "possessive",
+    "op": "smaller+gap",
+    "q": "{A} and {B}: whose reading is lower?",
+    "why": "request for lower one AND difference phrased possessively"
+  },
+  {
+    "id": 46,
+    "kind": "possessive",
+    "op": "smaller+gap",
+    "q": "{A} and {B}: whose reading is lower and the difference?",
+    "why": "request for lower one AND difference phrased possessively"
+  },
+  {
+    "id": 47,
+    "kind": "possessive",
+    "op": "smaller+gap",
+    "q": "{A} and {B}: who has the lower reading and the gap?",
+    "why": "request for lower one AND difference phrased possessively"
+  },
+  {
+    "id": 48,
+    "kind": "possessive",
+    "op": "smaller+gap",
+    "q": "{A} and {B}: whose is lower and the gap between them?",
+    "why": "request for lower one AND difference phrased possessively"
+  }
+]
