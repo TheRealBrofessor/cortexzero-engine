@@ -25,6 +25,15 @@ NAMES = set('which who whom whose name identify choose pick select label tell in
 # "the smaller site" is deliberately excluded: "compare the smaller site"
 # is a comparison, not a name request, and must stay out of scope.
 LOWER_ONE = re.compile(r'\b(?:the\s+)?(?:lower|smaller|lesser|lowest|smallest|minimum|fewest|least)\s+one\b')
+# R16A: wording that hands the choice of output to the assistant.
+OUTPUT_CHOICE = re.compile(
+    r'\b(?:which|what)\s+(?:one|output|of\s+them)\s+(?:do|would|will)\s+you\b'
+    r'|\bdo\s+you\s+(?:want|prefer|choose|pick|select)\b'
+    r'|\bwould\s+you\s+rather\b'
+    r'|\bwhichever\s+(?:output|one|you)\b'
+    r'|\b(?:either)\s+(?:output|one)?\s*(?:of\s+)?(?:the\s+)?(?:gap|values|readings|figures|smaller|lower)\b'
+    r'|\byou\s+(?:choose|decide|pick)\b'
+    r'|\b(?:pick|choose|select)\s+(?:one|between)\b')
 WORDS = set("""north south and or from between for of on at in as to out by the that those a an it this
 they them their theirs record records whose whom whose
 one two pair sites site entities entity side sides either vs versus compared with comparing compare
@@ -123,6 +132,14 @@ def decompose(q):
     # Only an entity choice can use "or"; output alternatives are not a union.
     if 'or' in bag and not (lower and tokens.count('or') == 1 and
                             'north or south' in text):
+        return reject
+    # R16A: a request that leaves the choice of output to the assistant is an
+    # output alternative whatever wording carries it. "gap or values?" already
+    # matches the rule above; this catches "which do you want?", "would you
+    # rather", "either", "whichever" and similar. An entity choice between the
+    # two sites is supported and must not be caught here.
+    if OUTPUT_CHOICE.search(text) and not (lower and tokens.count('or') == 1 and
+                                           'north or south' in text):
         return reject
     if re.search(r'\b(?:the |its |a )?(?:lower|smaller|lesser|lowest) '+QUANT+r'\b',text) and not bag & {'which','who','name','identify','entity','site'}:
         return reject

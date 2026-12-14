@@ -344,15 +344,30 @@
    "arm": "local",
    "calls": 0,
    "decision": {
-    "reason": "out-of-scope",
-    "status": "ask"
+    "approval": 1,
+    "digest": "401e79024493c5f77347a966e754cdfe20fb0b58aeed4e04533f16bee153d74e",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      425,
+      "units"
+     ]
+    },
+    "status": "answer"
    },
    "id": "H21",
    "ledger": "401e79024493c5f77347a966e754cdfe20fb0b58aeed4e04533f16bee153d74e",
    "model_ns": 0,
-   "plan": "ask",
+   "plan": "gap",
    "q": "North and South: how far apart are they?",
-   "route": "out-of-scope"
+   "route": "local"
   },
   {
    "arm": "local",
@@ -495,7 +510,7 @@
    "arm": "local",
    "calls": 0,
    "decision": {
-    "approval": 1,
+    "approval": 5,
     "digest": "0a8568d2f40906e77f71fff9dc1c69bbe93f79e8a9ee2d6c11ea34b8428b0f1f",
     "ids": [
      "X1",
@@ -509,6 +524,13 @@
      "gap": [
       876,
       "units"
+     ],
+     "values": [
+      [
+       909,
+       33
+      ],
+      "units"
      ]
     },
     "status": "answer"
@@ -516,7 +538,7 @@
    "id": "H26",
    "ledger": "0a8568d2f40906e77f71fff9dc1c69bbe93f79e8a9ee2d6c11ea34b8428b0f1f",
    "model_ns": 0,
-   "plan": "gap",
+   "plan": "gap+values",
    "q": "North and South: difference and values please.",
    "route": "local"
   },
@@ -625,29 +647,59 @@
    "arm": "local",
    "calls": 0,
    "decision": {
-    "reason": "out-of-scope",
-    "status": "ask"
+    "approval": 2,
+    "digest": "07c34d2d33cf59e581790679964166c5e1ca1cbfbcd6575016c11763f028cf73",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
    },
    "id": "H30",
    "ledger": "07c34d2d33cf59e581790679964166c5e1ca1cbfbcd6575016c11763f028cf73",
    "model_ns": 0,
-   "plan": "ask",
+   "plan": "smaller",
    "q": "North and South: which record has the lower reading?",
-   "route": "out-of-scope"
+   "route": "local"
   },
   {
    "arm": "local",
    "calls": 0,
    "decision": {
-    "reason": "out-of-scope",
-    "status": "ask"
+    "approval": 2,
+    "digest": "8f15bb3c1c3051e5634ce41f63379504de035e6d9ee626b6423d183b299f6303",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
    },
    "id": "H31",
    "ledger": "8f15bb3c1c3051e5634ce41f63379504de035e6d9ee626b6423d183b299f6303",
    "model_ns": 0,
-   "plan": "ask",
+   "plan": "smaller",
    "q": "North and South: who is lower, North or South?",
-   "route": "out-of-scope"
+   "route": "local"
   },
   {
    "arm": "local",
@@ -806,15 +858,34 @@
    "arm": "local",
    "calls": 0,
    "decision": {
-    "reason": "out-of-scope",
-    "status": "ask"
+    "approval": 3,
+    "digest": "2f66b191c16057450efcd781ab7979b0b7fab4c5819ed18ce387ad68c1c4162b",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      211,
+      "units"
+     ],
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
    },
    "id": "H37",
    "ledger": "2f66b191c16057450efcd781ab7979b0b7fab4c5819ed18ce387ad68c1c4162b",
    "model_ns": 0,
-   "plan": "ask",
+   "plan": "gap+smaller",
    "q": "North and South: the smaller one and the gap.",
-   "route": "out-of-scope"
+   "route": "local"
   },
   {
    "arm": "local",
@@ -886,15 +957,34 @@
    "arm": "local",
    "calls": 0,
    "decision": {
-    "reason": "out-of-scope",
-    "status": "ask"
+    "approval": 3,
+    "digest": "f28567471bf9608707743ac4a7493b402ca80010fa38883ac7e1e19a618def72",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      287,
+      "units"
+     ],
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
    },
    "id": "H40",
    "ledger": "f28567471bf9608707743ac4a7493b402ca80010fa38883ac7e1e19a618def72",
    "model_ns": 0,
-   "plan": "ask",
+   "plan": "gap+smaller",
    "q": "North and South: the lower one and the difference?",
-   "route": "out-of-scope"
+   "route": "local"
   },
   {
    "arm": "local",
@@ -964,15 +1054,33 @@
    "arm": "local",
    "calls": 0,
    "decision": {
-    "reason": "out-of-scope",
-    "status": "ask"
+    "approval": 4,
+    "digest": "9f034a33c54bc01506ace6c013459efdc8e41612792bede7bb5b47849facf4f7",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "values": [
+      [
+       586,
+       187
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
    },
    "id": "H43",
    "ledger": "9f034a33c54bc01506ace6c013459efdc8e41612792bede7bb5b47849facf4f7",
    "model_ns": 0,
-   "plan": "ask",
+   "plan": "values",
    "q": "North and South: North and South readings.",
-   "route": "out-of-scope"
+   "route": "local"
   },
   {
    "arm": "local",
@@ -1010,29 +1118,63 @@
    "arm": "local",
    "calls": 0,
    "decision": {
-    "reason": "out-of-scope",
-    "status": "ask"
+    "approval": 2,
+    "digest": "6c2e80ec3b5fcae4f49d15ba4c3f6a51c03b6f865eb1f06c6aa93eeb84c77c57",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
    },
    "id": "H45",
    "ledger": "6c2e80ec3b5fcae4f49d15ba4c3f6a51c03b6f865eb1f06c6aa93eeb84c77c57",
    "model_ns": 0,
-   "plan": "ask",
+   "plan": "smaller",
    "q": "North and South: whose reading is lower?",
-   "route": "out-of-scope"
+   "route": "local"
   },
   {
    "arm": "local",
    "calls": 0,
    "decision": {
-    "reason": "out-of-scope",
-    "status": "ask"
+    "approval": 3,
+    "digest": "5b2d71ca39f20b169f1256e8ad7908a6517d9ab2c607c81d41c5eac94ce14ac5",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      592,
+      "units"
+     ],
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
    },
    "id": "H46",
    "ledger": "5b2d71ca39f20b169f1256e8ad7908a6517d9ab2c607c81d41c5eac94ce14ac5",
    "model_ns": 0,
-   "plan": "ask",
+   "plan": "gap+smaller",
    "q": "North and South: whose reading is lower and the difference?",
-   "route": "out-of-scope"
+   "route": "local"
   },
   {
    "arm": "local",
@@ -1071,15 +1213,34 @@
    "arm": "local",
    "calls": 0,
    "decision": {
-    "reason": "out-of-scope",
-    "status": "ask"
+    "approval": 3,
+    "digest": "39501667572e8d0e3a50d299ea8f340a3f9cff7e458477ff66b69795413065bf",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      606,
+      "units"
+     ],
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
    },
    "id": "H48",
    "ledger": "39501667572e8d0e3a50d299ea8f340a3f9cff7e458477ff66b69795413065bf",
    "model_ns": 0,
-   "plan": "ask",
+   "plan": "gap+smaller",
    "q": "North and South: whose is lower and the gap between them?",
-   "route": "out-of-scope"
+   "route": "local"
   }
  ]
 }
