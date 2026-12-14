@@ -80,7 +80,15 @@ def decompose(q):
     remaining=[w for w in stripped.split() if w in ('north','south')]
     if remaining not in ([],['north','south']):
         return reject
-    if 'its' in bag or 'than' in bag or 'was' in bag or 'per' in bag:
+    # R16C: "than" is banned because it invites a signed comparison. A request
+    # that also names a difference output and asks for no signed quantity is not
+    # a signed comparison: "Whose North is lower than South, and what's the
+    # difference?" asks for the unsigned difference and the lower site.
+    signed=re.search(r'\bhow (?:much|many)\b',text)
+    gap_words=bag & (GAPS|WEAK_GAP)
+    if 'its' in bag or 'was' in bag or 'per' in bag:
+        return reject
+    if 'than' in bag and not (gap_words and not signed and 'difference' in bag):
         return reject
     if re.search(r'\b(?:first|second|third) (?:one|site|entity|value|reading)\b',text):
         return reject
