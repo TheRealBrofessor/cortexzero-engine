@@ -19,13 +19,14 @@ WEAK_GAP = set('interval differential shortfall offset margin equalize equalise 
 WEAK_LOW = set('trails trailing behind lags lagging lighter shortest shorter'.split())
 QUANT = r'(?:values?|readings?|figures?|numbers?|amounts?|quantities|quantity|measurements?|counts?|levels?|scores?|sizes?|measure|measures)'
 BOTH = re.compile(r'\b(?:(?:each|both|individual|respective|original|raw|actual|their|two|recorded) (?:of (?:their |the )?)?(?:individual |original |actual |raw |current |measured |recorded )?'+QUANT+r'|'+QUANT+r' (?:for|of|from) (?:each|both)|(?:list|show|give|report|return|state|provide|display|tell|include|print|quote|supply) (?:me )?(?:the )?(?:readings|values|amounts|figures|numbers|quantities|measurements|counts))\b')
-NAMES = set('which who name identify choose pick select label tell indicate'.split())
+NAMES = set('which who whom whose name identify choose pick select label tell indicate'.split())
 # R15B: "the smaller one" / "the lower one" names the lower site without a
 # selection noun. It is an unambiguous request for the lower site name.
 # "the smaller site" is deliberately excluded: "compare the smaller site"
 # is a comparison, not a name request, and must stay out of scope.
 LOWER_ONE = re.compile(r'\b(?:the\s+)?(?:lower|smaller|lesser|lowest|smallest|minimum|fewest|least)\s+one\b')
 WORDS = set("""north south and or from between for of on at in as to out by the that those a an it this
+they them their theirs record records whose whom whose
 one two pair sites site entities entity side sides either vs versus compared with comparing compare
 can you please i me could would kindly want need like d we also just only along plus together well too
 are is does do has have was carries shows holds holds contains reports reads records registers sits comes
@@ -57,7 +58,18 @@ def decompose(q):
         return reject
     text=' '.join(re.findall('[a-z]+',q.lower()))
     tokens=text.split(); bag=set(tokens)
-    if bag-WORDS or [w for w in tokens if w in ('north','south')]!=['north','south']:
+    # R15C: a request may name both sites more than once when the repetition is
+    # itself a pair or choice phrase ("who is lower, North or South?" after the
+    # pair was already given). Any other extra site mention stays out of scope:
+    # a reversed operand order ("South and North") or a single-site extra output
+    # ("the reading at North") are different requests.
+    sites=[w for w in tokens if w in ('north','south')]
+    if bag-WORDS or set(sites)!={'north','south'}:
+        return reject
+    stripped=re.sub(r'\bnorth and south\b',' ',text)
+    stripped=re.sub(r'\bnorth or south\b',' ',stripped)
+    remaining=[w for w in stripped.split() if w in ('north','south')]
+    if remaining not in ([],['north','south']):
         return reject
     if 'its' in bag or 'than' in bag or 'was' in bag or 'per' in bag:
         return reject
@@ -102,6 +114,12 @@ def decompose(q):
             r'\b(?:and|plus|also|with) (?:the )?(?:both |two |individual |respective )?'
             +PLURAL+SITE_BOUND+r'\b',primary):
         return reject
+    # R15C: a bare plural output noun with no other output requested is a
+    # request for both readings ("North and South readings.").
+    if (not values and not gap and not lower
+            and re.search(r'\b'+PLURAL+SITE_BOUND+r'\b',primary)
+            and not re.search(r'\b(?:at|for|of|from) (?:north|south)\b',primary)):
+        values=True
     # Only an entity choice can use "or"; output alternatives are not a union.
     if 'or' in bag and not (lower and tokens.count('or') == 1 and
                             'north or south' in text):

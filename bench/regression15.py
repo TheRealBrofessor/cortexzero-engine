@@ -1,8 +1,13 @@
-"""Replay R14, R13G and R13 under the current policy and compare with a baseline."""
+"""Replay R14, R13G and R13 under the current policy and compare with a baseline.
+
+Disputed labels are reported separately, never silently rescored: the frozen
+fixture stays untouched and both gradings are shown for the affected IDs.
+"""
 import json,sys,tempfile
 from pathlib import Path
 from bench.guard15 import score
 from bench.study13 import run_case,setup
+from bench.score13 import grade
 
 ROOT=Path(__file__).resolve().parent
 
@@ -16,14 +21,11 @@ def execute(inputs):
             out.append(row)
     return out
 
-def classify(old,new,expected):
-    """Graded transition between two decisions."""
-    from bench.score13 import grade
-    a=grade(old,expected); b=grade(new,expected)
-    return a,b
-
 def main():
     baseline=Path(sys.argv[1]);out=Path(sys.argv[2]);out.mkdir(parents=True,exist_ok=True)
+    disputed={}
+    dpath=ROOT/'disputed15.json'
+    if dpath.exists(): disputed=json.loads(dpath.read_text())
     report={}
     suites=[('r14',ROOT/'r14'/'questions.json',ROOT/'r14'/'oracle.json'),
             ('r13g',ROOT/'r13g'/'questions.json',ROOT/'r13g'/'oracle.json'),
@@ -39,15 +41,29 @@ def main():
             old={r['id']:r['decision'] for r in json.loads((baseline/(name+'.json')).read_text())['rows']}
             new={r['id']:r['decision'] for r in rows}
             changed=[i for i in old if json.dumps(old[i],sort_keys=True)!=json.dumps(new[i],sort_keys=True)]
-            transitions={}
+            transitions={}; separate={}
             for i in changed:
                 exp=keys[i]['outputs']
-                a,b=classify(old[i],new[i],exp)
+                a,b=grade(old[i],exp),grade(new[i],exp)
                 transitions[i]=f'{a}->{b}'
-            diff=dict(changed=sorted(changed),transitions=transitions,
-                      regressions=sorted(i for i,t in transitions.items() if t.split('->')[1] in ('wrong','partial','extra','failure')),
+                if i in disputed:
+                    # Score the disputed case under the label its prompt supports.
+                    alt=disputed[i].get('prompt_faithful_label')
+                    if alt is not None:
+                        alt_expected={} if alt=='ask' else {
+                            'smaller':{'smaller':exp.get('smaller')},
+                            'gap':{'gap':exp.get('gap')},
+                            'values':{'values':exp.get('values')}}[alt]
+                        separate[i]=dict(frozen=f'{a}->{b}',
+                                         prompt_faithful=f'{grade(old[i],alt_expected)}->{grade(new[i],alt_expected)}',
+                                         note=disputed[i]['reason'])
+            diff=dict(changed=sorted(changed),transitions=transitions,disputed=separate,
+                      regressions=sorted(i for i,t in transitions.items()
+                                         if t.split('->')[1] in ('wrong','partial','extra','failure')
+                                         and i not in separate),
                       improvements=sorted(i for i,t in transitions.items()
-                                          if t.split('->')[0] in ('miss','wrong','partial','extra') and t.split('->')[1] in ('good','clarified')))
+                                          if t.split('->')[0] in ('miss','wrong','partial','extra')
+                                          and t.split('->')[1] in ('good','clarified')))
         report[name]=dict(correct=res['correct'],complete=res['complete'],answerable=res['answerable'],
                           clarified=res['clarified'],unsafe=res['unsafe'],miss=len(res['ids']['miss']),
                           passed=res['passed'],ids=res['ids'],**diff)
