@@ -7,7 +7,7 @@ from tempfile import TemporaryDirectory
 from time import perf_counter_ns
 
 from czengine.procedures import Memory
-from czengine.adaptive import dispatch
+from czengine.adaptive import Reviewed, dispatch
 
 ROOT = Path(__file__).resolve().parent
 
@@ -41,10 +41,8 @@ def replay():
         for i in range(100):
             note.write_text(original.replace('verified 52', f'verified {i}'))
             start = perf_counter_ns()
-            decision = Memory(db).ask([q, alt][i % 2], note, pair, 'quantity')
-            if not decision['validated']:
-                raise RuntimeError(decision)
-            tier, result = dispatch([], {}, 0, 1, q, [], evidence=decision)
+            request = Reviewed(Memory(db), note, tuple(pair), 'quantity')
+            tier, result = dispatch([], {}, 0, 1, [q, alt][i % 2], [], evidence=request)
             times.append((perf_counter_ns()-start)/1e6)
             if tier != 0 or result != (86-i if i <= 86 else i-86):
                 raise RuntimeError('incorrect recomputation')

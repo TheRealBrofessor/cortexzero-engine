@@ -50,12 +50,33 @@ def pick(host, plans, tokens, complexity, *, verified=False, workflow=False, fai
     return min(candidates, key=lambda p:(p.tier,p.seconds), default=None)
 
 
+from .procedures import Memory
+
+
+@dataclass(frozen=True)
+class Reviewed:
+    memory: Memory
+    note: Path
+    pair: tuple[str, str]
+    kind: str
+
+
+class ReviewRequired(RuntimeError):
+    """Stop here. The approved method cannot answer the current request."""
+
+
 def dispatch(plans, clients, tokens, complexity, question, options, *, evidence=None,
              failed=-1, storage='.', vram=0):
-    """Only accept externally validated evidence; clients are preloaded and explicitly registered."""
-    if (evidence is not None and failed < 0 and evidence.get('validated') is True
-            and evidence.get('sources') and evidence.get('status') == 'answered'):
-        return 0, evidence['result']
+    """Read current evidence at dispatch; never silently promote a declined review."""
+    if evidence is not None:
+        if not isinstance(evidence, Reviewed):
+            raise TypeError('pass Reviewed, not a saved decision')
+        if failed >= 0:
+            raise ReviewRequired('prior validation failed')
+        current = evidence.memory.ask(question, evidence.note, evidence.pair, evidence.kind)
+        if current['status'] != 'answered':
+            raise ReviewRequired(current['status'])
+        return 0, current['result']
     root=Path.home()/'.cache/cz-admission'
     root.mkdir(mode=0o700,parents=True,exist_ok=True)
     with (root/'run.lock').open('a') as lock:
