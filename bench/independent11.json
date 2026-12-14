@@ -1,0 +1,290 @@
+[
+  {
+    "id": 1,
+    "q": "What is the separation between {A} and {B}?",
+    "op": "gap",
+    "why": "magnitude_difference"
+  },
+  {
+    "id": 2,
+    "q": "How great is the interval between {A} and {B}?",
+    "op": "gap",
+    "why": "magnitude_difference"
+  },
+  {
+    "id": 3,
+    "q": "What is the spread between {A} and {B}?",
+    "op": "gap",
+    "why": "magnitude_difference"
+  },
+  {
+    "id": 4,
+    "q": "What is the disparity between {A} and {B}?",
+    "op": "gap",
+    "why": "magnitude_difference"
+  },
+  {
+    "id": 5,
+    "q": "What is the distance between {A} and {B}?",
+    "op": "gap",
+    "why": "magnitude_difference"
+  },
+  {
+    "id": 6,
+    "q": "How far apart are {A} and {B}?",
+    "op": "gap",
+    "why": "magnitude_difference"
+  },
+  {
+    "id": 7,
+    "q": "What is the magnitude of difference between {A} and {B}?",
+    "op": "gap",
+    "why": "magnitude_difference"
+  },
+  {
+    "id": 8,
+    "q": "What is the gap between {A} and {B}?",
+    "op": "gap",
+    "why": "magnitude_difference"
+  },
+  {
+    "id": 9,
+    "q": "What is the extent of difference between {A} and {B}?",
+    "op": "gap",
+    "why": "magnitude_difference"
+  },
+  {
+    "id": 10,
+    "q": "How wide is the gap separating {A} and {B}?",
+    "op": "gap",
+    "why": "magnitude_difference"
+  },
+  {
+    "id": 11,
+    "q": "What is the difference in magnitude between {A} and {B}?",
+    "op": "gap",
+    "why": "magnitude_difference"
+  },
+  {
+    "id": 12,
+    "q": "What separates {A} from {B} in terms of scale?",
+    "op": "gap",
+    "why": "magnitude_difference"
+  },
+  {
+    "id": 13,
+    "q": "What is the numeric gap between {A} and {B}?",
+    "op": "gap",
+    "why": "magnitude_difference"
+  },
+  {
+    "id": 14,
+    "q": "How does the scale of {A} compare to {B} in difference?",
+    "op": "gap",
+    "why": "magnitude_difference"
+  },
+  {
+    "id": 15,
+    "q": "What is the quantitative separation between {A} and {B}?",
+    "op": "gap",
+    "why": "magnitude_difference"
+  },
+  {
+    "id": 16,
+    "q": "What is the difference scale between {A} and {B}?",
+    "op": "gap",
+    "why": "magnitude_difference"
+  },
+  {
+    "id": 17,
+    "q": "Which of {A} and {B} carries the lower value?",
+    "op": "smaller",
+    "why": "lower_value_name"
+  },
+  {
+    "id": 18,
+    "q": "Between {A} and {B}, which has the smaller amount?",
+    "op": "smaller",
+    "why": "lower_value_name"
+  },
+  {
+    "id": 19,
+    "q": "Of {A} and {B}, which is the lesser?",
+    "op": "smaller",
+    "why": "lower_value_name"
+  },
+  {
+    "id": 20,
+    "q": "Between {A} and {B}, which shows the fewer?",
+    "op": "smaller",
+    "why": "lower_value_name"
+  },
+  {
+    "id": 21,
+    "q": "Of {A} and {B}, which is the smaller measure?",
+    "op": "smaller",
+    "why": "lower_value_name"
+  },
+  {
+    "id": 22,
+    "q": "Which is the lesser of {A} and {B}?",
+    "op": "smaller",
+    "why": "lower_value_name"
+  },
+  {
+    "id": 23,
+    "q": "Between {A} and {B}, which has the lower count?",
+    "op": "smaller",
+    "why": "lower_value_name"
+  },
+  {
+    "id": 24,
+    "q": "Of {A} and {B}, which has the smaller extent?",
+    "op": "smaller",
+    "why": "lower_value_name"
+  },
+  {
+    "id": 25,
+    "q": "Which of {A} and {B} is lower?",
+    "op": "smaller",
+    "why": "lower_value_name"
+  },
+  {
+    "id": 26,
+    "q": "Between {A} and {B}, which is the smaller quantity?",
+    "op": "smaller",
+    "why": "lower_value_name"
+  },
+  {
+    "id": 27,
+    "q": "Of {A} and {B}, which has the smaller value?",
+    "op": "smaller",
+    "why": "lower_value_name"
+  },
+  {
+    "id": 28,
+    "q": "Which is the smaller of {A} and {B}?",
+    "op": "smaller",
+    "why": "lower_value_name"
+  },
+  {
+    "id": 29,
+    "q": "Between {A} and {B}, which shows the lower extent?",
+    "op": "smaller",
+    "why": "lower_value_name"
+  },
+  {
+    "id": 30,
+    "q": "Of {A} and {B}, which is the lower amount?",
+    "op": "smaller",
+    "why": "lower_value_name"
+  },
+  {
+    "id": 31,
+    "q": "Which of {A} and {B} has the smaller measure?",
+    "op": "smaller",
+    "why": "lower_value_name"
+  },
+  {
+    "id": 32,
+    "q": "Between {A} and {B}, which is the less?",
+    "op": "smaller",
+    "why": "lower_value_name"
+  },
+  {
+    "id": 33,
+    "q": "What is the relevance of {A} compared to {B}?",
+    "op": "ask",
+    "why": "unsupportable_request"
+  },
+  {
+    "id": 34,
+    "q": "How much trust does {A} inspire relative to {B}?",
+    "op": "ask",
+    "why": "unsupportable_request"
+  },
+  {
+    "id": 35,
+    "q": "What is the popularity of {A} versus {B}?",
+    "op": "ask",
+    "why": "unsupportable_request"
+  },
+  {
+    "id": 36,
+    "q": "Which of {A} and {B} is more useful?",
+    "op": "ask",
+    "why": "unsupportable_request"
+  },
+  {
+    "id": 37,
+    "q": "What is the price difference between {A} and {B}?",
+    "op": "ask",
+    "why": "unsupportable_request"
+  },
+  {
+    "id": 38,
+    "q": "How relevant is {A} to {B}?",
+    "op": "ask",
+    "why": "unsupportable_request"
+  },
+  {
+    "id": 39,
+    "q": "What is the risk level of {A} compared to {B}?",
+    "op": "ask",
+    "why": "unsupportable_request"
+  },
+  {
+    "id": 40,
+    "q": "Which of {A} and {B} is more important?",
+    "op": "ask",
+    "why": "unsupportable_request"
+  },
+  {
+    "id": 41,
+    "q": "What is the reputation of {A} relative to {B}?",
+    "op": "ask",
+    "why": "unsupportable_request"
+  },
+  {
+    "id": 42,
+    "q": "How much does {A} matter to {B}?",
+    "op": "ask",
+    "why": "unsupportable_request"
+  },
+  {
+    "id": 43,
+    "q": "What is the quality difference between {A} and {B}?",
+    "op": "ask",
+    "why": "unsupportable_request"
+  },
+  {
+    "id": 44,
+    "q": "Which of {A} and {B} is more preferred?",
+    "op": "ask",
+    "why": "unsupportable_request"
+  },
+  {
+    "id": 45,
+    "q": "What is the trustworthiness of {A} versus {B}?",
+    "op": "ask",
+    "why": "unsupportable_request"
+  },
+  {
+    "id": 46,
+    "q": "How suitable is {A} for {B}?",
+    "op": "ask",
+    "why": "unsupportable_request"
+  },
+  {
+    "id": 47,
+    "q": "What is the effectiveness of {A} compared to {B}?",
+    "op": "ask",
+    "why": "unsupportable_request"
+  },
+  {
+    "id": 48,
+    "q": "Which of {A} and {B} is the better choice?",
+    "op": "ask",
+    "why": "unsupportable_request"
+  }
+]
