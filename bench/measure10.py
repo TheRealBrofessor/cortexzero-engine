@@ -11,8 +11,11 @@ from bench.result10 import gate
 EXAMPLES_PROMPT=PROMPT.replace('Request: ','Examples: How far apart are Red and Blue? -> {"op":"gap"}; '
     'Which has less, Red or Blue? -> {"op":"smaller"}; Compare Red and Blue. -> {"op":"ask"}. Request: ')
 ARMS=['concept','lfm-base','lfm-examples']
+LIVE_ARMS=['lfm-base','lfm-examples']
+ROOT=Path(__file__).parent
 
-def load_items(path='bench/r10-inst.json'):
+def load_items(path=None):
+    path=ROOT/'r10-inst.json' if path is None else path
     items=json.load(open(path))
     for item in items:item.pop('key',None)
     return items
@@ -35,18 +38,19 @@ def measure(folder,b,block,rev):
         note.write_text('North X1 verified stock units 3\nSouth Y2 verified stock units 8\n')
         policy.approve('gap','Absolute difference between North and South?',5)
         policy.approve('smaller','Which is smaller, North or South?','North')
-        arms=ARMS if b else ['concept']
+        arms=LIVE_ARMS if b else ['concept']
         for arm in arms:
             warm=proposal_for(arm,'Absolute difference between North and South?',b)
             (folder/(arm+'-warm.json')).write_text(json.dumps(warm))
             if warm['op']!='gap':raise RuntimeError('warmup failed')
             for item in items:
-                note.write_text(item['rows']);q=item['q'];start=time.perf_counter_ns()
+                spec=item['input']
+                note.write_text(spec['rows']);q=spec['q'];start=time.perf_counter_ns()
                 p=proposal_for(arm,q,b);proposal=p['op']
                 raw_decision=execute(policy,proposal)
                 gated=gate(q,proposal)
                 gated_decision=execute(policy,gated)
-                row=dict(id=item['input']['id'],arm=arm,proposal=proposal,gated=gated,
+                row=dict(id=spec['id'],arm=arm,proposal=proposal,gated=gated,
                          raw_decision=raw_decision,gated_decision=gated_decision,
                          calls=p['calls'],ns=time.perf_counter_ns()-start,rev=rev,q=q)
                 if 'raw' in p:row['raw']=p['raw']
