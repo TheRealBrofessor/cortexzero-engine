@@ -40,7 +40,15 @@ def pack_dirs(args) -> list[Path]:
 def build(args) -> Engine:
     from czengine.model import OllamaRouterModel
     from czengine.online import OnlineSource
-    model = OllamaRouterModel(args.model, args.url) if args.model else None
+    if getattr(args, 'backend', None):
+        from czengine.model import LocalBackend
+        if not args.model:
+            sys.exit('cz: --backend requires --model')
+        if args.url != 'http://127.0.0.1:11434':
+            sys.exit('cz: --backend uses fixed loopback ports, omit --url')
+        model = LocalBackend(args.backend, args.model)
+    else:
+        model = OllamaRouterModel(args.model, args.url) if args.model else None
     online = OnlineSource(CACHE / "online") if args.online else None
     return Engine.from_dirs(pack_dirs(args), compiled=None if args.no_compiled else Path(args.compiled),
                             model=model, runner=LocalRunner(), online=online,
@@ -122,6 +130,8 @@ def main(argv=None) -> int:
     ap.add_argument("cmd", choices=["ask", "repl", "suggest", "compile", "pack", "evidence", "model"])
     ap.add_argument("text", nargs="*")
     ap.add_argument("--model")
+    ap.add_argument("--backend", choices=("inferssd", "lemonade", "ollama", "light"),
+                    help="experimental loopback model client; bypasses resource scheduler")
     ap.add_argument("--url", default="http://127.0.0.1:11434")
     ap.add_argument("--pack", action="append", help="pack directory (repeatable); default: all in packs/")
     ap.add_argument("--evidence", default=str(DATA / "evidence.jsonl"))

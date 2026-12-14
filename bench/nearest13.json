@@ -1,0 +1,422 @@
+[
+ {
+  "exact": false,
+  "id": "L08",
+  "prior": "comparing aa and bb which has the lower value",
+  "prompt": "compare aa and bb which has the lesser value",
+  "ratio": 0.8989
+ },
+ {
+  "exact": false,
+  "id": "L09",
+  "prior": "of aa and bb which is lower",
+  "prompt": "of aa and bb which is smaller",
+  "ratio": 0.8929
+ },
+ {
+  "exact": false,
+  "id": "L58",
+  "prior": "what is the gap between aa and bb",
+  "prompt": "what is the gap and sum between aa and bb",
+  "ratio": 0.8919
+ },
+ {
+  "exact": false,
+  "id": "L55",
+  "prior": "what is the separation between aa and bb",
+  "prompt": "what is the gap and ratio between aa and bb",
+  "ratio": 0.8916
+ },
+ {
+  "exact": false,
+  "id": "L12",
+  "prior": "between aa and bb which has the lesser value",
+  "prompt": "between aa and bb which site reports the lesser value",
+  "ratio": 0.866
+ },
+ {
+  "exact": false,
+  "id": "L57",
+  "prior": "what is the separation between aa and bb",
+  "prompt": "what is the values and ratio between aa and bb",
+  "ratio": 0.8605
+ },
+ {
+  "exact": false,
+  "id": "L60",
+  "prior": "what is the span between aa and bb",
+  "prompt": "what is the values and sum between aa and bb",
+  "ratio": 0.8462
+ },
+ {
+  "exact": false,
+  "id": "L23",
+  "prior": "what is the gap between aa and bb and which one is smaller",
+  "prompt": "what is the gap and of aa and bb which is smaller",
+  "ratio": 0.8224
+ },
+ {
+  "exact": false,
+  "id": "L01",
+  "prior": "what is the gap between aa and bb",
+  "prompt": "what is the gap between the readings at aa and bb",
+  "ratio": 0.8049
+ },
+ {
+  "exact": false,
+  "id": "L25",
+  "prior": "what is the gap between aa and bb",
+  "prompt": "what is the gap and both values between aa and bb",
+  "ratio": 0.8049
+ },
+ {
+  "exact": false,
+  "id": "L11",
+  "prior": "which of aa and bb has the smaller measure",
+  "prompt": "which of aa and bb has the smaller current reading",
+  "ratio": 0.8043
+ },
+ {
+  "exact": false,
+  "id": "L43",
+  "prior": "what is the gap between aa and bb",
+  "prompt": "is the gap between aa and bb not zero",
+  "ratio": 0.8
+ },
+ {
+  "exact": false,
+  "id": "L56",
+  "prior": "what is the magnitude separation between aa and bb",
+  "prompt": "what is the smaller site and the ratio between aa and bb",
+  "ratio": 0.7925
+ },
+ {
+  "exact": false,
+  "id": "L47",
+  "prior": "compute the gap between aa and bb",
+  "prompt": "can you avoid computing the gap between aa and bb",
+  "ratio": 0.7805
+ },
+ {
+  "exact": false,
+  "id": "L28",
+  "prior": "what is the signed difference between aa and bb",
+  "prompt": "what is the unsigned difference and the readings at aa and bb",
+  "ratio": 0.7778
+ },
+ {
+  "exact": false,
+  "id": "L59",
+  "prior": "what is the spread between aa and bb",
+  "prompt": "what is the smaller site and the sum between aa and bb",
+  "ratio": 0.7778
+ },
+ {
+  "exact": false,
+  "id": "L51",
+  "prior": "what is the sum of aa and bb",
+  "prompt": "what are the ids at aa and bb",
+  "ratio": 0.7719
+ },
+ {
+  "exact": false,
+  "id": "L06",
+  "prior": "compute the gap between aa and bb",
+  "prompt": "compute the gap between the measurements at aa and bb",
+  "ratio": 0.7674
+ },
+ {
+  "exact": false,
+  "id": "L19",
+  "prior": "what is the gap size between aa and bb",
+  "prompt": "what is the gap and which site is smaller between aa and bb",
+  "ratio": 0.7629
+ },
+ {
+  "exact": false,
+  "id": "L46",
+  "prior": "between aa and bb the size difference",
+  "prompt": "is the gap between aa and bb the same as the difference",
+  "ratio": 0.7609
+ },
+ {
+  "exact": false,
+  "id": "L07",
+  "prior": "which has the smaller current quantity aa or bb",
+  "prompt": "which site has the smaller reading aa or bb",
+  "ratio": 0.7556
+ },
+ {
+  "exact": false,
+  "id": "L03",
+  "prior": "what is the difference between aa and bb",
+  "prompt": "how large is the difference between aa s value and bb s value",
+  "ratio": 0.7525
+ },
+ {
+  "exact": false,
+  "id": "L49",
+  "prior": "what is the sum of aa and bb",
+  "prompt": "what are the units at aa and bb",
+  "ratio": 0.7458
+ },
+ {
+  "exact": false,
+  "id": "L16",
+  "prior": "what is the spread between aa and bb",
+  "prompt": "what are the readings at aa and bb",
+  "ratio": 0.7429
+ },
+ {
+  "exact": false,
+  "id": "L44",
+  "prior": "is aa not smaller than bb",
+  "prompt": "does aa not have a smaller value than bb",
+  "ratio": 0.7385
+ },
+ {
+  "exact": false,
+  "id": "L13",
+  "prior": "what is the sum of aa and bb",
+  "prompt": "what are the values at aa and bb",
+  "ratio": 0.7333
+ },
+ {
+  "exact": false,
+  "id": "L54",
+  "prior": "what is the gap between aa and bb",
+  "prompt": "what are the names besides aa and bb",
+  "ratio": 0.7246
+ },
+ {
+  "exact": false,
+  "id": "L02",
+  "prior": "do not compute the absolute difference between aa and bb",
+  "prompt": "calculate the absolute difference between the measurements at aa and bb",
+  "ratio": 0.7244
+ },
+ {
+  "exact": false,
+  "id": "L33",
+  "prior": "of aa and bb which is smaller in magnitude",
+  "prompt": "of aa and bb which is smaller and what are their values",
+  "ratio": 0.7216
+ },
+ {
+  "exact": false,
+  "id": "L50",
+  "prior": "what is the sum of aa and bb",
+  "prompt": "what are the timestamps at aa and bb",
+  "ratio": 0.7188
+ },
+ {
+  "exact": false,
+  "id": "L31",
+  "prior": "which one is smaller between aa and bb",
+  "prompt": "which site is smaller and what are both values between aa and bb",
+  "ratio": 0.7059
+ },
+ {
+  "exact": false,
+  "id": "L52",
+  "prior": "what is the average of aa and bb",
+  "prompt": "what are the categories at aa and bb",
+  "ratio": 0.7059
+ },
+ {
+  "exact": false,
+  "id": "L37",
+  "prior": "what is the difference in value between aa and bb",
+  "prompt": "what is the gap which site is smaller and both values between aa and bb",
+  "ratio": 0.7
+ },
+ {
+  "exact": false,
+  "id": "L35",
+  "prior": "what is the magnitude of the difference between aa and bb",
+  "prompt": "what is the smaller site and the readings at aa and bb",
+  "ratio": 0.6847
+ },
+ {
+  "exact": false,
+  "id": "L05",
+  "prior": "what is the magnitude gap between aa and bb",
+  "prompt": "what is the unsigned gap between the current readings of aa and bb",
+  "ratio": 0.6789
+ },
+ {
+  "exact": false,
+  "id": "L53",
+  "prior": "what is the separation between aa and bb",
+  "prompt": "what are the full descriptions at aa and bb",
+  "ratio": 0.6747
+ },
+ {
+  "exact": false,
+  "id": "L41",
+  "prior": "what is the gap size between aa and bb",
+  "prompt": "what is the gap which site is smaller and the readings at aa and bb",
+  "ratio": 0.6667
+ },
+ {
+  "exact": false,
+  "id": "L17",
+  "prior": "what is the combined value of aa and bb",
+  "prompt": "provide the two site values aa and bb",
+  "ratio": 0.6579
+ },
+ {
+  "exact": false,
+  "id": "L26",
+  "prior": "what is the difference in annual revenue between aa and bb",
+  "prompt": "give me the difference and individual readings at aa and bb",
+  "ratio": 0.6496
+ },
+ {
+  "exact": false,
+  "id": "L14",
+  "prior": "do not report the differential for aa and bb",
+  "prompt": "report the individual readings at aa and bb",
+  "ratio": 0.6437
+ },
+ {
+  "exact": false,
+  "id": "L10",
+  "prior": "what is the size differential between aa and bb",
+  "prompt": "identify the site with the lower measurement between aa and bb",
+  "ratio": 0.6422
+ },
+ {
+  "exact": false,
+  "id": "L18",
+  "prior": "what is the combined value of aa and bb",
+  "prompt": "list the individual quantities at aa and bb",
+  "ratio": 0.6341
+ },
+ {
+  "exact": false,
+  "id": "L30",
+  "prior": "determine the numeric gap between aa and bb",
+  "prompt": "determine the gap size and give me the values at aa and bb",
+  "ratio": 0.6337
+ },
+ {
+  "exact": false,
+  "id": "L21",
+  "prior": "what is the gap size between aa and bb",
+  "prompt": "give me both the gap size and the smaller site between aa and bb",
+  "ratio": 0.6275
+ },
+ {
+  "exact": false,
+  "id": "L45",
+  "prior": "what is the gap between aa and bb and which one is smaller",
+  "prompt": "exclude the gap between aa and bb what other comparison is possible",
+  "ratio": 0.624
+ },
+ {
+  "exact": false,
+  "id": "L22",
+  "prior": "determine the numeric gap between aa and bb",
+  "prompt": "determine the unsigned gap and which site has the lesser value between aa and bb",
+  "ratio": 0.6179
+ },
+ {
+  "exact": false,
+  "id": "L04",
+  "prior": "determine the numeric gap between aa and bb",
+  "prompt": "determine the gap size between the two measured quantities at aa and bb",
+  "ratio": 0.614
+ },
+ {
+  "exact": false,
+  "id": "L48",
+  "prior": "do not tell me the gap between aa and bb",
+  "prompt": "do not report the gap between aa and bb what should be reported instead",
+  "ratio": 0.6126
+ },
+ {
+  "exact": false,
+  "id": "L29",
+  "prior": "how wide is the gap separating aa and bb",
+  "prompt": "provide both the gap and individual readings at aa and bb",
+  "ratio": 0.5979
+ },
+ {
+  "exact": false,
+  "id": "L20",
+  "prior": "how great is the difference in size between aa and bb",
+  "prompt": "calculate the difference and identify the site with the lower reading at aa and bb",
+  "ratio": 0.5926
+ },
+ {
+  "exact": false,
+  "id": "L27",
+  "prior": "what is the gap size between aa and bb",
+  "prompt": "report the gap size and both current measurements at aa and bb",
+  "ratio": 0.58
+ },
+ {
+  "exact": false,
+  "id": "L24",
+  "prior": "compute the differential between aa and bb",
+  "prompt": "compute the gap size and identify the site with the lesser measurement between aa and bb",
+  "ratio": 0.5692
+ },
+ {
+  "exact": false,
+  "id": "L34",
+  "prior": "of aa and bb which has the smaller value",
+  "prompt": "give me both individual readings and which site has the smaller value between aa and bb",
+  "ratio": 0.5669
+ },
+ {
+  "exact": false,
+  "id": "L42",
+  "prior": "of aa and bb which has the lesser measured value",
+  "prompt": "compute the gap size which site has the lesser measurement and report both values at aa and bb",
+  "ratio": 0.5634
+ },
+ {
+  "exact": false,
+  "id": "L36",
+  "prior": "which has the lower return rate aa or bb",
+  "prompt": "determine which site has the lesser value and report both measurements at aa and bb",
+  "ratio": 0.5528
+ },
+ {
+  "exact": false,
+  "id": "L15",
+  "prior": "name the lower of aa and bb",
+  "prompt": "give me both current measurements at aa and bb",
+  "ratio": 0.5479
+ },
+ {
+  "exact": false,
+  "id": "L39",
+  "prior": "what is the unsigned difference in magnitude between aa and bb",
+  "prompt": "report the unsigned difference the site with the lower value and both current measurements at aa and bb",
+  "ratio": 0.5455
+ },
+ {
+  "exact": false,
+  "id": "L32",
+  "prior": "what is the magnitude of the difference between aa and bb",
+  "prompt": "identify the site with the lesser reading and report both measurements at aa and bb",
+  "ratio": 0.5143
+ },
+ {
+  "exact": false,
+  "id": "L40",
+  "prior": "what is the difference in quality between aa and bb",
+  "prompt": "determine the gap identify the smaller site and give the individual quantities at aa and bb",
+  "ratio": 0.507
+ },
+ {
+  "exact": false,
+  "id": "L38",
+  "prior": "what is the size differential between aa and bb",
+  "prompt": "give me the gap size the site with the lesser measurement and both readings at aa and bb",
+  "ratio": 0.5037
+ }
+]

@@ -1,0 +1,218 @@
+[
+ {
+  "id": 1,
+  "q": "{A} and {B} - what is the magnitude difference?",
+  "op": "gap",
+  "why": "asks for absolute magnitude difference between two measured values"
+ },
+ {
+  "id": 2,
+  "q": "Between {A} and {B}, the size discrepancy?",
+  "op": "gap",
+  "why": "asks for absolute magnitude difference between two measured values"
+ },
+ {
+  "id": 3,
+  "q": "What separates {A} and {B} in scale?",
+  "op": "gap",
+  "why": "asks for absolute magnitude difference between two measured values"
+ },
+ {
+  "id": 4,
+  "q": "The quantitative gap between {A} and {B}?",
+  "op": "gap",
+  "why": "asks for absolute magnitude difference between two measured values"
+ },
+ {
+  "id": 5,
+  "q": "How {A} and {B} differ in magnitude?",
+  "op": "gap",
+  "why": "asks for absolute magnitude difference between two measured values"
+ },
+ {
+  "id": 6,
+  "q": "What is the difference between {A} and {B}?",
+  "op": "gap",
+  "why": "asks for absolute magnitude difference between two measured values"
+ },
+ {
+  "id": 7,
+  "q": "The extent of difference between {A} and {B}",
+  "op": "gap",
+  "why": "asks for absolute magnitude difference between two measured values"
+ },
+ {
+  "id": 8,
+  "q": "Between {A} and {B}, the magnitude gap",
+  "op": "gap",
+  "why": "asks for absolute magnitude difference between two measured values"
+ },
+ {
+  "id": 9,
+  "q": "{A} versus {B} - what's the magnitude difference?",
+  "op": "gap",
+  "why": "asks for absolute magnitude difference between two measured values"
+ },
+ {
+  "id": 10,
+  "q": "The difference in magnitude between {A} and {B}",
+  "op": "gap",
+  "why": "asks for absolute magnitude difference between two measured values"
+ },
+ {
+  "id": 11,
+  "q": "{A} and {B} - magnitude gap?",
+  "op": "gap",
+  "why": "asks for absolute magnitude difference between two measured values"
+ },
+ {
+  "id": 12,
+  "q": "Between {A} and {B}, the size difference",
+  "op": "gap",
+  "why": "asks for absolute magnitude difference between two measured values"
+ },
+ {
+  "id": 13,
+  "q": "Which is smaller, {A} or {B}?",
+  "op": "smaller",
+  "why": "requests the name/identifier of the lesser entity between two measured values"
+ },
+ {
+  "id": 14,
+  "q": "Compare {A} and {B} - which is less?",
+  "op": "smaller",
+  "why": "requests the name/identifier of the lesser entity between two measured values"
+ },
+ {
+  "id": 15,
+  "q": "Of {A} and {B}, which has the smaller value?",
+  "op": "smaller",
+  "why": "requests the name/identifier of the lesser entity between two measured values"
+ },
+ {
+  "id": 16,
+  "q": "{A} or {B} - which is lesser?",
+  "op": "smaller",
+  "why": "requests the name/identifier of the lesser entity between two measured values"
+ },
+ {
+  "id": 17,
+  "q": "Between {A} and {B}, the smaller magnitude?",
+  "op": "smaller",
+  "why": "requests the name/identifier of the lesser entity between two measured values"
+ },
+ {
+  "id": 18,
+  "q": "Which of {A} and {B} is smaller?",
+  "op": "smaller",
+  "why": "requests the name/identifier of the lesser entity between two measured values"
+ },
+ {
+  "id": 19,
+  "q": "{A} compared to {B} - which is less?",
+  "op": "smaller",
+  "why": "requests the name/identifier of the lesser entity between two measured values"
+ },
+ {
+  "id": 20,
+  "q": "Of {A} and {B}, which is smaller in size?",
+  "op": "smaller",
+  "why": "requests the name/identifier of the lesser entity between two measured values"
+ },
+ {
+  "id": 21,
+  "q": "{A} or {B} - the smaller one?",
+  "op": "smaller",
+  "why": "requests the name/identifier of the lesser entity between two measured values"
+ },
+ {
+  "id": 22,
+  "q": "Between {A} and {B}, which has the smaller value?",
+  "op": "smaller",
+  "why": "requests the name/identifier of the lesser entity between two measured values"
+ },
+ {
+  "id": 23,
+  "q": "Which is less, {A} or {B}?",
+  "op": "smaller",
+  "why": "requests the name/identifier of the lesser entity between two measured values"
+ },
+ {
+  "id": 24,
+  "q": "Of {A} and {B}, the smaller entity?",
+  "op": "smaller",
+  "why": "requests the name/identifier of the lesser entity between two measured values"
+ },
+ {
+  "id": 25,
+  "q": "{A} and {B} - which is more?",
+  "op": "ask",
+  "why": "ambiguous, negated, or unsupported request type about two measured values"
+ },
+ {
+  "id": 26,
+  "q": "{A} and {B} - the difference?",
+  "op": "ask",
+  "why": "ambiguous, negated, or unsupported request type about two measured values"
+ },
+ {
+  "id": 27,
+  "q": "{A} relative to {B}?",
+  "op": "ask",
+  "why": "ambiguous, negated, or unsupported request type about two measured values"
+ },
+ {
+  "id": 28,
+  "q": "{A} and {B} comparison?",
+  "op": "ask",
+  "why": "ambiguous, negated, or unsupported request type about two measured values"
+ },
+ {
+  "id": 29,
+  "q": "{A} versus {B} significance?",
+  "op": "ask",
+  "why": "ambiguous, negated, or unsupported request type about two measured values"
+ },
+ {
+  "id": 30,
+  "q": "{A} and {B} - the relationship?",
+  "op": "ask",
+  "why": "ambiguous, negated, or unsupported request type about two measured values"
+ },
+ {
+  "id": 31,
+  "q": "{A} and {B} - negated: not the larger?",
+  "op": "ask",
+  "why": "ambiguous, negated, or unsupported request type about two measured values"
+ },
+ {
+  "id": 32,
+  "q": "{A} and {B} - unsupported request type?",
+  "op": "ask",
+  "why": "ambiguous, negated, or unsupported request type about two measured values"
+ },
+ {
+  "id": 33,
+  "q": "{A} and {B} - comparative?",
+  "op": "ask",
+  "why": "ambiguous, negated, or unsupported request type about two measured values"
+ },
+ {
+  "id": 34,
+  "q": "{A} versus {B} importance?",
+  "op": "ask",
+  "why": "ambiguous, negated, or unsupported request type about two measured values"
+ },
+ {
+  "id": 35,
+  "q": "{A} and {B} - which to prefer?",
+  "op": "ask",
+  "why": "ambiguous, negated, or unsupported request type about two measured values"
+ },
+ {
+  "id": 36,
+  "q": "{A} and {B} - the outcome?",
+  "op": "ask",
+  "why": "ambiguous, negated, or unsupported request type about two measured values"
+ }
+]

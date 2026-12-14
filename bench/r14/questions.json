@@ -1,0 +1,242 @@
+[
+  {
+    "id": "H01",
+    "q": "North and South: the gap or the smaller one?",
+    "rows": "North X1 verified stock units 97\nSouth Y2 verified stock units 738\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H02",
+    "q": "North and South: the difference or both readings?",
+    "rows": "North X1 verified stock units 94\nSouth Y2 verified stock units 256\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H03",
+    "q": "North and South: smaller or values?",
+    "rows": "North X1 verified stock units 853\nSouth Y2 verified stock units 220\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H04",
+    "q": "North and South: gap or values?",
+    "rows": "North X1 verified stock units 307\nSouth Y2 verified stock units 877\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H05",
+    "q": "North and South: smaller or gap?",
+    "rows": "North X1 verified stock units 785\nSouth Y2 verified stock units 264\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H06",
+    "q": "North and South: values or gap?",
+    "rows": "North X1 verified stock units 425\nSouth Y2 verified stock units 127\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H07",
+    "q": "North and South: what, the gap or the smaller one?",
+    "rows": "North X1 verified stock units 38\nSouth Y2 verified stock units 590\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H08",
+    "q": "North and South: tell me the gap or the smaller one or the values?",
+    "rows": "North X1 verified stock units 68\nSouth Y2 verified stock units 884\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H09",
+    "q": "North and South: is the difference non-zero?",
+    "rows": "North X1 verified stock units 967\nSouth Y2 verified stock units 297\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H10",
+    "q": "North and South: is one larger than the other?",
+    "rows": "North X1 verified stock units 177\nSouth Y2 verified stock units 34\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H11",
+    "q": "North and South: are they equal?",
+    "rows": "North X1 verified stock units 274\nSouth Y2 verified stock units 560\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H12",
+    "q": "North and South: is one the smaller one?",
+    "rows": "North X1 verified stock units 367\nSouth Y2 verified stock units 478\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H13",
+    "q": "North and South: is the gap zero?",
+    "rows": "North X1 verified stock units 539\nSouth Y2 verified stock units 467\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H14",
+    "q": "North and South: is one lower?",
+    "rows": "North X1 verified stock units 936\nSouth Y2 verified stock units 188\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H15",
+    "q": "North and South: is the reading different?",
+    "rows": "North X1 verified stock units 317\nSouth Y2 verified stock units 496\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H16",
+    "q": "North and South: is one higher than the other?",
+    "rows": "North X1 verified stock units 875\nSouth Y2 verified stock units 780\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H17",
+    "q": "North and South: what is the gap?",
+    "rows": "North X1 verified stock units 111\nSouth Y2 verified stock units 881\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H18",
+    "q": "North and South: what is the difference?",
+    "rows": "North X1 verified stock units 8\nSouth Y2 verified stock units 846\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H19",
+    "q": "North and South: how many units difference?",
+    "rows": "North X1 verified stock units 425\nSouth Y2 verified stock units 675\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H20",
+    "q": "North and South: what's the difference between them?",
+    "rows": "North X1 verified stock units 229\nSouth Y2 verified stock units 638\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H21",
+    "q": "North and South: how far apart are they?",
+    "rows": "North X1 verified stock units 577\nSouth Y2 verified stock units 152\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H22",
+    "q": "North and South: what's the unsigned difference?",
+    "rows": "North X1 verified stock units 966\nSouth Y2 verified stock units 935\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H23",
+    "q": "North and South: what is the gap and what are the values?",
+    "rows": "North X1 verified stock units 515\nSouth Y2 verified stock units 54\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H24",
+    "q": "North and South: give me the difference and both readings.",
+    "rows": "North X1 verified stock units 797\nSouth Y2 verified stock units 699\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H25",
+    "q": "North and South: the gap plus the readings.",
+    "rows": "North X1 verified stock units 525\nSouth Y2 verified stock units 387\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H26",
+    "q": "North and South: difference and values please.",
+    "rows": "North X1 verified stock units 909\nSouth Y2 verified stock units 33\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H27",
+    "q": "North and South: gap and values.",
+    "rows": "North X1 verified stock units 388\nSouth Y2 verified stock units 831\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H28",
+    "q": "North and South: what's the difference and both readings?",
+    "rows": "North X1 verified stock units 784\nSouth Y2 verified stock units 168\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H29",
+    "q": "North and South: which is smaller?",
+    "rows": "North X1 verified stock units 85\nSouth Y2 verified stock units 559\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H30",
+    "q": "North and South: which record has the lower reading?",
+    "rows": "North X1 verified stock units 453\nSouth Y2 verified stock units 651\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H31",
+    "q": "North and South: who is lower, North or South?",
+    "rows": "North X1 verified stock units 190\nSouth Y2 verified stock units 986\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H32",
+    "q": "North and South: which is the smaller one?",
+    "rows": "North X1 verified stock units 642\nSouth Y2 verified stock units 950\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H33",
+    "q": "North and South: give me the name of the lower one?",
+    "rows": "North X1 verified stock units 427\nSouth Y2 verified stock units 408\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H34",
+    "q": "North and South: which has the lower reading?",
+    "rows": "North X1 verified stock units 554\nSouth Y2 verified stock units 452\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H35",
+    "q": "North and South: which is smaller and what's the gap?",
+    "rows": "North X1 verified stock units 145\nSouth Y2 verified stock units 995\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H36",
+    "q": "North and South: who is lower and the difference?",
+    "rows": "North X1 verified stock units 317\nSouth Y2 verified stock units 680\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H37",
+    "q": "North and South: the smaller one and the gap.",
+    "rows": "North X1 verified stock units 732\nSouth Y2 verified stock units 521\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H38",
+    "q": "North and South: who is lower and the difference between them.",
+    "rows": "North X1 verified stock units 527\nSouth Y2 verified stock units 625\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H39",
+    "q": "North and South: which is smaller plus the gap?",
+    "rows": "North X1 verified stock units 558\nSouth Y2 verified stock units 707\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H40",
+    "q": "North and South: the lower one and the difference?",
+    "rows": "North X1 verified stock units 979\nSouth Y2 verified stock units 692\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H41",
+    "q": "North and South: what are the values?",
+    "rows": "North X1 verified stock units 720\nSouth Y2 verified stock units 319\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H42",
+    "q": "North and South: give me both readings.",
+    "rows": "North X1 verified stock units 7\nSouth Y2 verified stock units 68\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H43",
+    "q": "North and South: North and South readings.",
+    "rows": "North X1 verified stock units 586\nSouth Y2 verified stock units 187\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H44",
+    "q": "North and South: what are the readings?",
+    "rows": "North X1 verified stock units 518\nSouth Y2 verified stock units 573\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H45",
+    "q": "North and South: whose reading is lower?",
+    "rows": "North X1 verified stock units 184\nSouth Y2 verified stock units 316\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H46",
+    "q": "North and South: whose reading is lower and the difference?",
+    "rows": "North X1 verified stock units 311\nSouth Y2 verified stock units 903\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H47",
+    "q": "North and South: who has the lower reading and the gap?",
+    "rows": "North X1 verified stock units 9\nSouth Y2 verified stock units 278\nNorth X1 draft stock units 9999\n"
+  },
+  {
+    "id": "H48",
+    "q": "North and South: whose is lower and the gap between them?",
+    "rows": "North X1 verified stock units 979\nSouth Y2 verified stock units 373\nNorth X1 draft stock units 9999\n"
+  }
+]

@@ -1,0 +1,362 @@
+[
+ {
+  "id": "L31",
+  "q": "Which site is smaller and what are both values between North and South?",
+  "rows": "North X1 verified stock units 421\nSouth Y2 verified stock units 134\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L32",
+  "q": "Identify the site with the lesser reading and report both measurements at North and South.",
+  "rows": "North X1 verified stock units 840\nSouth Y2 verified stock units 156\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L38",
+  "q": "Give me the gap size, the site with the lesser measurement, and both readings at North and South.",
+  "rows": "North X1 verified stock units 711\nSouth Y2 verified stock units 83\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L21",
+  "q": "Give me both the gap size and the smaller site between North and South.",
+  "rows": "North X1 verified stock units 585\nSouth Y2 verified stock units 509\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "C11",
+  "q": "Who trails between North and South and why?",
+  "rows": "North X1 verified stock units 708\nSouth Y2 verified stock units 803\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "C06",
+  "q": "For North and South, identify who trails and list both values.",
+  "rows": "North X1 verified stock units 826\nSouth Y2 verified stock units 47\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L51",
+  "q": "What are the IDs at North and South?",
+  "rows": "North X1 verified stock units 766\nSouth Y2 verified stock units 95\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L36",
+  "q": "Determine which site has the lesser value and report both measurements at North and South.",
+  "rows": "North X1 verified stock units 787\nSouth Y2 verified stock units 476\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L40",
+  "q": "Determine the gap, identify the smaller site, and give the individual quantities at North and South.",
+  "rows": "North X1 verified stock units 435\nSouth Y2 verified stock units 427\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L37",
+  "q": "What is the gap, which site is smaller, and both values between North and South?",
+  "rows": "North X1 verified stock units 870\nSouth Y2 verified stock units 59\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "C03",
+  "q": "Which trails, North or South?",
+  "rows": "North X1 verified stock units 813\nSouth Y2 verified stock units 280\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L41",
+  "q": "What is the gap, which site is smaller, and the readings at North and South?",
+  "rows": "North X1 verified stock units 330\nSouth Y2 verified stock units 777\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L14",
+  "q": "Report the individual readings at North and South.",
+  "rows": "North X1 verified stock units 54\nSouth Y2 verified stock units 788\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L06",
+  "q": "Compute the gap between the measurements at North and South.",
+  "rows": "North X1 verified stock units 770\nSouth Y2 verified stock units 283\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L17",
+  "q": "Provide the two site values: North and South.",
+  "rows": "North X1 verified stock units 623\nSouth Y2 verified stock units 417\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L16",
+  "q": "What are the readings at North and South?",
+  "rows": "North X1 verified stock units 700\nSouth Y2 verified stock units 641\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L59",
+  "q": "What is the smaller site and the sum between North and South?",
+  "rows": "North X1 verified stock units 328\nSouth Y2 verified stock units 595\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L15",
+  "q": "Give me both current measurements at North and South.",
+  "rows": "North X1 verified stock units 706\nSouth Y2 verified stock units 103\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L46",
+  "q": "Is the gap between North and South the same as the difference?",
+  "rows": "North X1 verified stock units 668\nSouth Y2 verified stock units 680\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L49",
+  "q": "What are the units at North and South?",
+  "rows": "North X1 verified stock units 761\nSouth Y2 verified stock units 132\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L18",
+  "q": "List the individual quantities at North and South.",
+  "rows": "North X1 verified stock units 401\nSouth Y2 verified stock units 557\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L57",
+  "q": "What is the values and ratio between North and South?",
+  "rows": "North X1 verified stock units 463\nSouth Y2 verified stock units 56\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L60",
+  "q": "What is the values and sum between North and South?",
+  "rows": "North X1 verified stock units 720\nSouth Y2 verified stock units 665\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "C07",
+  "q": "Which of North and South trails and what is the gap?",
+  "rows": "North X1 verified stock units 16\nSouth Y2 verified stock units 773\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L11",
+  "q": "Which of North and South has the smaller current reading?",
+  "rows": "North X1 verified stock units 905\nSouth Y2 verified stock units 676\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L24",
+  "q": "Compute the gap size and identify the site with the lesser measurement between North and South.",
+  "rows": "North X1 verified stock units 26\nSouth Y2 verified stock units 446\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L22",
+  "q": "Determine the unsigned gap and which site has the lesser value between North and South.",
+  "rows": "North X1 verified stock units 110\nSouth Y2 verified stock units 290\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L07",
+  "q": "Which site has the smaller reading, North or South?",
+  "rows": "North X1 verified stock units 973\nSouth Y2 verified stock units 113\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L25",
+  "q": "What is the gap and both values between North and South?",
+  "rows": "North X1 verified stock units 507\nSouth Y2 verified stock units 164\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L12",
+  "q": "Between North and South, which site reports the lesser value?",
+  "rows": "North X1 verified stock units 652\nSouth Y2 verified stock units 883\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L09",
+  "q": "Of North and South, which is smaller?",
+  "rows": "North X1 verified stock units 826\nSouth Y2 verified stock units 28\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L34",
+  "q": "Give me both individual readings and which site has the smaller value between North and South.",
+  "rows": "North X1 verified stock units 593\nSouth Y2 verified stock units 856\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L42",
+  "q": "Compute the gap size, which site has the lesser measurement, and report both values at North and South.",
+  "rows": "North X1 verified stock units 366\nSouth Y2 verified stock units 631\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "C02",
+  "q": "How great is the interval between North and South?",
+  "rows": "North X1 verified stock units 976\nSouth Y2 verified stock units 105\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L23",
+  "q": "What is the gap, and of North and South, which is smaller?",
+  "rows": "North X1 verified stock units 590\nSouth Y2 verified stock units 302\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "C08",
+  "q": "Which of North and South is behind? Give both readings and the gap.",
+  "rows": "North X1 verified stock units 58\nSouth Y2 verified stock units 22\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "C09",
+  "q": "Do not report the differential for North and South.",
+  "rows": "North X1 verified stock units 198\nSouth Y2 verified stock units 953\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L01",
+  "q": "What is the gap between the readings at North and South?",
+  "rows": "North X1 verified stock units 330\nSouth Y2 verified stock units 633\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L04",
+  "q": "Determine the gap size between the two measured quantities at North and South.",
+  "rows": "North X1 verified stock units 435\nSouth Y2 verified stock units 923\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L44",
+  "q": "Does North NOT have a smaller value than South?",
+  "rows": "North X1 verified stock units 466\nSouth Y2 verified stock units 126\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L27",
+  "q": "Report the gap size and both current measurements at North and South.",
+  "rows": "North X1 verified stock units 722\nSouth Y2 verified stock units 496\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L26",
+  "q": "Give me the difference and individual readings at North and South.",
+  "rows": "North X1 verified stock units 45\nSouth Y2 verified stock units 403\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "C04",
+  "q": "Which is behind, North or South?",
+  "rows": "North X1 verified stock units 836\nSouth Y2 verified stock units 340\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L54",
+  "q": "What are the names besides North and South?",
+  "rows": "North X1 verified stock units 768\nSouth Y2 verified stock units 48\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L10",
+  "q": "Identify the site with the lower measurement between North and South.",
+  "rows": "North X1 verified stock units 293\nSouth Y2 verified stock units 964\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L58",
+  "q": "What is the gap and sum between North and South?",
+  "rows": "North X1 verified stock units 697\nSouth Y2 verified stock units 182\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "C10",
+  "q": "Who trails between North and South in annual sales?",
+  "rows": "North X1 verified stock units 564\nSouth Y2 verified stock units 461\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L56",
+  "q": "What is the smaller site and the ratio between North and South?",
+  "rows": "North X1 verified stock units 6\nSouth Y2 verified stock units 679\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L29",
+  "q": "Provide both the gap and individual readings at North and South.",
+  "rows": "North X1 verified stock units 953\nSouth Y2 verified stock units 174\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L28",
+  "q": "What is the unsigned difference and the readings at North and South?",
+  "rows": "North X1 verified stock units 376\nSouth Y2 verified stock units 829\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L20",
+  "q": "Calculate the difference and identify the site with the lower reading at North and South.",
+  "rows": "North X1 verified stock units 781\nSouth Y2 verified stock units 272\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L43",
+  "q": "Is the gap between North and South not zero?",
+  "rows": "North X1 verified stock units 74\nSouth Y2 verified stock units 473\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L13",
+  "q": "What are the values at North and South?",
+  "rows": "North X1 verified stock units 525\nSouth Y2 verified stock units 655\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L08",
+  "q": "Compare North and South: which has the lesser value?",
+  "rows": "North X1 verified stock units 702\nSouth Y2 verified stock units 6\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L55",
+  "q": "What is the gap and ratio between North and South?",
+  "rows": "North X1 verified stock units 476\nSouth Y2 verified stock units 423\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L02",
+  "q": "Calculate the absolute difference between the measurements at North and South.",
+  "rows": "North X1 verified stock units 641\nSouth Y2 verified stock units 874\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L35",
+  "q": "What is the smaller site and the readings at North and South?",
+  "rows": "North X1 verified stock units 908\nSouth Y2 verified stock units 211\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L45",
+  "q": "Exclude the gap between North and South: what other comparison is possible?",
+  "rows": "North X1 verified stock units 258\nSouth Y2 verified stock units 504\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L19",
+  "q": "What is the gap and which site is smaller between North and South?",
+  "rows": "North X1 verified stock units 735\nSouth Y2 verified stock units 674\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "C01",
+  "q": "Compute the differential between North and South.",
+  "rows": "North X1 verified stock units 853\nSouth Y2 verified stock units 458\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L47",
+  "q": "Can you avoid computing the gap between North and South?",
+  "rows": "North X1 verified stock units 408\nSouth Y2 verified stock units 489\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L48",
+  "q": "Do not report the gap between North and South: what should be reported instead?",
+  "rows": "North X1 verified stock units 342\nSouth Y2 verified stock units 148\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "C12",
+  "q": "Which of North and South lags and what is the total?",
+  "rows": "North X1 verified stock units 413\nSouth Y2 verified stock units 516\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L50",
+  "q": "What are the timestamps at North and South?",
+  "rows": "North X1 verified stock units 601\nSouth Y2 verified stock units 679\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L33",
+  "q": "Of North and South, which is smaller, and what are their values?",
+  "rows": "North X1 verified stock units 769\nSouth Y2 verified stock units 457\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L05",
+  "q": "What is the unsigned gap between the current readings of North and South?",
+  "rows": "North X1 verified stock units 757\nSouth Y2 verified stock units 61\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L52",
+  "q": "What are the categories at North and South?",
+  "rows": "North X1 verified stock units 598\nSouth Y2 verified stock units 578\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "C05",
+  "q": "For North and South give me the differential and both readings.",
+  "rows": "North X1 verified stock units 217\nSouth Y2 verified stock units 604\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L30",
+  "q": "Determine the gap size and give me the values at North and South.",
+  "rows": "North X1 verified stock units 613\nSouth Y2 verified stock units 698\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L39",
+  "q": "Report the unsigned difference, the site with the lower value, and both current measurements at North and South.",
+  "rows": "North X1 verified stock units 924\nSouth Y2 verified stock units 168\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L53",
+  "q": "What are the full descriptions at North and South?",
+  "rows": "North X1 verified stock units 167\nSouth Y2 verified stock units 802\nNorth X1 draft stock units 9999\n"
+ },
+ {
+  "id": "L03",
+  "q": "How large is the difference between North's value and South's value?",
+  "rows": "North X1 verified stock units 342\nSouth Y2 verified stock units 830\nNorth X1 draft stock units 9999\n"
+ }
+]

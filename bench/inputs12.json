@@ -1,0 +1,302 @@
+[
+ {
+  "id": "55",
+  "q": "Is North ultimately larger, smaller, or equal to South?",
+  "rows": "North X1 verified stock units 312\nSouth Y2 verified stock units 938\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "52",
+  "q": "Can you tell which is larger, North or South?",
+  "rows": "North X1 verified stock units 514\nSouth Y2 verified stock units 842\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "44",
+  "q": "Who is taller between North and South?",
+  "rows": "North X1 verified ram GiB 565\nSouth Y2 verified ram GiB 747\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "45",
+  "q": "Between North and South, which has the greater attribute?",
+  "rows": "North X1 verified disk MiB 992\nSouth Y2 verified disk MiB 37\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "41",
+  "q": "Can you determine if North is not larger than South?",
+  "rows": "North X1 verified ram GiB 9\nSouth Y2 verified ram GiB 757\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "40",
+  "q": "Who is smaller between North and South?",
+  "rows": "North X1 verified stock units 540\nSouth Y2 verified stock units 867\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "5",
+  "q": "What is the magnitude gap between North and South?",
+  "rows": "North X1 verified ram GiB 447\nSouth Y2 verified ram GiB 718\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "33",
+  "q": "Of North and South, which is smaller in magnitude?",
+  "rows": "North X1 verified disk MiB 733\nSouth Y2 verified disk MiB 685\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "32",
+  "q": "Which has the smaller current quantity, North or South?",
+  "rows": "North X1 verified ram GiB 568\nSouth Y2 verified ram GiB 990\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "29",
+  "q": "Which one is smaller between North and South?",
+  "rows": "North X1 verified ram GiB 167\nSouth Y2 verified ram GiB 728\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "37",
+  "q": "Of North and South, the smaller entity is?",
+  "rows": "North X1 verified stock units 855\nSouth Y2 verified stock units 24\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "49",
+  "q": "Between North and South, which has the larger quantity unclear?",
+  "rows": "North X1 verified stock units 854\nSouth Y2 verified stock units 998\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "34",
+  "q": "Is North smaller, or South smaller?",
+  "rows": "North X1 verified stock units 682\nSouth Y2 verified stock units 65\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "25",
+  "q": "Compare North and South: which is smaller?",
+  "rows": "North X1 verified stock units 5\nSouth Y2 verified stock units 681\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "30",
+  "q": "Who is smaller, North or South?",
+  "rows": "North X1 verified disk MiB 262\nSouth Y2 verified disk MiB 17\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "53",
+  "q": "Is North not smaller than South?",
+  "rows": "North X1 verified ram GiB 572\nSouth Y2 verified ram GiB 719\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "3",
+  "q": "What is the size gap from North to South?",
+  "rows": "North X1 verified disk MiB 111\nSouth Y2 verified disk MiB 580\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "38",
+  "q": "Can you identify the smaller of North and South?",
+  "rows": "North X1 verified ram GiB 224\nSouth Y2 verified ram GiB 194\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "15",
+  "q": "How much does North differ from South in size?",
+  "rows": "North X1 verified disk MiB 91\nSouth Y2 verified disk MiB 335\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "13",
+  "q": "How great is the difference in size between North and South?",
+  "rows": "North X1 verified stock units 415\nSouth Y2 verified stock units 536\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "28",
+  "q": "Of North and South, which has the smaller value?",
+  "rows": "North X1 verified stock units 707\nSouth Y2 verified stock units 937\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "17",
+  "q": "What is the magnitude separation between North and South?",
+  "rows": "North X1 verified ram GiB 765\nSouth Y2 verified ram GiB 621\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "42",
+  "q": "Is North smaller or South smaller in the records?",
+  "rows": "North X1 verified disk MiB 423\nSouth Y2 verified disk MiB 881\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "58",
+  "q": "Is North's quantity the same as South's?",
+  "rows": "North X1 verified stock units 255\nSouth Y2 verified stock units 267\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "8",
+  "q": "What is the absolute extent of the difference between North and South?",
+  "rows": "North X1 verified ram GiB 875\nSouth Y2 verified ram GiB 950\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "22",
+  "q": "Is North smaller than South in current measure?",
+  "rows": "North X1 verified stock units 569\nSouth Y2 verified stock units 137\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "9",
+  "q": "What is the gap size between North and South?",
+  "rows": "North X1 verified disk MiB 181\nSouth Y2 verified disk MiB 737\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "20",
+  "q": "What is the extent of size difference between North and South?",
+  "rows": "North X1 verified ram GiB 79\nSouth Y2 verified ram GiB 521\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "54",
+  "q": "Between North and South, what is the size order?",
+  "rows": "North X1 verified disk MiB 540\nSouth Y2 verified disk MiB 828\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "19",
+  "q": "How significant is the size difference between North and South?",
+  "rows": "North X1 verified stock units 752\nSouth Y2 verified stock units 395\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "47",
+  "q": "What can you say about North and South regarding size?",
+  "rows": "North X1 verified ram GiB 926\nSouth Y2 verified ram GiB 625\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "7",
+  "q": "How many units separate North from South in size?",
+  "rows": "North X1 verified stock units 876\nSouth Y2 verified stock units 23\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "31",
+  "q": "Between North and South, which is less?",
+  "rows": "North X1 verified stock units 288\nSouth Y2 verified stock units 672\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "60",
+  "q": "Is North definitely not larger than South?",
+  "rows": "North X1 verified disk MiB 959\nSouth Y2 verified disk MiB 2\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "1",
+  "q": "What is the unsigned difference in magnitude between North and South?",
+  "rows": "North X1 verified stock units 164\nSouth Y2 verified stock units 872\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "50",
+  "q": "Is North bigger than South in any way?",
+  "rows": "North X1 verified ram GiB 996\nSouth Y2 verified ram GiB 229\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "10",
+  "q": "How does the size of North compare to South in pure difference?",
+  "rows": "North X1 verified stock units 31\nSouth Y2 verified stock units 12\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "36",
+  "q": "Which is smaller, North or South?",
+  "rows": "North X1 verified disk MiB 209\nSouth Y2 verified disk MiB 773\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "56",
+  "q": "What is North's size versus South's?",
+  "rows": "North X1 verified ram GiB 623\nSouth Y2 verified ram GiB 850\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "26",
+  "q": "Which of North and South is smaller?",
+  "rows": "North X1 verified ram GiB 814\nSouth Y2 verified ram GiB 469\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "4",
+  "q": "By how much does North exceed South without sign?",
+  "rows": "North X1 verified stock units 709\nSouth Y2 verified stock units 234\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "21",
+  "q": "Between North and South, which is smaller?",
+  "rows": "North X1 verified disk MiB 622\nSouth Y2 verified disk MiB 47\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "59",
+  "q": "Between North and South, can you rank by size?",
+  "rows": "North X1 verified ram GiB 473\nSouth Y2 verified ram GiB 702\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "24",
+  "q": "Which is lesser, North or South?",
+  "rows": "North X1 verified disk MiB 15\nSouth Y2 verified disk MiB 312\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "39",
+  "q": "Between North and South, which shows the smaller quantity?",
+  "rows": "North X1 verified disk MiB 579\nSouth Y2 verified disk MiB 125\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "12",
+  "q": "What is the size discrepancy between North and South?",
+  "rows": "North X1 verified disk MiB 795\nSouth Y2 verified disk MiB 992\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "46",
+  "q": "Is North comparable to South on this measure?",
+  "rows": "North X1 verified stock units 477\nSouth Y2 verified stock units 893\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "43",
+  "q": "What is North's value relative to South absent from records?",
+  "rows": "North X1 verified stock units 630\nSouth Y2 verified stock units 447\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "27",
+  "q": "Between North and South, the smaller is?",
+  "rows": "North X1 verified disk MiB 390\nSouth Y2 verified disk MiB 19\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "11",
+  "q": "What is the magnitude of the difference between North and South?",
+  "rows": "North X1 verified ram GiB 372\nSouth Y2 verified ram GiB 227\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "23",
+  "q": "Between North and South, which has the smaller quantity?",
+  "rows": "North X1 verified ram GiB 331\nSouth Y2 verified ram GiB 466\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "16",
+  "q": "What is the size differential between North and South?",
+  "rows": "North X1 verified stock units 86\nSouth Y2 verified stock units 507\nNorth X1 draft stock units 1234\n"
+ },
+ {
+  "id": "51",
+  "q": "What is the relationship between North and South size-wise?",
+  "rows": "North X1 verified disk MiB 290\nSouth Y2 verified disk MiB 118\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "48",
+  "q": "Does North exceed South or vice versa?",
+  "rows": "North X1 verified disk MiB 746\nSouth Y2 verified disk MiB 6\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "14",
+  "q": "What is the absolute gap between North and South?",
+  "rows": "North X1 verified ram GiB 622\nSouth Y2 verified ram GiB 285\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "6",
+  "q": "What is the absolute size difference between North and South?",
+  "rows": "North X1 verified disk MiB 448\nSouth Y2 verified disk MiB 977\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "2",
+  "q": "How much larger is North compared to South in absolute terms?",
+  "rows": "North X1 verified ram GiB 949\nSouth Y2 verified ram GiB 931\nNorth X1 draft ram GiB 1234\n"
+ },
+ {
+  "id": "57",
+  "q": "Between North and South, which is bigger if any?",
+  "rows": "North X1 verified disk MiB 776\nSouth Y2 verified disk MiB 831\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "18",
+  "q": "What is the numeric gap between North and South?",
+  "rows": "North X1 verified disk MiB 29\nSouth Y2 verified disk MiB 787\nNorth X1 draft disk MiB 1234\n"
+ },
+ {
+  "id": "35",
+  "q": "Between North and South, who is smaller?",
+  "rows": "North X1 verified ram GiB 149\nSouth Y2 verified ram GiB 529\nNorth X1 draft ram GiB 1234\n"
+ }
+]

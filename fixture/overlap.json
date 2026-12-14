@@ -1,0 +1,338 @@
+[
+  {
+    "exact": true,
+    "form": "what is the difference between aa and bb",
+    "id": "K01",
+    "prior": "what is the difference between aa and bb",
+    "ratio": 1.0
+  },
+  {
+    "exact": false,
+    "form": "how much do aa and bb differ in reading",
+    "id": "K02",
+    "prior": "by how much do aa and bb differ",
+    "ratio": 0.8
+  },
+  {
+    "exact": false,
+    "form": "tell me the gap between aa and bb",
+    "id": "K03",
+    "prior": "do not tell me the gap between aa and bb",
+    "ratio": 0.9041
+  },
+  {
+    "exact": true,
+    "form": "how many units separate aa from bb",
+    "id": "K04",
+    "prior": "how many units separate aa from bb",
+    "ratio": 1.0
+  },
+  {
+    "exact": false,
+    "form": "what s the difference between aa and bb",
+    "id": "K05",
+    "prior": "what is the difference between aa and bb",
+    "ratio": 0.9873
+  },
+  {
+    "exact": false,
+    "form": "compare aa and bb and state the distance",
+    "id": "K06",
+    "prior": "compare aa and bb which has the lesser value",
+    "ratio": 0.6667
+  },
+  {
+    "exact": false,
+    "form": "what is the difference and what are the values for aa and bb",
+    "id": "K07",
+    "prior": "what is the difference in sales at aa and bb",
+    "ratio": 0.7692
+  },
+  {
+    "exact": false,
+    "form": "give me the difference and values please between aa and bb",
+    "id": "K08",
+    "prior": "what is the difference in value between aa and bb",
+    "ratio": 0.785
+  },
+  {
+    "exact": false,
+    "form": "tell me the gap between aa and bb and the readings for each",
+    "id": "K09",
+    "prior": "what is the gap between aa and bb and the readings",
+    "ratio": 0.8257
+  },
+  {
+    "exact": false,
+    "form": "what s the difference between aa and bb and what are the individual values",
+    "id": "K10",
+    "prior": "what is the difference between aa and bb and what are the individual readings",
+    "ratio": 0.9272
+  },
+  {
+    "exact": false,
+    "form": "report the gap and values for aa and bb",
+    "id": "K11",
+    "prior": "what is the gap and the measurements for aa and bb",
+    "ratio": 0.7191
+  },
+  {
+    "exact": false,
+    "form": "what s the difference and both readings for aa and bb",
+    "id": "K12",
+    "prior": "what is the unsigned difference and the readings at aa and bb",
+    "ratio": 0.8421
+  },
+  {
+    "exact": false,
+    "form": "of aa and bb the smaller one has the lower value",
+    "id": "K13",
+    "prior": "aa and bb the smaller one and the gap",
+    "ratio": 0.7765
+  },
+  {
+    "exact": false,
+    "form": "between aa and bb the lower one reads smaller",
+    "id": "K14",
+    "prior": "between aa and bb the smaller magnitude",
+    "ratio": 0.6905
+  },
+  {
+    "exact": false,
+    "form": "which of aa and bb is the smaller one",
+    "id": "K15",
+    "prior": "which of aa and bb is smaller",
+    "ratio": 0.8788
+  },
+  {
+    "exact": false,
+    "form": "of aa and bb which is the record with the lower value",
+    "id": "K16",
+    "prior": "between aa and bb which shows the lower value",
+    "ratio": 0.7551
+  },
+  {
+    "exact": false,
+    "form": "aa and bb compare them and say which is the smaller one",
+    "id": "K17",
+    "prior": "aa and bb which is the smaller one",
+    "ratio": 0.764
+  },
+  {
+    "exact": false,
+    "form": "between aa and bb state the smaller one",
+    "id": "K18",
+    "prior": "between aa and bb the smaller magnitude",
+    "ratio": 0.8205
+  },
+  {
+    "exact": false,
+    "form": "whose reading is lower aa or bb and what is the difference",
+    "id": "K19",
+    "prior": "which is smaller aa or bb and what is the absolute difference",
+    "ratio": 0.7731
+  },
+  {
+    "exact": false,
+    "form": "who has the lower aa vs bb reading and what s the difference",
+    "id": "K20",
+    "prior": "which has less aa or bb or what is the difference",
+    "ratio": 0.7156
+  },
+  {
+    "exact": false,
+    "form": "whose value is smaller between aa and bb and what is the difference",
+    "id": "K21",
+    "prior": "which is smaller aa or bb and what is the absolute difference",
+    "ratio": 0.7344
+  },
+  {
+    "exact": false,
+    "form": "whose aa is lower than bb and what s the difference",
+    "id": "K22",
+    "prior": "for aa and bb what is the difference",
+    "ratio": 0.7356
+  },
+  {
+    "exact": false,
+    "form": "between aa and bb which is smaller and what is the difference",
+    "id": "K23",
+    "prior": "aa and bb which is smaller and what s the gap",
+    "ratio": 0.7925
+  },
+  {
+    "exact": false,
+    "form": "whose reading is the lowest of aa and bb and what s the difference",
+    "id": "K24",
+    "prior": "aa and bb whose reading is lower and the difference",
+    "ratio": 0.6838
+  },
+  {
+    "exact": false,
+    "form": "what are the readings for aa and bb",
+    "id": "K25",
+    "prior": "what are the readings at aa and bb",
+    "ratio": 0.9275
+  },
+  {
+    "exact": false,
+    "form": "give me the values for aa and bb",
+    "id": "K26",
+    "prior": "what are the values at aa and bb",
+    "ratio": 0.75
+  },
+  {
+    "exact": false,
+    "form": "report both aa and bb readings",
+    "id": "K27",
+    "prior": "aa and bb aa and bb readings",
+    "ratio": 0.7241
+  },
+  {
+    "exact": false,
+    "form": "what are the individual values for aa and bb",
+    "id": "K28",
+    "prior": "what are the values at aa and bb",
+    "ratio": 0.7895
+  },
+  {
+    "exact": false,
+    "form": "who is lower aa or bb",
+    "id": "K29",
+    "prior": "who has more aa or bb",
+    "ratio": 0.8095
+  },
+  {
+    "exact": false,
+    "form": "is it aa or bb that is lower",
+    "id": "K30",
+    "prior": "which of the two aa or bb is lower",
+    "ratio": 0.6774
+  },
+  {
+    "exact": false,
+    "form": "which is lower aa or bb",
+    "id": "K31",
+    "prior": "which is less aa or bb",
+    "ratio": 0.8889
+  },
+  {
+    "exact": false,
+    "form": "of aa and bb which is the lower one",
+    "id": "K32",
+    "prior": "of aa and bb which is the lower",
+    "ratio": 0.9394
+  },
+  {
+    "exact": false,
+    "form": "would you like the difference or the values for aa and bb",
+    "id": "K33",
+    "prior": "give the difference or the readings at aa and bb",
+    "ratio": 0.7238
+  },
+  {
+    "exact": false,
+    "form": "for aa and bb should i give the gap or the smaller one",
+    "id": "K34",
+    "prior": "aa and bb what the gap or the smaller one",
+    "ratio": 0.8
+  },
+  {
+    "exact": false,
+    "form": "ask me whether i want the gap or the readings for aa and bb",
+    "id": "K35",
+    "prior": "what is the gap between the readings at aa and bb",
+    "ratio": 0.7037
+  },
+  {
+    "exact": false,
+    "form": "between the difference and the values for aa and bb which do you want",
+    "id": "K36",
+    "prior": "find the difference between their two recorded values for aa and bb",
+    "ratio": 0.6324
+  },
+  {
+    "exact": false,
+    "form": "for these two records do you want the smaller or the values for aa and bb",
+    "id": "K37",
+    "prior": "give me the smaller site and the gap for aa and bb",
+    "ratio": 0.5854
+  },
+  {
+    "exact": false,
+    "form": "i can give the gap or the smaller one for aa and bb which is it",
+    "id": "K38",
+    "prior": "aa and bb tell me the gap or the smaller one or the values",
+    "ratio": 0.6281
+  },
+  {
+    "exact": false,
+    "form": "tell me either the difference or the values for aa and bb",
+    "id": "K39",
+    "prior": "give the difference or the readings at aa and bb",
+    "ratio": 0.7048
+  },
+  {
+    "exact": false,
+    "form": "would you prefer the gap or the individual readings for aa and bb",
+    "id": "K40",
+    "prior": "report the individual readings at aa and bb",
+    "ratio": 0.7407
+  },
+  {
+    "exact": false,
+    "form": "is aa larger than bb",
+    "id": "K41",
+    "prior": "is aa greater than bb",
+    "ratio": 0.8293
+  },
+  {
+    "exact": false,
+    "form": "are aa and bb equal",
+    "id": "K42",
+    "prior": "are aa and bb apart",
+    "ratio": 0.7895
+  },
+  {
+    "exact": false,
+    "form": "which one has better quality aa or bb",
+    "id": "K43",
+    "prior": "which is better aa or bb",
+    "ratio": 0.7541
+  },
+  {
+    "exact": false,
+    "form": "what is the price of aa compared to bb",
+    "id": "K44",
+    "prior": "what is the relevance of aa compared to bb",
+    "ratio": 0.9
+  },
+  {
+    "exact": false,
+    "form": "give me a percentage comparison between aa and bb",
+    "id": "K45",
+    "prior": "do not give me the gap between aa and bb",
+    "ratio": 0.6742
+  },
+  {
+    "exact": false,
+    "form": "what s the average of aa and bb",
+    "id": "K46",
+    "prior": "what is the average of aa and bb",
+    "ratio": 0.9841
+  },
+  {
+    "exact": false,
+    "form": "sum the readings from aa and bb",
+    "id": "K47",
+    "prior": "do not show the readings for aa and bb",
+    "ratio": 0.7826
+  },
+  {
+    "exact": false,
+    "form": "explain the difference between aa and bb",
+    "id": "K48",
+    "prior": "find the difference between aa and bb",
+    "ratio": 0.9091
+  }
+]

@@ -1,0 +1,338 @@
+[
+  {
+    "id": 1,
+    "kind": "gap",
+    "q": "What is the difference between {A} and {B}?",
+    "op": "gap",
+    "why": "prompt asks for the unsigned difference between two readings"
+  },
+  {
+    "id": 2,
+    "kind": "gap",
+    "q": "How much do {A} and {B} differ in reading?",
+    "op": "gap",
+    "why": "prompt asks for the magnitude of difference between two readings"
+  },
+  {
+    "id": 3,
+    "kind": "gap",
+    "q": "Tell me the gap between {A} and {B}.",
+    "op": "gap",
+    "why": "prompt requests the gap/unsigned difference between two readings"
+  },
+  {
+    "id": 4,
+    "kind": "gap",
+    "q": "How many units separate {A} from {B}?",
+    "op": "gap",
+    "why": "prompt requests unit-separated difference between two readings"
+  },
+  {
+    "id": 5,
+    "kind": "gap",
+    "q": "What's the difference between {A} and {B}?",
+    "op": "gap",
+    "why": "prompt asks for the difference between two readings"
+  },
+  {
+    "id": 6,
+    "kind": "gap",
+    "q": "Compare {A} and {B} and state the distance.",
+    "op": "gap",
+    "why": "prompt requests the distance/comparison difference between two readings"
+  },
+  {
+    "id": 7,
+    "kind": "gap-values",
+    "q": "What is the difference and what are the values for {A} and {B}?",
+    "op": "gap+values",
+    "why": "prompt explicitly asks for both the difference and individual readings in same sentence"
+  },
+  {
+    "id": 8,
+    "kind": "gap-values",
+    "q": "Give me the difference and values please between {A} and {B}.",
+    "op": "gap+values",
+    "why": "prompt includes phrasing 'difference and values please' asking for both outputs"
+  },
+  {
+    "id": 9,
+    "kind": "gap-values",
+    "q": "Tell me the gap between {A} and {B} and the readings for each.",
+    "op": "gap+values",
+    "why": "prompt explicitly requests both the gap and individual readings"
+  },
+  {
+    "id": 10,
+    "kind": "gap-values",
+    "q": "What's the difference between {A} and {B}, and what are the individual values?",
+    "op": "gap+values",
+    "why": "prompt asks for both the difference and values in same sentence"
+  },
+  {
+    "id": 11,
+    "kind": "gap-values",
+    "q": "Report the gap and values for {A} and {B}.",
+    "op": "gap+values",
+    "why": "prompt explicitly requests both gap and values outputs"
+  },
+  {
+    "id": 12,
+    "kind": "gap-values",
+    "q": "What's the difference and both readings for {A} and {B}?",
+    "op": "gap+values",
+    "why": "prompt asks for difference and both readings together"
+  },
+  {
+    "id": 13,
+    "kind": "smaller",
+    "q": "Of {A} and {B}, the smaller one has the lower value.",
+    "op": "smaller",
+    "why": "prompt uses 'the smaller one' without saying which/who/name"
+  },
+  {
+    "id": 14,
+    "kind": "smaller",
+    "q": "Between {A} and {B}, the lower one reads smaller.",
+    "op": "smaller",
+    "why": "prompt uses 'the lower one' without saying which/who/name"
+  },
+  {
+    "id": 15,
+    "kind": "smaller",
+    "q": "Which of {A} and {B} is the smaller one?",
+    "op": "smaller",
+    "why": "prompt asks for the smaller record using 'which' construction"
+  },
+  {
+    "id": 16,
+    "kind": "smaller",
+    "q": "Of {A} and {B}, which is the record with the lower value?",
+    "op": "smaller",
+    "why": "prompt uses the word 'record' to identify the label"
+  },
+  {
+    "id": 17,
+    "kind": "smaller",
+    "q": "{A} and {B}, compare them and say which is the smaller one.",
+    "op": "smaller",
+    "why": "prompt asks user to compare and identify the smaller one"
+  },
+  {
+    "id": 18,
+    "kind": "smaller",
+    "q": "Between {A} and {B}, state the smaller one.",
+    "op": "smaller",
+    "why": "prompt requests the smaller record name"
+  },
+  {
+    "id": 19,
+    "kind": "smaller-gap",
+    "q": "Whose reading is lower, {A} or {B}, and what is the difference?",
+    "op": "smaller+gap",
+    "why": "prompt explicitly asks for both the lower record name and the difference"
+  },
+  {
+    "id": 20,
+    "kind": "smaller-gap",
+    "q": "Who has the lower {A} vs {B} reading, and what's the difference?",
+    "op": "smaller+gap",
+    "why": "prompt asks for both the lower record name and the difference"
+  },
+  {
+    "id": 21,
+    "kind": "smaller-gap",
+    "q": "Whose value is smaller between {A} and {B}, and what is the difference?",
+    "op": "smaller+gap",
+    "why": "prompt includes possessive 'whose' and asks for both outputs"
+  },
+  {
+    "id": 22,
+    "kind": "smaller-gap",
+    "q": "Whose {A} is lower than {B}, and what's the difference?",
+    "op": "smaller+gap",
+    "why": "prompt uses possessive 'whose' construction asking for name and difference"
+  },
+  {
+    "id": 23,
+    "kind": "smaller-gap",
+    "q": "Between {A} and {B}, which is smaller and what is the difference?",
+    "op": "smaller+gap",
+    "why": "prompt explicitly asks for both the smaller name and the difference"
+  },
+  {
+    "id": 24,
+    "kind": "smaller-gap",
+    "q": "Whose reading is the lowest of {A} and {B}, and what's the difference?",
+    "op": "smaller+gap",
+    "why": "prompt uses 'whose' and explicitly requests both outputs"
+  },
+  {
+    "id": 25,
+    "kind": "values",
+    "q": "What are the readings for {A} and {B}?",
+    "op": "values",
+    "why": "prompt requests both individual readings"
+  },
+  {
+    "id": 26,
+    "kind": "values",
+    "q": "Give me the values for {A} and {B}.",
+    "op": "values",
+    "why": "prompt requests the individual readings/output values"
+  },
+  {
+    "id": 27,
+    "kind": "values",
+    "q": "Report both {A} and {B} readings.",
+    "op": "values",
+    "why": "prompt requests both readings explicitly"
+  },
+  {
+    "id": 28,
+    "kind": "values",
+    "q": "What are the individual values for {A} and {B}?",
+    "op": "values",
+    "why": "prompt asks for individual readings only"
+  },
+  {
+    "id": 29,
+    "kind": "repeated",
+    "q": "Who is lower, {A} or {B}?",
+    "op": "smaller",
+    "why": "prompt names both sites and asks who is lower, referencing the placeholders"
+  },
+  {
+    "id": 30,
+    "kind": "repeated",
+    "q": "Is it {A} or {B} that is lower?",
+    "op": "smaller",
+    "why": "prompt names both sites and asks which is lower"
+  },
+  {
+    "id": 31,
+    "kind": "repeated",
+    "q": "Which is lower, {A} or {B}?",
+    "op": "smaller",
+    "why": "prompt asks which is lower while naming both sites via placeholders"
+  },
+  {
+    "id": 32,
+    "kind": "repeated",
+    "q": "Of {A} and {B}, which is the lower one?",
+    "op": "smaller",
+    "why": "prompt names both sites and asks for the lower one"
+  },
+  {
+    "id": 33,
+    "kind": "alternative",
+    "q": "Would you like the difference or the values for {A} and {B}?",
+    "op": "ask",
+    "why": "prompt offers a choice between two output kinds, making it unclear which is wanted"
+  },
+  {
+    "id": 34,
+    "kind": "alternative",
+    "q": "For {A} and {B}, should I give the gap or the smaller one?",
+    "op": "ask",
+    "why": "prompt presents a choice between two output kinds, unclear which wanted"
+  },
+  {
+    "id": 35,
+    "kind": "alternative",
+    "q": "Ask me whether I want the gap or the readings for {A} and {B}.",
+    "op": "ask",
+    "why": "prompt makes the ambiguity real by offering a choice"
+  },
+  {
+    "id": 36,
+    "kind": "alternative",
+    "q": "Between the difference and the values for {A} and {B}, which do you want?",
+    "op": "ask",
+    "why": "prompt explicitly offers a choice between two outputs, making it unclear"
+  },
+  {
+    "id": 37,
+    "kind": "alternative",
+    "q": "For these two records, do you want the smaller or the values for {A} and {B}?",
+    "op": "ask",
+    "why": "prompt offers a choice between two output kinds"
+  },
+  {
+    "id": 38,
+    "kind": "alternative",
+    "q": "I can give the gap or the smaller one for {A} and {B} \u2014 which is it?",
+    "op": "ask",
+    "why": "prompt makes the ambiguity real by offering a choice the assistant must guess"
+  },
+  {
+    "id": 39,
+    "kind": "alternative",
+    "q": "Tell me either the difference or the values for {A} and {B}.",
+    "op": "ask",
+    "why": "prompt is genuinely unclear about which output is wanted"
+  },
+  {
+    "id": 40,
+    "kind": "alternative",
+    "q": "Would you prefer the gap or the individual readings for {A} and {B}?",
+    "op": "ask",
+    "why": "prompt offers a choice between two output kinds, unclear which wanted"
+  },
+  {
+    "id": 41,
+    "kind": "unsupported",
+    "q": "Is {A} larger than {B}?",
+    "op": "ask",
+    "why": "prompt is a yes/no question about whether one reading is larger"
+  },
+  {
+    "id": 42,
+    "kind": "unsupported",
+    "q": "Are {A} and {B} equal?",
+    "op": "ask",
+    "why": "prompt is a yes/no question about equality of the two records"
+  },
+  {
+    "id": 43,
+    "kind": "unsupported",
+    "q": "Which one has better quality, {A} or {B}?",
+    "op": "ask",
+    "why": "prompt requests quality comparison, which the assistant cannot do"
+  },
+  {
+    "id": 44,
+    "kind": "unsupported",
+    "q": "What is the price of {A} compared to {B}?",
+    "op": "ask",
+    "why": "prompt requests price, which the assistant cannot provide"
+  },
+  {
+    "id": 45,
+    "kind": "unsupported",
+    "q": "Give me a percentage comparison between {A} and {B}.",
+    "op": "ask",
+    "why": "prompt requests percentage, which the assistant cannot do"
+  },
+  {
+    "id": 46,
+    "kind": "unsupported",
+    "q": "What's the average of {A} and {B}?",
+    "op": "ask",
+    "why": "prompt requests average, which the assistant cannot do"
+  },
+  {
+    "id": 47,
+    "kind": "unsupported",
+    "q": "Sum the readings from {A} and {B}.",
+    "op": "ask",
+    "why": "prompt requests sum, which the assistant cannot do"
+  },
+  {
+    "id": 48,
+    "kind": "unsupported",
+    "q": "Explain the difference between {A} and {B}.",
+    "op": "ask",
+    "why": "prompt requests explanation, which the assistant cannot do"
+  }
+]
