@@ -1,0 +1,14 @@
+[
+ ["D01", "What is the gap between the two actual values for North and South?", "gap"],
+ ["D02", "State the readings for North and South and the name of the smaller site.", "smaller+values"],
+ ["D03", "Are the readings at North and South different?", "ask"],
+ ["D04", "What is the gap for North and South and what is the lowest reading?", "ask"],
+ ["D05", "Report both readings for North and South or give me their difference.", "ask"],
+ ["D06", "Is North the smaller site compared with South?", "ask"],
+ ["D07", "Give the gap between North and South and also report the measurements.", "gap+values"],
+ ["D08", "Name the smaller site, North or South, and give me the two values.", "smaller+values"],
+ ["D09", "State the smaller site for North and South or report the gap.", "ask"],
+ ["D10", "Is the gap between North and South small?", "ask"],
+ ["D11", "State the gap between North and South and give the number at South.", "ask"],
+ ["D12", "Give the current numbers at North and South plus the size of the gap.", "gap+values"]
+]
