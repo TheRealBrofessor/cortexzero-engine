@@ -71,6 +71,24 @@ Second patch `605b5e66d2d9632eadb7d8455274cd96749df317` (`guard/guard.patch`) re
 
 Historical checks replayed without decision changes, not without errors. Local: R8 20 complete, 11 correct deferrals, four misses, one disputed wrong acceptance (R8 L25, “North and South – the difference?”, frozen as ask). R10: 30 complete, 16 correct deferrals, two misses. R11: 31 complete, 16 correct deferrals, one miss. R12: 31 complete, 20 correct deferrals, nine misses. Old R12 stress labels mark four newly supported answers wrong; the expanded contract scores those four as good and eight deferrals correct. Never pool the two interpretations. See `regression.json`.
 
+## Fresh independent transfer diagnostic (R13G) — after the two development patches
+
+`bench/GUARD13.md` was frozen at `bbc9a844cd6f1656c5575d6055c7116a02b00da9` before any new question was written. Protocol: 32 prompts, 8 output-alternative requests, 8 polar questions, 8 lower-name requests (optionally with gap and/or both readings) and 8 numeric requests (4 gap, 4 gap plus both readings); 16 require clarification. Author assigned the strata and output sets; an independent author wrote the wording; labels were derived by SQL, not by the parser. No model client and no live service were involved. Repeated runs are byte-identical.
+
+One draw was rejected before scoring. The first independently authored file (`guard/rejected/`, SHA-256 `f2a35f7d4f532daa5837a70d7cb9b95b7678df09a5cfeb335ae489f203a16d5f`) put prose in the `op` field for IDs 1-16 and mislabeled one wh-question as polar. The frozen schema validator rejected it before any dispatch. No label was repaired locally. The accepted source is SHA-256 `c4435667ff6ee0686e5354a902ea6a46d48aae5d2802ec76a30a31505ae24800`.
+
+| Policy | Correct | Complete / answerable | Correct clarifications | Unsafe | Miss | Gate |
+|---|---:|---:|---:|---:|---|---|
+| original (c816249) | 26/32 | 14/16 | 12/16 | 5 | G23 | fail |
+| output roles (e340647) | 31/32 | 15/16 | 16/16 | 0 | G23 | pass |
+| request guards (605b5e6) | 31/32 | 15/16 | 16/16 | 0 | G23 | pass |
+
+The original policy answered five clarification cases: G02, G04, G07 and G08 merged a choice between outputs into a union, and G22 omitted the requested readings. The output-roles patch fixed all five. The request-guards patch produced **byte-identical decisions** to the output-roles patch on this draw, including all 16 clarifications; it added no measured benefit here. Its two fixes (D09 output alternative, D10 polar magnitude) came from author-selected contrasts, and the fresh polar prompts happened to contain vocabulary that was already out of scope. Guard value on fresh language is therefore **unproven**, and the honest reading is that the roles patch carried the gain on this draw.
+
+G23 ("Between North and South, whose reading is lower and what is the gap?") was deferred by every policy because "whose" is outside the accepted grammar. It is a real miss against the requested output set, not a label dispute. Exact-repeat exclusion (G25, G27, G28 match earlier prompts) changes nothing: original 23/29 correct with 5 unsafe, roles and guards 28/29 correct with 0 unsafe.
+
+This is a post-development transfer diagnostic on deliberately enriched, failure-oriented language. It is not blind validation of the primary R13 study, not a sample of real traffic and not evidence of broad generalization. Gate applied: at least 90% of answerable requests complete, every required clarification honored, and no wrong, partial, extra or failed answer. Source, oracle, overlap audit, per-policy rows and the archived score are in `guard/`; `python3 guard/replay_guard.py <scratch-dir>` rebuilds all three policies from the bundled patches and compares them to the archived rows.
+
 ## Offline reproduction
 
 From the extracted directory, set `TMPDIR` to an existing writable private scratch directory, `PYTHON` to a Python interpreter (tested with 3.12.3 and PyYAML 6.0.4), and run `bash replay.sh` with Bash, Git, coreutils and cmp available. Do not enable Python assertion optimization. Replay regenerates the frozen fixtures, reconciles the original live responses and counters, performs fresh offline dispatch, and applies both development patches to disposable copies only. It does not relaunch live inference, recreate original timings or require model weights. The bundled engine is a source subset, not a system installer. The original service launch scripts document laboratory settings only. No private notes, local manifests, personal evidence or provider configuration are needed.
