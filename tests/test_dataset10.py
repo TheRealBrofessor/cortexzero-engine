@@ -1,0 +1,12 @@
+import json,hashlib
+from pathlib import Path
+
+def test_frozen_dataset():
+    p=Path('bench/r10.json')
+    if not p.exists():return
+    raw=p.read_bytes()
+    assert hashlib.sha256(raw).hexdigest()==Path('bench/r10.sha256').read_text().split()[0]
+    items=json.loads(raw)
+    assert len(items)==48
+    from collections import Counter
+    assert Counter(x['op'] for x in items)==dict(gap=16,smaller=16,ask=16)
