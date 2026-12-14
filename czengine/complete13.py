@@ -82,9 +82,12 @@ def decompose(q):
     # R15A: a coordinated plural output noun is itself a request for both readings.
     # "difference and values please." carries no verb, so the paired-request rule
     # missed it and the engine returned only the gap. A partial answer is unsafe.
+    # A plural bound to a single site ("the readings at North") is an operand,
+    # not an output request, so it must not satisfy the coordination rule.
+    SITE_BOUND=r'(?!\s+(?:at|for|of|from)\s+(?:north|south)\b)'
     coordinated=re.compile(r'\b(?:and|plus|also|along with|alongside|together with) '
                            r'(?:the )?(?:both |two |individual |respective |recorded |original |raw )?'
-                           +PLURAL+r'\b')
+                           +PLURAL+SITE_BOUND+r'\b')
     if not values and (gap or lower) and coordinated.search(primary):
         values=True
     # R15A: never answer a compound request partially. If a plural output noun is
@@ -92,7 +95,7 @@ def decompose(q):
     # abstain rather than returning a single field.
     if not values and (gap or lower) and re.search(
             r'\b(?:and|plus|also|with) (?:the )?(?:both |two |individual |respective )?'
-            +PLURAL+r'\b',primary):
+            +PLURAL+SITE_BOUND+r'\b',primary):
         return reject
     # Only an entity choice can use "or"; output alternatives are not a union.
     if 'or' in bag and not (lower and tokens.count('or') == 1 and
