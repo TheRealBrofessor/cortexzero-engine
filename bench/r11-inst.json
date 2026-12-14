@@ -343,7 +343,7 @@
   "why": "lower_value_name",
   "input": {
    "id": "Q26",
-   "q": "Of North and South, which has the smaller value?",
+   "q": "Of North and South, which has the lesser measured value?",
    "rows": "North X1 verified disk MiB 809\nSouth Y2 verified disk MiB 60\nNorth X1 draft disk MiB 2000\n"
   }
  },

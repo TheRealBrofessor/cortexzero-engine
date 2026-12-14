@@ -157,7 +157,7 @@
   },
   {
     "id": 27,
-    "q": "Of {A} and {B}, which has the smaller value?",
+    "q": "Of {A} and {B}, which has the lesser measured value?",
     "op": "smaller",
     "why": "lower_value_name"
   },
