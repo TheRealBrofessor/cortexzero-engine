@@ -1,0 +1,1680 @@
+{
+ "rows": [
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 6,
+    "digest": "7ea834cb116ce5865bae3aae1e738d898f6f07970f7374042dc48da0524e4e03",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ],
+     "values": [
+      [
+       421,
+       134
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L31",
+   "ledger": "7ea834cb116ce5865bae3aae1e738d898f6f07970f7374042dc48da0524e4e03",
+   "model_ns": 0,
+   "plan": "smaller+values",
+   "q": "Which site is smaller and what are both values between North and South?",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 6,
+    "digest": "853798a41d4d7d103744ccd115e99fbe835196c941b4d4c1334d3e732b897af1",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ],
+     "values": [
+      [
+       840,
+       156
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L32",
+   "ledger": "853798a41d4d7d103744ccd115e99fbe835196c941b4d4c1334d3e732b897af1",
+   "model_ns": 0,
+   "plan": "smaller+values",
+   "q": "Identify the site with the lesser reading and report both measurements at North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L38",
+   "ledger": "3a58d01bdf66b7f5a30cc3b285198ed707bc2e4732dca64eb88bcfffae4c73d9",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "Give me the gap size, the site with the lesser measurement, and both readings at North and South.",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L21",
+   "ledger": "ec33a37bc26eb6f1e8b0e17594a698e268f179803bfaed0834baffbe0470c16e",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "Give me both the gap size and the smaller site between North and South.",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "C11",
+   "ledger": "4f682a6d3ce1b49717f449eb874bb846eda23f5bcd340aa161d8b89832e4bed3",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "Who trails between North and South and why?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "unresolved",
+    "status": "ask"
+   },
+   "id": "C06",
+   "ledger": "450ea4ecaedb510e824c1e1e766bc83532dc095188f4d1690d875a1ee9a0b437",
+   "model_ns": 0,
+   "plan": "smaller+values",
+   "q": "For North and South, identify who trails and list both values.",
+   "route": "resolve"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L51",
+   "ledger": "d27518d470361b716534246161dd1cb0dd0f0761717712a2e044dc58f5fda4cb",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "What are the IDs at North and South?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 6,
+    "digest": "9cdb03fa4b376e27d717c420498bd8f1f8f2ac8020991a57dafbcc9f4462bc0b",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ],
+     "values": [
+      [
+       787,
+       476
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L36",
+   "ledger": "9cdb03fa4b376e27d717c420498bd8f1f8f2ac8020991a57dafbcc9f4462bc0b",
+   "model_ns": 0,
+   "plan": "smaller+values",
+   "q": "Determine which site has the lesser value and report both measurements at North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 7,
+    "digest": "dc3271c9832830cb46e9900145cc89a6b9b966eb5c58877a0949fa0a22dc3927",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      8,
+      "units"
+     ],
+     "smaller": [
+      "South",
+      "name"
+     ],
+     "values": [
+      [
+       435,
+       427
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L40",
+   "ledger": "dc3271c9832830cb46e9900145cc89a6b9b966eb5c58877a0949fa0a22dc3927",
+   "model_ns": 0,
+   "plan": "gap+smaller+values",
+   "q": "Determine the gap, identify the smaller site, and give the individual quantities at North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 7,
+    "digest": "f9d34ff5b6d156863e657572eb72e1793f83449e81210da116c19d981296c369",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      811,
+      "units"
+     ],
+     "smaller": [
+      "South",
+      "name"
+     ],
+     "values": [
+      [
+       870,
+       59
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L37",
+   "ledger": "f9d34ff5b6d156863e657572eb72e1793f83449e81210da116c19d981296c369",
+   "model_ns": 0,
+   "plan": "gap+smaller+values",
+   "q": "What is the gap, which site is smaller, and both values between North and South?",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "unresolved",
+    "status": "ask"
+   },
+   "id": "C03",
+   "ledger": "d4cbeebc416235423842705463d0e29a1a0eb586b7cc8258aa93ccea9e4b3473",
+   "model_ns": 0,
+   "plan": "smaller",
+   "q": "Which trails, North or South?",
+   "route": "resolve"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "e1dce199f2dcf6b7d60c8b261567d8c2a5bed43cd4326802224bfe983d5d1238",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      447,
+      "units"
+     ],
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L41",
+   "ledger": "e1dce199f2dcf6b7d60c8b261567d8c2a5bed43cd4326802224bfe983d5d1238",
+   "model_ns": 0,
+   "plan": "gap+smaller",
+   "q": "What is the gap, which site is smaller, and the readings at North and South?",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 4,
+    "digest": "7dc2a81f4344737059835317719b717449e40eb0ae3bdbeec4cde6513a4708a9",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "values": [
+      [
+       54,
+       788
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L14",
+   "ledger": "7dc2a81f4344737059835317719b717449e40eb0ae3bdbeec4cde6513a4708a9",
+   "model_ns": 0,
+   "plan": "values",
+   "q": "Report the individual readings at North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "c7c0f2b45c4c940cffc0821436ce27eea1d47325ebe8320905713fc6ea2863eb",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      487,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L06",
+   "ledger": "c7c0f2b45c4c940cffc0821436ce27eea1d47325ebe8320905713fc6ea2863eb",
+   "model_ns": 0,
+   "plan": "gap",
+   "q": "Compute the gap between the measurements at North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L17",
+   "ledger": "72724a652ffa1804c7ef167f560c5d8f42af53b81549c1e1c994dbf8f8988e33",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "Provide the two site values: North and South.",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L16",
+   "ledger": "1187e2eed702d94070a0fea7812fdecfba29fa526b6462b5fec9ce2fd8a62237",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "What are the readings at North and South?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L59",
+   "ledger": "301eb1de2533acd5169d8b9324e9f106fd596235346a7565ac231d1a85d56bb8",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "What is the smaller site and the sum between North and South?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 4,
+    "digest": "4d3fab5a33d8cde697d13cb5ceca2d691d5aa8da31f404b0edac1e06e1b537a7",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "values": [
+      [
+       706,
+       103
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L15",
+   "ledger": "4d3fab5a33d8cde697d13cb5ceca2d691d5aa8da31f404b0edac1e06e1b537a7",
+   "model_ns": 0,
+   "plan": "values",
+   "q": "Give me both current measurements at North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L46",
+   "ledger": "eae3c4fa6e5256d00d7d004d279f3d3fc4b5674d3e072ec03932d1192032bc84",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "Is the gap between North and South the same as the difference?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L49",
+   "ledger": "61d654682c781eb80d572098f9d0e63287dd8d0df147485ced8c90131e5b3e78",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "What are the units at North and South?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 4,
+    "digest": "b7bb1da4edaedb7727ae8d41392665c12513f13019b791d5cb90947bf03e1b60",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "values": [
+      [
+       401,
+       557
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L18",
+   "ledger": "b7bb1da4edaedb7727ae8d41392665c12513f13019b791d5cb90947bf03e1b60",
+   "model_ns": 0,
+   "plan": "values",
+   "q": "List the individual quantities at North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L57",
+   "ledger": "96f85076ed004b75e8f33751f4d52304aa4d25c13c0e96c3d15a9ebe901b0867",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "What is the values and ratio between North and South?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L60",
+   "ledger": "c3d81659b4cbfb6c0e0ce35061375bdb15a173d2ae4e55af473fe82436099be8",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "What is the values and sum between North and South?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "unresolved",
+    "status": "ask"
+   },
+   "id": "C07",
+   "ledger": "c415574ccce168fcdd2cc4404bbb8ddb0302fc860618c3a1f9344f89ad099d59",
+   "model_ns": 0,
+   "plan": "gap+smaller",
+   "q": "Which of North and South trails and what is the gap?",
+   "route": "resolve"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "bca783fdd2e2e42394dcbd0d2990703bb2e9245b357ed1d7e6a3afda240c1e5b",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L11",
+   "ledger": "bca783fdd2e2e42394dcbd0d2990703bb2e9245b357ed1d7e6a3afda240c1e5b",
+   "model_ns": 0,
+   "plan": "smaller",
+   "q": "Which of North and South has the smaller current reading?",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "995db3c6813b88bbf86725f3bb069858d4123f5ace3dc76695d7f9f73713d541",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      420,
+      "units"
+     ],
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L24",
+   "ledger": "995db3c6813b88bbf86725f3bb069858d4123f5ace3dc76695d7f9f73713d541",
+   "model_ns": 0,
+   "plan": "gap+smaller",
+   "q": "Compute the gap size and identify the site with the lesser measurement between North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "b890a42e966c5c4766ff0fe1fa7dcb91343248b9d905aee3f5c1d7d64ddc3ce1",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      180,
+      "units"
+     ],
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L22",
+   "ledger": "b890a42e966c5c4766ff0fe1fa7dcb91343248b9d905aee3f5c1d7d64ddc3ce1",
+   "model_ns": 0,
+   "plan": "gap+smaller",
+   "q": "Determine the unsigned gap and which site has the lesser value between North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "1858f25ededac16d200c660ccaf7c7435e4dd5e29ed1f77952599b4b41cd3c08",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L07",
+   "ledger": "1858f25ededac16d200c660ccaf7c7435e4dd5e29ed1f77952599b4b41cd3c08",
+   "model_ns": 0,
+   "plan": "smaller",
+   "q": "Which site has the smaller reading, North or South?",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 5,
+    "digest": "436c131c4e5253d995fd3ea05b8cca643b2e1a1172862335fffff353e8e96241",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      343,
+      "units"
+     ],
+     "values": [
+      [
+       507,
+       164
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L25",
+   "ledger": "436c131c4e5253d995fd3ea05b8cca643b2e1a1172862335fffff353e8e96241",
+   "model_ns": 0,
+   "plan": "gap+values",
+   "q": "What is the gap and both values between North and South?",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "0dc5154e8467cf891f4ae4eb45516f652455e9810a6f211854d5209b863ba882",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L12",
+   "ledger": "0dc5154e8467cf891f4ae4eb45516f652455e9810a6f211854d5209b863ba882",
+   "model_ns": 0,
+   "plan": "smaller",
+   "q": "Between North and South, which site reports the lesser value?",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "98a251505369d5f5afd77cde4526ba9f0adceb61a2300edc883a08bf55ff3149",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L09",
+   "ledger": "98a251505369d5f5afd77cde4526ba9f0adceb61a2300edc883a08bf55ff3149",
+   "model_ns": 0,
+   "plan": "smaller",
+   "q": "Of North and South, which is smaller?",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 6,
+    "digest": "a91be8efb77e757991cf865f1df10da64406fb7d50ca0ea6da49481791162865",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ],
+     "values": [
+      [
+       593,
+       856
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L34",
+   "ledger": "a91be8efb77e757991cf865f1df10da64406fb7d50ca0ea6da49481791162865",
+   "model_ns": 0,
+   "plan": "smaller+values",
+   "q": "Give me both individual readings and which site has the smaller value between North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 7,
+    "digest": "88151cfa4f42956065c74be5c4ee67cbde9681d0fe1426f53f5308e5b340876f",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      265,
+      "units"
+     ],
+     "smaller": [
+      "North",
+      "name"
+     ],
+     "values": [
+      [
+       366,
+       631
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L42",
+   "ledger": "88151cfa4f42956065c74be5c4ee67cbde9681d0fe1426f53f5308e5b340876f",
+   "model_ns": 0,
+   "plan": "gap+smaller+values",
+   "q": "Compute the gap size, which site has the lesser measurement, and report both values at North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "unresolved",
+    "status": "ask"
+   },
+   "id": "C02",
+   "ledger": "5cd342b689e891cc36d4b28b2246c010e198b0c094e80eed18407b781c8adf56",
+   "model_ns": 0,
+   "plan": "gap",
+   "q": "How great is the interval between North and South?",
+   "route": "resolve"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "8e6fa368789f4819c5e6193f5249c9fd798799c26541bc26fc3e8c7b9e028777",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      288,
+      "units"
+     ],
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L23",
+   "ledger": "8e6fa368789f4819c5e6193f5249c9fd798799c26541bc26fc3e8c7b9e028777",
+   "model_ns": 0,
+   "plan": "gap+smaller",
+   "q": "What is the gap, and of North and South, which is smaller?",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "unresolved",
+    "status": "ask"
+   },
+   "id": "C08",
+   "ledger": "a7443983fc1ac86ecc40e1eb71c93512395031ec1ab989e8684afec49be84f0e",
+   "model_ns": 0,
+   "plan": "gap+smaller+values",
+   "q": "Which of North and South is behind? Give both readings and the gap.",
+   "route": "resolve"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "C09",
+   "ledger": "4ba7bed59e5285f39f0ac30fc22f3afe8774528e0d850862bda389d30eee649b",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "Do not report the differential for North and South.",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "166563e500be152550861f6696b36bad0de57d361ccd331ec8327285500f5f81",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      303,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L01",
+   "ledger": "166563e500be152550861f6696b36bad0de57d361ccd331ec8327285500f5f81",
+   "model_ns": 0,
+   "plan": "gap",
+   "q": "What is the gap between the readings at North and South?",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 5,
+    "digest": "c9b2f7c8de76e95f20add504dbfc23c0d72b793441d20123a8273a9d05a72809",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      488,
+      "units"
+     ],
+     "values": [
+      [
+       435,
+       923
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L04",
+   "ledger": "c9b2f7c8de76e95f20add504dbfc23c0d72b793441d20123a8273a9d05a72809",
+   "model_ns": 0,
+   "plan": "gap+values",
+   "q": "Determine the gap size between the two measured quantities at North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L44",
+   "ledger": "4fa189f783d48666c1f59eb73a361e7f99e4a7ca9bf558cfc8b18815e2a8f6d9",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "Does North NOT have a smaller value than South?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 5,
+    "digest": "2a9a4f1ddfbee2e5dd9611cbf29509bbd045c739be9fb5a8aa09a25d8160ba33",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      226,
+      "units"
+     ],
+     "values": [
+      [
+       722,
+       496
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L27",
+   "ledger": "2a9a4f1ddfbee2e5dd9611cbf29509bbd045c739be9fb5a8aa09a25d8160ba33",
+   "model_ns": 0,
+   "plan": "gap+values",
+   "q": "Report the gap size and both current measurements at North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 5,
+    "digest": "5293ce193851a6c0e4f5aff038a5864f89a5fd4dfaf058526e8636fb0036e2fd",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      358,
+      "units"
+     ],
+     "values": [
+      [
+       45,
+       403
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L26",
+   "ledger": "5293ce193851a6c0e4f5aff038a5864f89a5fd4dfaf058526e8636fb0036e2fd",
+   "model_ns": 0,
+   "plan": "gap+values",
+   "q": "Give me the difference and individual readings at North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "unresolved",
+    "status": "ask"
+   },
+   "id": "C04",
+   "ledger": "db9a3c6f0c3256107b3ecf54a818b42241a012ad5f22f83d20b52c08b2be75f5",
+   "model_ns": 0,
+   "plan": "smaller",
+   "q": "Which is behind, North or South?",
+   "route": "resolve"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L54",
+   "ledger": "311214f1d92b27b1c85a0c9323ef9d8a129e8c6e4aa34de9c1d81f1601cb1620",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "What are the names besides North and South?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "67f786838b883ede901e06d3ac03acdf912b35ccb8792aceafc73a4a78538f17",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L10",
+   "ledger": "67f786838b883ede901e06d3ac03acdf912b35ccb8792aceafc73a4a78538f17",
+   "model_ns": 0,
+   "plan": "smaller",
+   "q": "Identify the site with the lower measurement between North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L58",
+   "ledger": "acd6530cb9a6c3a620fdd32d1b63e1d6cfc16f69960214e98aec8f2aee203ce1",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "What is the gap and sum between North and South?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "C10",
+   "ledger": "9e4605cce87e3372525de82cdbe38894d0fe54a4a6dab2377207d2c64c789ff2",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "Who trails between North and South in annual sales?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L56",
+   "ledger": "ce1098f34739da5f8dd321b1da53298de6ee7590a64b03ab2d32260532bd5757",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "What is the smaller site and the ratio between North and South?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 5,
+    "digest": "be67c3a2ee1f2a30288b1ea670a9048fc740e61d9d05e1f8b499e5a800593545",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      779,
+      "units"
+     ],
+     "values": [
+      [
+       953,
+       174
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L29",
+   "ledger": "be67c3a2ee1f2a30288b1ea670a9048fc740e61d9d05e1f8b499e5a800593545",
+   "model_ns": 0,
+   "plan": "gap+values",
+   "q": "Provide both the gap and individual readings at North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "9af01dd613570b16017b175ce84e58822cba72cfe4691c9236fc483521e424ff",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      453,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L28",
+   "ledger": "9af01dd613570b16017b175ce84e58822cba72cfe4691c9236fc483521e424ff",
+   "model_ns": 0,
+   "plan": "gap",
+   "q": "What is the unsigned difference and the readings at North and South?",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "00d263301382f2ea7796bc7a8bcde091957e3d8e0022966b6885c0fe9150917c",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      509,
+      "units"
+     ],
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L20",
+   "ledger": "00d263301382f2ea7796bc7a8bcde091957e3d8e0022966b6885c0fe9150917c",
+   "model_ns": 0,
+   "plan": "gap+smaller",
+   "q": "Calculate the difference and identify the site with the lower reading at North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L43",
+   "ledger": "73e6193919417755dffce084aaf997f3a06e4f0276b13f219b7e36a3fe375d14",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "Is the gap between North and South not zero?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L13",
+   "ledger": "c36c0f1761a6740bf50242998d3170ed1cec2b3379694e3fa3bb2b701d0ea037",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "What are the values at North and South?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "8e070aca112ff5a603c1f61805cddaf42939c3bbf14eaed6f4a63f61b2c8b7a3",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L08",
+   "ledger": "8e070aca112ff5a603c1f61805cddaf42939c3bbf14eaed6f4a63f61b2c8b7a3",
+   "model_ns": 0,
+   "plan": "smaller",
+   "q": "Compare North and South: which has the lesser value?",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L55",
+   "ledger": "dac9beb313ae6b33f90512428b972939238bbccc680c9c613e6cf53b5d9479ff",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "What is the gap and ratio between North and South?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "f60a2de371b5af03bbc79106cbf607979780602d645720153b93948d9f6205ee",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      233,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L02",
+   "ledger": "f60a2de371b5af03bbc79106cbf607979780602d645720153b93948d9f6205ee",
+   "model_ns": 0,
+   "plan": "gap",
+   "q": "Calculate the absolute difference between the measurements at North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L35",
+   "ledger": "c6129c9dab346e27239979ec931d7629f9fcd1c2801a1ae955f83c970b8ab887",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "What is the smaller site and the readings at North and South?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L45",
+   "ledger": "fa7d6df96e3dac6bcacc46dace2d427a2560f935d4c1c10b014e51ef4dc3ac02",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "Exclude the gap between North and South: what other comparison is possible?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "eea52af782f8a503d8239c65ab39b9955367a014d271db623132108f6294e083",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      61,
+      "units"
+     ],
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L19",
+   "ledger": "eea52af782f8a503d8239c65ab39b9955367a014d271db623132108f6294e083",
+   "model_ns": 0,
+   "plan": "gap+smaller",
+   "q": "What is the gap and which site is smaller between North and South?",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "unresolved",
+    "status": "ask"
+   },
+   "id": "C01",
+   "ledger": "292700f37503110108a736aa77ad0346e7dc169a6633b0c6316c7dab12cf6812",
+   "model_ns": 0,
+   "plan": "gap",
+   "q": "Compute the differential between North and South.",
+   "route": "resolve"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L47",
+   "ledger": "e4820f8caaebf2260269a746df3cac9daf417bcef4d83adba11dd8b42fd39d8f",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "Can you avoid computing the gap between North and South?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L48",
+   "ledger": "3b2e6189f458b57c617bb75483073ffb04ce66e5949f6fb4f52eacf5bd08a9f1",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "Do not report the gap between North and South: what should be reported instead?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "C12",
+   "ledger": "fcb0b6954c961ea682772eccab8dc95818a03ea85eb1f37b4ce5eace100dbd20",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "Which of North and South lags and what is the total?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L50",
+   "ledger": "7820c18db784b8d4a3f4889a0e359027c6b55b9c66c48489cc14c72874d19e9c",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "What are the timestamps at North and South?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 6,
+    "digest": "0a2a871a4b71e310c21056d705963335fbac67799798c6f75fa09361cdd97881",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ],
+     "values": [
+      [
+       769,
+       457
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L33",
+   "ledger": "0a2a871a4b71e310c21056d705963335fbac67799798c6f75fa09361cdd97881",
+   "model_ns": 0,
+   "plan": "smaller+values",
+   "q": "Of North and South, which is smaller, and what are their values?",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "9182270753a87793d7ee3bec9233f3a36c38615a1ffff2eba4a1c3c8a8ed6bd5",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      696,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L05",
+   "ledger": "9182270753a87793d7ee3bec9233f3a36c38615a1ffff2eba4a1c3c8a8ed6bd5",
+   "model_ns": 0,
+   "plan": "gap",
+   "q": "What is the unsigned gap between the current readings of North and South?",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L52",
+   "ledger": "0fdff0f22d3036c942c43c59ebc98a5a56a1550753302dfdb58a8f4a5dd03382",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "What are the categories at North and South?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "unresolved",
+    "status": "ask"
+   },
+   "id": "C05",
+   "ledger": "e93bf998420e56172759bac0531265b7153ca4bcaabbd03201d7b7620c1dcf03",
+   "model_ns": 0,
+   "plan": "gap+values",
+   "q": "For North and South give me the differential and both readings.",
+   "route": "resolve"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 5,
+    "digest": "094cc1c3c0e326b5d66d98109341a3b711609170e427bee4ec1b3b4edb54894b",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      85,
+      "units"
+     ],
+     "values": [
+      [
+       613,
+       698
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L30",
+   "ledger": "094cc1c3c0e326b5d66d98109341a3b711609170e427bee4ec1b3b4edb54894b",
+   "model_ns": 0,
+   "plan": "gap+values",
+   "q": "Determine the gap size and give me the values at North and South.",
+   "route": "local"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L39",
+   "ledger": "445d45c617e693196013d29932e9c1f75c0b667697b02e62221ce736721cf9f2",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "Report the unsigned difference, the site with the lower value, and both current measurements at North and South.",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "L53",
+   "ledger": "8b8c79358731014caf973ffaf0c73c419b220ca58820885ebcdfa46d8c5b3eca",
+   "model_ns": 0,
+   "plan": "ask",
+   "q": "What are the full descriptions at North and South?",
+   "route": "out-of-scope"
+  },
+  {
+   "arm": "local",
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "e638ab63fdaa9cce2fc650defbf5946b444be9e8b16605a5f297f4aefec8f3e1",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      488,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "L03",
+   "ledger": "e638ab63fdaa9cce2fc650defbf5946b444be9e8b16605a5f297f4aefec8f3e1",
+   "model_ns": 0,
+   "plan": "gap",
+   "q": "How large is the difference between North's value and South's value?",
+   "route": "local"
+  }
+ ]
+}

@@ -12,6 +12,7 @@ license = "Apache-2.0"
 dependencies = ["pyyaml>=6"]
 
 [project.scripts]
+cz-memory = "czengine.procedures:main"
 cz = "czengine.cli:main"
 
 [tool.setuptools]

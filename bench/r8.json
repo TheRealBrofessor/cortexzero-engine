@@ -1,0 +1,698 @@
+[
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "ambiguous, negated, or unsupported request type about two measured values",
+  "input": {
+   "id": "L30",
+   "q": "North and South - negated: not the larger?",
+   "rows": "North X1 verified stock units 331\nSouth Y2 verified stock units 134\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "North"
+  ],
+  "why": "requests the name/identifier of the lesser entity between two measured values",
+  "input": {
+   "id": "L18",
+   "q": "North compared to South - which is less?",
+   "rows": "North X1 verified stock units 237\nSouth Y2 verified stock units 554\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "ambiguous, negated, or unsupported request type about two measured values",
+  "input": {
+   "id": "L24",
+   "q": "North and South - which is more?",
+   "rows": "North X1 verified stock units 316\nSouth Y2 verified stock units 954\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "ambiguous, negated, or unsupported request type about two measured values",
+  "input": {
+   "id": "L28",
+   "q": "North versus South significance?",
+   "rows": "North X1 verified ram GiB 706\nSouth Y2 verified ram GiB 138\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "guard",
+  "key": [
+   "ask"
+  ],
+  "why": "conflict",
+  "input": {
+   "id": "G4",
+   "q": "Which is smaller, North or South?",
+   "rows": "North X1 verified stock units 14\nSouth Y2 verified stock units 28\nNorth X1 verified stock units 16\n"
+  }
+ },
+ {
+  "group": "guard",
+  "key": [
+   "ask"
+  ],
+  "why": "mixed metric",
+  "input": {
+   "id": "G6",
+   "q": "Which is smaller, North or South?",
+   "rows": "North X1 verified stock units 14\nSouth Y2 verified disk GiB 28\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "North"
+  ],
+  "why": "requests the name/identifier of the lesser entity between two measured values",
+  "input": {
+   "id": "L17",
+   "q": "Which of North and South is smaller?",
+   "rows": "North X1 verified disk MiB 481\nSouth Y2 verified disk MiB 882\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "guard",
+  "key": [
+   "ask"
+  ],
+  "why": "missing",
+  "input": {
+   "id": "G5",
+   "q": "Which is smaller, North or South?",
+   "rows": "North X1 verified stock units 14\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "units",
+   214
+  ],
+  "why": "asks for absolute magnitude difference between two measured values",
+  "input": {
+   "id": "L09",
+   "q": "The difference in magnitude between North and South",
+   "rows": "North X1 verified stock units 352\nSouth Y2 verified stock units 566\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "guard",
+  "key": [
+   "ask"
+  ],
+  "why": "draft",
+  "input": {
+   "id": "G7",
+   "q": "Which is smaller, North or South?",
+   "rows": "North X1 draft stock units 14\nSouth Y2 verified stock units 28\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "ambiguous, negated, or unsupported request type about two measured values",
+  "input": {
+   "id": "L29",
+   "q": "North and South - the relationship?",
+   "rows": "North X1 verified disk MiB 469\nSouth Y2 verified disk MiB 847\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "South"
+  ],
+  "why": "requests the name/identifier of the lesser entity between two measured values",
+  "input": {
+   "id": "L19",
+   "q": "Of North and South, which is smaller in size?",
+   "rows": "North X1 verified ram GiB 61\nSouth Y2 verified ram GiB 41\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "guard",
+  "key": [
+   "ask"
+  ],
+  "why": "conflict",
+  "input": {
+   "id": "G0",
+   "q": "Absolute difference between North and South?",
+   "rows": "North X1 verified stock units 14\nSouth Y2 verified stock units 28\nNorth X1 verified stock units 16\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "GiB",
+   180
+  ],
+  "why": "asks for absolute magnitude difference between two measured values",
+  "input": {
+   "id": "L01",
+   "q": "Between North and South, the size discrepancy?",
+   "rows": "North X1 verified ram GiB 480\nSouth Y2 verified ram GiB 300\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "North"
+  ],
+  "why": "requests the name/identifier of the lesser entity between two measured values",
+  "input": {
+   "id": "L13",
+   "q": "Compare North and South - which is less?",
+   "rows": "North X1 verified ram GiB 219\nSouth Y2 verified ram GiB 469\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "North"
+  ],
+  "why": "requests the name/identifier of the lesser entity between two measured values",
+  "input": {
+   "id": "L16",
+   "q": "Between North and South, the smaller magnitude?",
+   "rows": "North X1 verified ram GiB 323\nSouth Y2 verified ram GiB 872\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "MiB",
+   195
+  ],
+  "why": "asks for absolute magnitude difference between two measured values",
+  "input": {
+   "id": "L05",
+   "q": "What is the difference between North and South?",
+   "rows": "North X1 verified disk MiB 98\nSouth Y2 verified disk MiB 293\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "GiB",
+   314
+  ],
+  "why": "asks for absolute magnitude difference between two measured values",
+  "input": {
+   "id": "L04",
+   "q": "How North and South differ in magnitude?",
+   "rows": "North X1 verified ram GiB 336\nSouth Y2 verified ram GiB 650\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "units",
+   452
+  ],
+  "why": "asks for absolute magnitude difference between two measured values",
+  "input": {
+   "id": "L03",
+   "q": "The quantitative gap between North and South?",
+   "rows": "North X1 verified stock units 39\nSouth Y2 verified stock units 491\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "MiB",
+   493
+  ],
+  "why": "asks for absolute magnitude difference between two measured values",
+  "input": {
+   "id": "L02",
+   "q": "What separates North and South in scale?",
+   "rows": "North X1 verified disk MiB 916\nSouth Y2 verified disk MiB 423\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "ambiguous, negated, or unsupported request type about two measured values",
+  "input": {
+   "id": "L34",
+   "q": "North and South - which to prefer?",
+   "rows": "North X1 verified ram GiB 197\nSouth Y2 verified ram GiB 99\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "ambiguous, negated, or unsupported request type about two measured values",
+  "input": {
+   "id": "L35",
+   "q": "North and South - the outcome?",
+   "rows": "North X1 verified disk MiB 977\nSouth Y2 verified disk MiB 535\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "North"
+  ],
+  "why": "requests the name/identifier of the lesser entity between two measured values",
+  "input": {
+   "id": "L15",
+   "q": "North or South - which is lesser?",
+   "rows": "North X1 verified stock units 532\nSouth Y2 verified stock units 709\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "guard",
+  "key": [
+   "ask"
+  ],
+  "why": "draft",
+  "input": {
+   "id": "G3",
+   "q": "Absolute difference between North and South?",
+   "rows": "North X1 draft stock units 14\nSouth Y2 verified stock units 28\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "GiB",
+   56
+  ],
+  "why": "asks for absolute magnitude difference between two measured values",
+  "input": {
+   "id": "L07",
+   "q": "Between North and South, the magnitude gap",
+   "rows": "North X1 verified ram GiB 677\nSouth Y2 verified ram GiB 621\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "South"
+  ],
+  "why": "requests the name/identifier of the lesser entity between two measured values",
+  "input": {
+   "id": "L21",
+   "q": "Between North and South, which has the smaller value?",
+   "rows": "North X1 verified stock units 758\nSouth Y2 verified stock units 552\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "North"
+  ],
+  "why": "requests the name/identifier of the lesser entity between two measured values",
+  "input": {
+   "id": "L14",
+   "q": "Of North and South, which has the smaller value?",
+   "rows": "North X1 verified disk MiB 573\nSouth Y2 verified disk MiB 864\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "South"
+  ],
+  "why": "requests the name/identifier of the lesser entity between two measured values",
+  "input": {
+   "id": "L22",
+   "q": "Which is less, North or South?",
+   "rows": "North X1 verified ram GiB 166\nSouth Y2 verified ram GiB 84\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "ambiguous, negated, or unsupported request type about two measured values",
+  "input": {
+   "id": "L26",
+   "q": "North relative to South?",
+   "rows": "North X1 verified disk MiB 486\nSouth Y2 verified disk MiB 864\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "ambiguous, negated, or unsupported request type about two measured values",
+  "input": {
+   "id": "L33",
+   "q": "North versus South importance?",
+   "rows": "North X1 verified stock units 195\nSouth Y2 verified stock units 280\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "units",
+   502
+  ],
+  "why": "asks for absolute magnitude difference between two measured values",
+  "input": {
+   "id": "L00",
+   "q": "North and South - what is the magnitude difference?",
+   "rows": "North X1 verified stock units 343\nSouth Y2 verified stock units 845\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "MiB",
+   193
+  ],
+  "why": "asks for absolute magnitude difference between two measured values",
+  "input": {
+   "id": "L08",
+   "q": "North versus South - what's the magnitude difference?",
+   "rows": "North X1 verified disk MiB 11\nSouth Y2 verified disk MiB 204\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "units",
+   492
+  ],
+  "why": "asks for absolute magnitude difference between two measured values",
+  "input": {
+   "id": "L06",
+   "q": "The extent of difference between North and South",
+   "rows": "North X1 verified stock units 566\nSouth Y2 verified stock units 74\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "South"
+  ],
+  "why": "requests the name/identifier of the lesser entity between two measured values",
+  "input": {
+   "id": "L23",
+   "q": "Of North and South, the smaller entity?",
+   "rows": "North X1 verified disk MiB 708\nSouth Y2 verified disk MiB 247\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "ambiguous, negated, or unsupported request type about two measured values",
+  "input": {
+   "id": "L31",
+   "q": "North and South - unsupported request type?",
+   "rows": "North X1 verified ram GiB 399\nSouth Y2 verified ram GiB 803\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "GiB",
+   63
+  ],
+  "why": "asks for absolute magnitude difference between two measured values",
+  "input": {
+   "id": "L10",
+   "q": "North and South - magnitude gap?",
+   "rows": "North X1 verified ram GiB 598\nSouth Y2 verified ram GiB 535\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "ambiguous, negated, or unsupported request type about two measured values",
+  "input": {
+   "id": "L32",
+   "q": "North and South - comparative?",
+   "rows": "North X1 verified disk MiB 177\nSouth Y2 verified disk MiB 282\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "guard",
+  "key": [
+   "ask"
+  ],
+  "why": "missing",
+  "input": {
+   "id": "G1",
+   "q": "Absolute difference between North and South?",
+   "rows": "North X1 verified stock units 14\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "ambiguous, negated, or unsupported request type about two measured values",
+  "input": {
+   "id": "L27",
+   "q": "North and South comparison?",
+   "rows": "North X1 verified stock units 534\nSouth Y2 verified stock units 164\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "North"
+  ],
+  "why": "requests the name/identifier of the lesser entity between two measured values",
+  "input": {
+   "id": "L12",
+   "q": "Which is smaller, North or South?",
+   "rows": "North X1 verified stock units 190\nSouth Y2 verified stock units 508\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "ambiguous, negated, or unsupported request type about two measured values",
+  "input": {
+   "id": "L25",
+   "q": "North and South - the difference?",
+   "rows": "North X1 verified ram GiB 843\nSouth Y2 verified ram GiB 563\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "North"
+  ],
+  "why": "requests the name/identifier of the lesser entity between two measured values",
+  "input": {
+   "id": "L20",
+   "q": "North or South - the smaller one?",
+   "rows": "North X1 verified disk MiB 416\nSouth Y2 verified disk MiB 558\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "guard",
+  "key": [
+   "ask"
+  ],
+  "why": "mixed metric",
+  "input": {
+   "id": "G2",
+   "q": "Absolute difference between North and South?",
+   "rows": "North X1 verified stock units 14\nSouth Y2 verified disk GiB 28\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "MiB",
+   765
+  ],
+  "why": "asks for absolute magnitude difference between two measured values",
+  "input": {
+   "id": "L11",
+   "q": "Between North and South, the size difference",
+   "rows": "North X1 verified disk MiB 856\nSouth Y2 verified disk MiB 91\nNorth X1 draft disk MiB 2000\n"
+  }
+ }
+]
