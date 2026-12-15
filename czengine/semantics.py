@@ -33,11 +33,22 @@ from dataclasses import dataclass, field
 import re
 
 # ---------------------------------------------------------------- refusal sets
-NEGATION = set('not no never without exclude avoiding omit except nor neither cannot cant dont don’t'.split())
+NEGATION = set('not no never without exclude excluding avoid avoiding omit omitting except nor neither cannot cant dont don’t skip skipping'.split())
 UNSUPPORTED_ATTRIBUTE = set('quality price cost preference trust reputation importance relevance risk popularity fairness accuracy confidence'.split())
-UNSUPPORTED_ARITHMETIC = set('average mean median sum total ratio percentage percent proportion share rate factor quotient'.split())
+UNSUPPORTED_ARITHMETIC = set('average mean median sum total ratio percentage percent proportion rate factor quotient'.split())
 COMPARATIVE_DIRECTION = set('bigger greater larger higher more most exceeds exceed above'.split())
 POLAR_PREDICATE = set('zero equal equals equality same exceed exceeds exceed? differ differs different comparable equivalent'.split())
+# A request for a reason cannot be satisfied by any numeric output.
+REASON_REQUEST = set('why reason explanation rationale cause motive grounds justification explain describe'.split())
+# A signed difference is a different quantity from the unsigned difference.
+SIGNED_REQUEST = set('signed'.split())
+# An explicit restriction on which outputs to return is a constraint the closed
+# engine does not support: it cannot honour "name only" inside a compound
+# request, and guessing would silently narrow the answer.
+OUTPUT_RESTRICTION = set('only'.split())
+# Prepositions that introduce an attributive phrase. An unknown noun inside one
+# of these phrases names a dimension the engine cannot measure.
+ATTRIBUTIVE_PREPOSITION = set('in within among about concerning regarding across through against per'.split())
 
 # ------------------------------------------------------------- structural sets
 DETERMINER = set('the a an each every both all their its his her our your this that these those'.split())
@@ -48,17 +59,33 @@ PRONOUN = set('they them their theirs it its he she his her we us our you your i
 POLITENESS = set('please kindly just now quickly sorry'.split())
 FILLER = set('d right today currently here there again once more'.split())
 SELECTION = set('which who whom whose name identify entity site one record'.split())
+# Qualifiers that describe a record without naming a different dimension.
+KNOWN_MODIFIER = set('measured recorded raw current actual individual respective stock verified registered observed '
+                      'stated listed given available latest original previous whole entire complete full partial '
+                      'respective corresponding correspond'.split())
 
 # ----------------------------------------------------------- operational stems
 # The difference magnitude. Words are stems: matching is on a normalised form so
 # that inflections (difference/differences/differing) land in one class.
 GAP_STEMS = set('gap difference differ differs differing apart distance separation separated separate separates separating '
-                 'spread disparity discrepancy divergence interval magnitude delta offset unequal'.split())
+                 'spread disparity discrepancy divergence interval magnitude delta offset unequal differential differentials '
+                 'shortfall margin equalize equalise diverge diverging divergence'.split())
 # The pair of readings.
 VALUE_STEMS = set('value values reading readings figure figures number numbers amount amounts quantity quantities '
                   'measurement measurements count counts level levels score scores size sizes measure measures'.split())
+# The pair of readings must be asked for with a plural noun or an explicit
+# pair quantifier. "the lower reading" names one measurement; "the two
+# readings" names the pair.
+VALUE_PLURAL = set('values readings figures numbers amounts quantities measurements counts levels scores sizes'.split())
+PAIR_QUANTIFIER = set('both two each'.split())
+# Modifiers that make a plural measurement noun a request for the pair.
+PAIR_MODIFIER = set('both two each individual respective all their complete full whole entire'.split())
+# Words that introduce a comparison. A measurement noun inside the compared
+# phrase is an operand, not a requested output.
+COMPARISON_MARKER = set('between comparing compare against versus vs than'.split())
 # The lower site: the name of the record with the smaller reading.
-LOWER_STEMS = set('lower smaller least lesser lowest fewest minimal minimum smallest less low'.split())
+LOWER_STEMS = set('lower smaller least lesser lowest fewest minimal minimum smallest less low trails trailing behind '
+                   'lags lagging shorter shortest lighter lightest beneath'.split())
 # The upper site: used only to detect a request the engine cannot satisfy.
 UPPER_STEMS = set('higher larger greatest largest biggest maximum highest most more'.split())
 
@@ -67,7 +94,7 @@ UPPER_STEMS = set('higher larger greatest largest biggest maximum highest most m
 REQUEST_MARKERS = set('give show tell provide report list state return display quote supply print present output '
                       'calculate compute quantify determine find measure work need want know say specify indicate '
                       'establish ascertain assess estimate evaluate resolve judge rank classify enumerate identify '
-                      'interpret describe decide choose select pick obtain derive work-out'.split())
+                      'interpret describe decide choose select pick obtain derive work-out share count'.split())
 
 STOPWORDS = (DETERMINER | CONJUNCTION | PREPOSITION | AUXILIARY | PRONOUN | POLITENESS
              | FILLER | NEGATION | SELECTION)

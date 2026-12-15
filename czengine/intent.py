@@ -77,7 +77,7 @@ PAIR_COORDINATOR = re.compile(r'\b(?:and|plus|alongside|together\s+with)\s+(?:th
 # "or" between two different output kinds is an output choice, not a union.
 OUTPUT_DISJUNCTION = re.compile(
     r'\b(?:gap|difference|distance|separation|spread|magnitude|interval|values?|readings?|figures?|numbers?|'
-    r'amounts?|quantities|measurements?|smaller|lower|lesser)\b[^?.]{0,40}?\bor\b[^?.]{0,40}?'
+    r'amounts?|quantities|measurements?|smaller|lower|lesser)\b[^?.]{0,20}?\bor\b[^?.]{0,20}?'
     r'\b(?:gap|difference|distance|separation|spread|magnitude|interval|values?|readings?|figures?|numbers?|'
     r'amounts?|quantities|measurements?|smaller|lower|lesser)\b')
 
@@ -104,6 +104,8 @@ def _classify(words,trace):
         elif w in S.UNSUPPORTED_ARITHMETIC: role='unsupported-arithmetic'
         elif w in S.COMPARATIVE_DIRECTION: role='directional'
         elif w in S.POLAR_PREDICATE: role='polar-predicate'
+        elif w in S.REASON_REQUEST: role='reason-request'
+        elif w in S.SIGNED_REQUEST: role='signed-request'
         elif w in S.AUXILIARY: role='auxiliary'
         elif w in S.CONJUNCTION: role='conjunction'
         elif w in S.DETERMINER: role='determiner'
@@ -111,9 +113,16 @@ def _classify(words,trace):
         elif w in S.PRONOUN: role='pronoun'
         elif w in S.POLITENESS: role='politeness'
         elif w in S.SELECTION: role='selection'
+        elif w in S.KNOWN_MODIFIER: role='modifier'
         elif w in S.REQUEST_MARKERS: role='request-marker'
         else: role='unknown'
         roles.append(role)
+    # A leading request verb is a request marker even when the same word can
+    # also name a measurement ("Measure the gap", "Count the difference").
+    for i,(w,role) in enumerate(zip(words,roles)):
+        if i>1: break
+        if role in ('value-output','gap-output','lower-output','upper-output') and w in S.REQUEST_MARKERS:
+            roles[i]='request-marker'
     # Positional repair: an unknown token in the request slot is a request
     # marker; an unknown token directly before an output noun is a modifier.
     for i,(w,role) in enumerate(zip(words,roles)):
@@ -164,6 +173,24 @@ def interpret(q):
         return Intent(status='unsupported',intent='negated',entities=entities,polarity='negated',
                       reason='negated request',unsupported=tuple(sorted({t.text for t in negations})),
                       trace=tuple(trace.explain()),notes=tuple(notes))
+    signed=tokens_of('signed-request')
+    if signed:
+        trace.note('signed difference requested')
+        return Intent(status='unsupported',intent='unsupported',entities=entities,
+                      reason='signed request',unsupported=tuple(sorted({t.text for t in signed})),
+                      trace=tuple(trace.explain()),notes=tuple(notes))
+    restrictions=[t for t in trace.tokens if t.text in S.OUTPUT_RESTRICTION]
+    if restrictions:
+        trace.note('explicit output restriction')
+        return Intent(status='unsupported',intent='unsupported',entities=entities,
+                      reason='output restriction',unsupported=tuple(sorted({t.text for t in restrictions})),
+                      trace=tuple(trace.explain()),notes=tuple(notes))
+    reasons=tokens_of('reason-request')
+    if reasons:
+        trace.note('request for a reason')
+        return Intent(status='unsupported',intent='unsupported',entities=entities,
+                      reason='reason request',unsupported=tuple(sorted({t.text for t in reasons})),
+                      trace=tuple(trace.explain()),notes=tuple(notes))
     attributes=tokens_of('unsupported-attribute')
     arithmetic=tokens_of('unsupported-arithmetic')
     if attributes or arithmetic:
@@ -171,6 +198,23 @@ def interpret(q):
         trace.note('unsupported attribute or arithmetic')
         return Intent(status='unsupported',intent='unsupported',entities=entities,
                       reason='unsupported request',unsupported=found,
+                      trace=tuple(trace.explain()),notes=tuple(notes))
+
+    # ---- an unknown noun inside an attributive phrase ------------------------
+    # "who trails between North and South in annual sales?" measures a dimension
+    # the engine has no record of. A known output noun in the same position is
+    # a modifier, not a dimension.
+    attributive=None
+    for i,t in enumerate(trace.tokens):
+        if t.role not in ('unknown','filler'): continue
+        if i==0: continue
+        prev=trace.tokens[i-1]
+        if prev.role!='preposition' or prev.text not in S.ATTRIBUTIVE_PREPOSITION: continue
+        attributive=t
+    if attributive is not None:
+        trace.note('unknown noun in an attributive phrase')
+        return Intent(status='unsupported',intent='unsupported',entities=entities,
+                      reason='unknown attribute',unsupported=(attributive.text,),
                       trace=tuple(trace.explain()),notes=tuple(notes))
 
     # ---- output-choice ambiguity ------------------------------------------
@@ -198,8 +242,16 @@ def interpret(q):
 
     # ---- yes/no propositions -----------------------------------------------
     # An auxiliary with a polar predicate, or an auxiliary with no output
-    # obligation at all, is a proposition rather than a request.
-    if auxiliary and (polar_predicate or not (gap_words or value_words or lower)):
+    # obligation at all, is a proposition rather than a request. An indefinite
+    # pronoun ("is one lower?") asks about the pair without naming a
+    # candidate, so it is a proposition too.
+    # "one" is an indefinite pronoun when no selection noun introduces it
+    # ("is one lower?"), and a selection noun when one does ("which is the
+    # smaller one?").
+    chooser=any(t.text in ('which','who','whom','name','identify','entity') for t in trace.tokens)
+    indefinite=any(t.text=='one' for t in trace.tokens) and not chooser
+    if auxiliary and (polar_predicate or indefinite
+                      or not (gap_words or value_words or lower)):
         trace.note('yes/no proposition')
         return Intent(status='ambiguous',intent='proposition',entities=entities,
                       reason='polar proposition',trace=tuple(trace.explain()),notes=tuple(notes))
@@ -227,10 +279,27 @@ def interpret(q):
                           reason='lower request without name noun',
                           trace=tuple(trace.explain()),notes=tuple(notes))
         obligations.append(Obligation('smaller','lower-output','name of the lower site'))
+    if 'by how much' in text:
+        gap_words=gap_words or [t for t in trace.tokens if t.role=='gap-output']
+        if not gap_words:
+            gap_words=[t for t in trace.tokens if t.role=='modifier']
     if gap_words:
         # A difference request must ask for a magnitude.
         magnitude=[t for t in trace.tokens if t.role in ('request-marker','selection','modifier')
                    and t.text not in ('lower','smaller','lesser','lowest','smallest','minimum','minimal','least')]
+        # An elliptical request names the output without a verb: "the gap plus
+        # the readings" or "gap and values". A determiner in front of the
+        # output noun marks it, and so does a coordinated pair of output nouns.
+        for i,t in enumerate(trace.tokens):
+            if t.role=='determiner' and any(trace.tokens[j].role=='gap-output'
+                                            for j in range(i+1,min(i+3,len(trace.tokens)))):
+                magnitude.append(t)
+        coordinated_outputs=any(
+            trace.tokens[j].role=='gap-output' and trace.tokens[k].role=='value-output'
+            and any(trace.tokens[m].role=='conjunction' for m in range(j+1,k))
+            for j in range(len(trace.tokens)) for k in range(j+1,len(trace.tokens)))
+        if coordinated_outputs:
+            magnitude.append(trace.tokens[0])
         if not magnitude:
             trace.note('difference request without a magnitude marker')
             return Intent(status='ambiguous',intent='measure',entities=entities,
@@ -238,24 +307,52 @@ def interpret(q):
                           trace=tuple(trace.explain()),notes=tuple(notes))
         obligations.append(Obligation('gap','gap-output','unsigned difference'))
     if value_words:
-        # A plural bound to a single site names an operand. A coordinated or
-        # modified plural asks for both readings.
-        bound=False
+        # Classify every measurement noun separately. A measurement noun is a
+        # request for the pair of readings only when nothing binds it to a
+        # single record or to the inside of a comparison.
+        pair=False
         for i,t in enumerate(trace.tokens):
             if t.role!='value-output': continue
+            plural=t.text in S.VALUE_PLURAL
+            compared=any(trace.tokens[j].text in S.COMPARISON_MARKER
+                         for j in range(max(0,i-4),i))
+            pair_modifier=any(trace.tokens[j].text in S.PAIR_MODIFIER
+                              and all(trace.tokens[k].role in ('determiner','modifier')
+                                      for k in range(j+1,i))
+                              for j in range(max(0,i-3),i))
+            quantified=any(trace.tokens[j].text in S.PAIR_QUANTIFIER
+                            and all(trace.tokens[k].role in ('determiner','modifier')
+                                    for k in range(j+1,i))
+                            for j in range(max(0,i-3),i))
+            compound=(any(trace.tokens[j].role=='gap-output' for j in range(max(0,i-2),i))
+                      and not any(trace.tokens[j].role=='conjunction'
+                                  for j in range(max(0,i-2),i)))
             following=' '.join(x.text for x in trace.tokens[i+1:i+5])
             match=SITE_BOUND.match(following)
-            if not match: continue
-            # "values for North and South" covers both records; "the readings at
-            # North" names one operand.
-            rest=following[match.end():]
-            if 'south' in rest or 'north' in rest: continue
-            bound=True
-        if bound and not PAIR_COORDINATOR.search(text):
-            trace.note('plural bound to a single site is an operand')
-            value_words=[]
-        else:
+            single_site=False
+            if match:
+                rest=following[match.end():]
+                # Bound to exactly one record names one operand. Bound to the
+                # pair ("at North and South") scopes the pair.
+                single_site=not ('south' in rest or 'north' in rest)
+            if compared and not compound:
+                # "the gap between the two measured quantities at North and
+                # South" names the operands of a comparison, not an output.
+                pass
+            elif pair_modifier or quantified:
+                pair=True
+            elif single_site:
+                pass
+            elif compound:
+                # "gap size" is one thing: the magnitude of the gap.
+                pass
+            elif plural:
+                pair=True
+        if pair:
             obligations.append(Obligation('values','value-output','both readings'))
+        else:
+            trace.note('measurement noun does not request the pair')
+            value_words=[]
 
     if not obligations:
         trace.note('no output obligation recognised')

@@ -40,5 +40,32 @@
    "unsupported": 16,
    "values": 10
   }
+ },
+ {
+  "attempt": 2,
+  "digest": "c81bb0c2b4711905823d15145e28f71b856916b15ae240de6bb7969a9cd00427",
+  "exact_ids": [
+   101
+  ],
+  "file": "source18b.json",
+  "near_ids": [
+   97
+  ],
+  "passed": false,
+  "reasons": [
+   "exact normalized duplicates: 1 (primary draw requires 0)"
+  ],
+  "reference_prompts": 1036,
+  "scored": false,
+  "strata": {
+   "gap": 16,
+   "gap-values": 16,
+   "output-choice": 16,
+   "polar": 14,
+   "smaller": 16,
+   "smaller-gap": 16,
+   "unsupported": 16,
+   "values": 10
+  }
  }
 ]
