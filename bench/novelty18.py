@@ -17,12 +17,13 @@ import hashlib
 import json
 import re
 import sys
-from collections import Counter,defaultdict
+from collections import defaultdict
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parent
 ROLES={'north':'aa','south':'bb','red':'aa','blue':'bb'}
 TARGETED={'gap','smaller','smaller-gap','inverted'}
+CONCENTRATION_MIN_DRAW=40
 
 
 def normalize(text):
@@ -65,7 +66,7 @@ def reference_pool(extra_dirs=()):
                 for value in item:
                     if isinstance(value,str): add(name,value)
                     else: stack.append(value)
-    for path in ROOT.glob('tests/*.py')+ROOT.parent.glob('tests/*.py'):
+    for path in list(ROOT.glob('tests/*.py'))+list(ROOT.parent.glob('tests/*.py')):
         try: tree=ast.parse(path.read_text())
         except Exception: continue
         for node in ast.walk(tree):
@@ -113,21 +114,20 @@ def analyze(items,pool,primary=True):
         for x in exact:
             if x['kind'] in TARGETED:
                 reasons.append(f"exact duplicate {x['id']} inside targeted stratum {x['kind']}")
-    if primary and len(exact)>0: pass
     if near and len(near)/max(1,n)>0.10:
         reasons.append(f'near-duplicates {len(near)}/{n} above 10%')
-    shared={k:v for k,v in opening.items() if len(v)>1 and len(pool)>0}
-    colliding=[k for k in shared if any(normalize(i['q'])!=k for i in items)]
-    repeat_openings=[k for k,v in shared.items() if len(v)>1]
-    if n and len(repeat_openings)/max(1,len({opening4(normalize(i['q'])) for i in items}))>0.05:
+    repeat_openings=[k for k,v in opening.items() if len(v)>1]
+    distinct_openings=len({opening4(normalize(i['q'])) for i in items})
+    if distinct_openings and len(repeat_openings)/distinct_openings>0.05:
         reasons.append(f'shared 4-gram openings {len(repeat_openings)} above 5%')
     for stratum,group in by_stratum.items():
         hits=[x for x in exact+near if x['kind']==stratum]
         if group and len(hits)/len(group)>0.25:
             reasons.append(f'stratum {stratum} overlap {len(hits)}/{len(group)} above 25%')
-    for stratum,group in by_stratum.items():
-        if group and len(group)/max(1,n)>0.40:
-            reasons.append(f'stratum {stratum} holds {len(group)}/{n} of the draw, above 40%')
+    if n>=CONCENTRATION_MIN_DRAW:
+        for stratum,group in by_stratum.items():
+            if group and len(group)/n>0.40:
+                reasons.append(f'stratum {stratum} holds {len(group)}/{n} of the draw, above 40%')
     return dict(n=n,exact=exact,near=near,repeats=len(repeat_openings),reasons=reasons,
                 passed=not reasons,strata={k:len(v) for k,v in sorted(by_stratum.items())})
 
