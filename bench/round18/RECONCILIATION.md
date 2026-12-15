@@ -112,3 +112,30 @@ duplicates**, including one inside the `gap` stratum which the round's
 variants target, and near-duplicate overlap in the `polar` stratum above 25%.
 The rejection was logged before any candidate was executed against the draw,
 and the file was archived without local editing.
+
+
+---
+
+## Fifth addendum — attempt-4 author report (accepted draw)
+
+**Dated note, added when the attempt-4 authoring subagent's completion report
+arrived. Nothing changes a score, a decision row, a fixture file or the
+accepted draw.**
+
+| File | Author-reported SHA-256 | Locally computed SHA-256 | Match |
+|---|---|---|---|
+| `source18d.json` (validation attempt 4, **accepted**) | `795abcbb…` | `795abcbb…` | **yes** |
+
+The delivered file matches the digest pinned in the fixture's `hashes.json`,
+and the fixture's delivered copy is byte-identical to the delivered file.
+
+**Gate outcome.** The gate accepted attempt 4 with **zero exact normalized
+duplicates** against 1036 historical prompts, one near-duplicate at 0.83%
+(below the 10% threshold), and two shared four-word openings (below the 5%
+threshold). No stratum exceeded 40% of the draw. The acceptance was logged
+before any candidate was executed against the draw, and the file was used
+as the frozen validation fixture for the five-variant evaluation.
+
+**All four R18 author delegations are now reconciled.** The accepted draw,
+the three rejected draws, and the development draw are all accounted for
+with locally computed digests that match the author reports.
