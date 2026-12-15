@@ -1,0 +1,24 @@
+{
+ "round": "R17",
+ "gate": "reject when more than 4 exact normalized repeats exist, or when any exact repeat falls in a stratum targeted by a repair in this round (gap, smaller, smaller-gap, inverted)",
+ "attempts": [
+  {
+   "attempt": 1,
+   "file": "source17.json",
+   "sha256": "65133309e161ee8678b41e75bbada45c33ec2efcd55379e9b65ad0d096953eed",
+   "outcome": "rejected",
+   "before_scoring": true,
+   "reason": "N45 (inverted) was an exact normalized repeat",
+   "archived_as": "rejected/REJECTION.json"
+  },
+  {
+   "attempt": 2,
+   "file": "source17b.json",
+   "sha256": "6ba6e8b7c9a22be5dfbf5a76108dd88cae3fd956e32b107bb1f02dab19020a09",
+   "outcome": "rejected",
+   "before_scoring": true,
+   "reason": "N13 (smaller, targeted stratum) was an exact normalized repeat; N25 (values), N40 and N41 (unclear) were also exact repeats",
+   "archived_as": "rejected/REJECTION2.json"
+  }
+ ]
+}
