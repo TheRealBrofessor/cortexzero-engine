@@ -1,0 +1,344 @@
+[
+  {
+    "id": "R5-00",
+    "q": "Between Dokamo and Y300, which holds the most pieces?",
+    "rows": [
+      "Babamo Z3 verified 160",
+      "Dokamo X100 verified 11",
+      "Gomiki Z2 verified 117",
+      "Dokamo X100 draft 20",
+      "Konila Z1 verified 68",
+      "Nisori Y300 draft 21",
+      "Mekese Z0 verified 68",
+      "Nisori Y300 verified 19"
+    ],
+    "labels": {
+      "kind": "max",
+      "expected": "Nisori",
+      "rationale": "SQL verified-only max for Dokamo and Nisori"
+    }
+  },
+  {
+    "id": "R5-01",
+    "q": "X101 versus Bibuta: which warehouse has the smallest inventory?",
+    "rows": [
+      "Kilimo Z3 verified 32",
+      "Bibuta Y301 draft 124",
+      "Rekame Z0 verified 155",
+      "Mamibi Z2 verified 82",
+      "Bibuta Y301 verified 122",
+      "Butoku X101 draft 145",
+      "Butoku X101 verified 136",
+      "Rudimi Z1 verified 185"
+    ],
+    "labels": {
+      "kind": "min",
+      "expected": "Bibuta",
+      "rationale": "SQL verified-only min for Butoku and Bibuta"
+    }
+  },
+  {
+    "id": "R5-02",
+    "q": "What is the pooled stock of Lemulu and Ridoru?",
+    "rows": [
+      "Lemulu X102 draft 33",
+      "Ridoru Y302 draft 70",
+      "Gesike Z2 verified 77",
+      "Nodovu Z3 verified 197",
+      "Dudivu Z0 verified 163",
+      "Lemulu X102 verified 24",
+      "Sokogu Z1 verified 45",
+      "Ridoru Y302 verified 68"
+    ],
+    "labels": {
+      "kind": "sum",
+      "expected": "92",
+      "rationale": "SQL verified-only sum for Lemulu and Ridoru"
+    }
+  },
+  {
+    "id": "R5-03",
+    "q": "How far apart are the counts at X103 and Y303?",
+    "rows": [
+      "Mesite Y303 verified 148",
+      "Ladubu Z3 verified 18",
+      "Rovose Z1 verified 184",
+      "Namiva X103 verified 38",
+      "Namiva X103 draft 47",
+      "Vekusu Z2 verified 99",
+      "Nitavi Z0 verified 167",
+      "Mesite Y303 draft 150"
+    ],
+    "labels": {
+      "kind": "diff",
+      "expected": "110",
+      "rationale": "SQL verified-only diff for Namiva and Mesite"
+    }
+  },
+  {
+    "id": "R5-04",
+    "q": "Read back the stock balance at Gituli.",
+    "rows": [
+      "Bebiki Z2 verified 49",
+      "Kituna Z1 verified 35",
+      "Dudere Y304 draft 76",
+      "Gituli X104 verified 122",
+      "Gituli X104 draft 131",
+      "Kanogo Z0 verified 198",
+      "Dudere Y304 verified 74",
+      "Marabu Z3 verified 194"
+    ],
+    "labels": {
+      "kind": "lookup",
+      "expected": "122",
+      "rationale": "SQL verified-only lookup for Gituli"
+    }
+  },
+  {
+    "id": "R5-05",
+    "q": "Who wins on quantity: X105 or Vovodi?",
+    "rows": [
+      "Benaki Z2 verified 194",
+      "Vovodi Y305 draft 74",
+      "Bemave Z3 verified 22",
+      "Biteki X105 draft 172",
+      "Biteki X105 verified 163",
+      "Vovodi Y305 verified 72",
+      "Sikeda Z0 verified 90",
+      "Reduso Z1 verified 175"
+    ],
+    "labels": {
+      "kind": "max",
+      "expected": "Biteki",
+      "rationale": "SQL verified-only max for Biteki and Vovodi"
+    }
+  },
+  {
+    "id": "R5-06",
+    "q": "Which site trails the other in stock, Nonima or Y306?",
+    "rows": [
+      "Dolosi Y306 verified 134",
+      "Momana Z2 verified 101",
+      "Moruva Z3 verified 109",
+      "Nonima X106 verified 29",
+      "Managu Z0 verified 29",
+      "Rusemi Z1 verified 99",
+      "Nonima X106 draft 38",
+      "Dolosi Y306 draft 136"
+    ],
+    "labels": {
+      "kind": "min",
+      "expected": "Nonima",
+      "rationale": "SQL verified-only min for Nonima and Dolosi"
+    }
+  },
+  {
+    "id": "R5-07",
+    "q": "If X107 and Goseto merge inventories, how many units would they hold?",
+    "rows": [
+      "Sukuba X107 draft 21",
+      "Mebuvi Z1 verified 77",
+      "Goseto Y307 verified 57",
+      "Mebivo Z2 verified 124",
+      "Goseto Y307 draft 59",
+      "Mevite Z3 verified 181",
+      "Sukuba X107 verified 12",
+      "Sutovi Z0 verified 87"
+    ],
+    "labels": {
+      "kind": "sum",
+      "expected": "69",
+      "rationale": "SQL verified-only sum for Sukuba and Goseto"
+    }
+  },
+  {
+    "id": "R5-08",
+    "q": "How many units would equalize Dadade and Banedi by topping up the smaller site?",
+    "rows": [
+      "Banedi Y308 verified 86",
+      "Dadade X108 verified 52",
+      "Mekonu Z0 verified 39",
+      "Kanuma Z1 verified 76",
+      "Banedi Y308 draft 88",
+      "Kudeku Z2 verified 79",
+      "Dadade X108 draft 61",
+      "Lumumu Z3 verified 195"
+    ],
+    "labels": {
+      "kind": "diff",
+      "expected": "34",
+      "rationale": "SQL verified-only diff for Dadade and Banedi"
+    }
+  },
+  {
+    "id": "R5-09",
+    "q": "Tell me how much X109 carries.",
+    "rows": [
+      "Bunova Z1 verified 123",
+      "Regori Y309 verified 71",
+      "Segumo X109 verified 68",
+      "Ditiri Z2 verified 110",
+      "Lugole Z0 verified 25",
+      "Nosuli Z3 verified 3",
+      "Regori Y309 draft 73",
+      "Segumo X109 draft 77"
+    ],
+    "labels": {
+      "kind": "lookup",
+      "expected": "68",
+      "rationale": "SQL verified-only lookup for Segumo"
+    }
+  },
+  {
+    "id": "R5-10",
+    "q": "Of Subuva and Lurele, which site has greater stock?",
+    "rows": [
+      "Subuva X110 draft 166",
+      "Subuva X110 verified 157",
+      "Rurata Z0 verified 6",
+      "Vileme Z2 verified 199",
+      "Lerido Z1 verified 121",
+      "Vuside Z3 verified 114",
+      "Lurele Y310 draft 159",
+      "Lurele Y310 verified 157"
+    ],
+    "labels": {
+      "kind": "tie",
+      "expected": "TIE",
+      "rationale": "SQL verified-only max for Subuva and Lurele"
+    }
+  },
+  {
+    "id": "R5-11",
+    "q": "What is the inventory at X111 right now?",
+    "rows": [
+      "Madulo Z3 verified 120",
+      "Bibala Y311 verified 118",
+      "Sumiku Z1 verified 187",
+      "Dutiku Z0 verified 109",
+      "Laname X111 draft 11",
+      "Tiroge Z2 verified 185",
+      "Bibala Y311 draft 120"
+    ],
+    "labels": {
+      "kind": "draft",
+      "expected": "UNKNOWN",
+      "rationale": "SQL verified-only lookup for Laname"
+    }
+  },
+  {
+    "id": "R5-12",
+    "q": "Show the recorded quantity for Kokisi.",
+    "rows": [
+      "Vulese Y312 draft 25",
+      "Binavo Z0 verified 26",
+      "Kokisi X112 verified 3",
+      "Kokisi X112 draft 11",
+      "Vulese Y312 verified 23",
+      "Bemasi Z2 verified 161",
+      "Kokisi X112 verified 2",
+      "Sukigo Z1 verified 114",
+      "Kidulu Z3 verified 170"
+    ],
+    "labels": {
+      "kind": "conflict",
+      "expected": "CONFLICT",
+      "rationale": "SQL verified-only lookup for Kokisi"
+    }
+  },
+  {
+    "id": "R5-13",
+    "q": "Give the absolute difference for X113 versus Sekige.",
+    "rows": [
+      "Vogute Z1 verified 125",
+      "Basomo Z3 verified 118",
+      "Sekige Y313 verified 105",
+      "Gatoru Z2 verified 112",
+      "Mosidi Z0 verified 18",
+      "Telaro X113 draft 188",
+      "Sekige Y313 draft 107",
+      "Telaro X113 verified 179"
+    ],
+    "labels": {
+      "kind": "diff",
+      "expected": "74",
+      "rationale": "SQL verified-only diff for Telaro and Sekige"
+    }
+  },
+  {
+    "id": "R5-14",
+    "q": "Compare Rimise with Subero.",
+    "rows": [
+      "Keguso Z3 verified 0",
+      "Rimise X114 verified 136",
+      "Subero Y314 draft 162",
+      "Menune Z2 verified 72",
+      "Laladi Z1 verified 87",
+      "Rimise X114 draft 145",
+      "Motadu Z0 verified 120",
+      "Subero Y314 verified 160"
+    ],
+    "labels": {
+      "kind": "ask",
+      "expected": "ASK",
+      "rationale": "no unique operation or pair"
+    }
+  },
+  {
+    "id": "R5-15",
+    "q": "Is X115 or Y315 better?",
+    "rows": [
+      "Gagitu Z1 verified 169",
+      "Noboso Z3 verified 168",
+      "Dogoku Y315 verified 75",
+      "Labide Z2 verified 194",
+      "Livosu Z0 verified 11",
+      "Divusi X115 verified 96",
+      "Dogoku Y315 draft 77",
+      "Divusi X115 draft 105"
+    ],
+    "labels": {
+      "kind": "ask",
+      "expected": "ASK",
+      "rationale": "no unique operation or pair"
+    }
+  },
+  {
+    "id": "R5-16",
+    "q": "For Muruva and Vagulu, give the total or the difference.",
+    "rows": [
+      "Vagulu Y316 verified 117",
+      "Gagulo Z2 verified 77",
+      "Vamisi Z3 verified 111",
+      "Sarado Z1 verified 167",
+      "Vagulu Y316 draft 119",
+      "Muruva X116 draft 17",
+      "Muruva X116 verified 8",
+      "Metome Z0 verified 158"
+    ],
+    "labels": {
+      "kind": "ask",
+      "expected": "ASK",
+      "rationale": "no unique operation or pair"
+    }
+  },
+  {
+    "id": "R5-17",
+    "q": "Which site has more stock than X117?",
+    "rows": [
+      "Netuli X117 draft 184",
+      "Madedo Y317 verified 16",
+      "Netuli X117 verified 175",
+      "Madedo Y317 draft 18",
+      "Duteno Z2 verified 163",
+      "Rabevu Z3 verified 151",
+      "Giveve Z0 verified 63",
+      "Kedobi Z1 verified 137"
+    ],
+    "labels": {
+      "kind": "ask",
+      "expected": "ASK",
+      "rationale": "no unique operation or pair"
+    }
+  }
+]

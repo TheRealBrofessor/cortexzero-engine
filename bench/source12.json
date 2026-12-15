@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "q": "What is the unsigned difference in magnitude between {A} and {B}?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 2,
+    "q": "How much larger is {A} compared to {B} in absolute terms?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 3,
+    "q": "What is the size gap from {A} to {B}?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 4,
+    "q": "By how much does {A} exceed {B} without sign?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 5,
+    "q": "What is the magnitude gap between {A} and {B}?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 6,
+    "q": "What is the absolute size difference between {A} and {B}?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 7,
+    "q": "How many units separate {A} from {B} in size?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 8,
+    "q": "What is the absolute extent of the difference between {A} and {B}?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 9,
+    "q": "What is the gap size between {A} and {B}?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 10,
+    "q": "How does the size of {A} compare to {B} in pure difference?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 11,
+    "q": "What is the magnitude of the difference between {A} and {B}?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 12,
+    "q": "What is the size discrepancy between {A} and {B}?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 13,
+    "q": "How great is the difference in size between {A} and {B}?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 14,
+    "q": "What is the absolute gap between {A} and {B}?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 15,
+    "q": "How much does {A} differ from {B} in size?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 16,
+    "q": "What is the size differential between {A} and {B}?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 17,
+    "q": "What is the magnitude separation between {A} and {B}?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 18,
+    "q": "What is the numeric gap between {A} and {B}?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 19,
+    "q": "How significant is the size difference between {A} and {B}?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 20,
+    "q": "What is the extent of size difference between {A} and {B}?",
+    "op": "gap",
+    "why": "unsigned difference in size"
+  },
+  {
+    "id": 21,
+    "q": "Between {A} and {B}, which is smaller?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 22,
+    "q": "Is {A} smaller than {B} in current measure?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 23,
+    "q": "Between {A} and {B}, which has the smaller quantity?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 24,
+    "q": "Which is lesser, {A} or {B}?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 25,
+    "q": "Compare {A} and {B}: which is smaller?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 26,
+    "q": "Which of {A} and {B} is smaller?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 27,
+    "q": "Between {A} and {B}, the smaller is?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 28,
+    "q": "Of {A} and {B}, which has the smaller value?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 29,
+    "q": "Which one is smaller between {A} and {B}?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 30,
+    "q": "Who is smaller, {A} or {B}?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 31,
+    "q": "Between {A} and {B}, which is less?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 32,
+    "q": "Which has the smaller current quantity, {A} or {B}?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 33,
+    "q": "Of {A} and {B}, which is smaller in magnitude?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 34,
+    "q": "Is {A} smaller, or {B} smaller?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 35,
+    "q": "Between {A} and {B}, who is smaller?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 36,
+    "q": "Which is smaller, {A} or {B}?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 37,
+    "q": "Of {A} and {B}, the smaller entity is?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 38,
+    "q": "Can you identify the smaller of {A} and {B}?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 39,
+    "q": "Between {A} and {B}, which shows the smaller quantity?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 40,
+    "q": "Who is smaller between {A} and {B}?",
+    "op": "smaller",
+    "why": "name of lower entity"
+  },
+  {
+    "id": 41,
+    "q": "Can you determine if {A} is not larger than {B}?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 42,
+    "q": "Is {A} smaller or {B} smaller in the records?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 43,
+    "q": "What is {A}'s value relative to {B} absent from records?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 44,
+    "q": "Who is taller between {A} and {B}?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 45,
+    "q": "Between {A} and {B}, which has the greater attribute?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 46,
+    "q": "Is {A} comparable to {B} on this measure?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 47,
+    "q": "What can you say about {A} and {B} regarding size?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 48,
+    "q": "Does {A} exceed {B} or vice versa?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 49,
+    "q": "Between {A} and {B}, which has the larger quantity unclear?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 50,
+    "q": "Is {A} bigger than {B} in any way?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 51,
+    "q": "What is the relationship between {A} and {B} size-wise?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 52,
+    "q": "Can you tell which is larger, {A} or {B}?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 53,
+    "q": "Is {A} not smaller than {B}?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 54,
+    "q": "Between {A} and {B}, what is the size order?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 55,
+    "q": "Is {A} ultimately larger, smaller, or equal to {B}?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 56,
+    "q": "What is {A}'s size versus {B}'s?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 57,
+    "q": "Between {A} and {B}, which is bigger if any?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 58,
+    "q": "Is {A}'s quantity the same as {B}'s?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 59,
+    "q": "Between {A} and {B}, can you rank by size?",
+    "op": "ask",
+    "why": "clarification required"
+  },
+  {
+    "id": 60,
+    "q": "Is {A} definitely not larger than {B}?",
+    "op": "ask",
+    "why": "clarification required"
+  }
+]

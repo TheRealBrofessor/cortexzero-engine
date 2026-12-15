@@ -1,0 +1,338 @@
+[
+  {
+    "exact": false,
+    "form": "compute the separation between aa and bb",
+    "id": "N01",
+    "prior": "determine the separation between aa and bb",
+    "ratio": 0.8537
+  },
+  {
+    "exact": false,
+    "form": "determine how far apart aa and bb are",
+    "id": "N02",
+    "prior": "how far apart are aa and bb",
+    "ratio": 0.7188
+  },
+  {
+    "exact": false,
+    "form": "estimate the offset between aa and bb",
+    "id": "N03",
+    "prior": "determine the separation between aa and bb",
+    "ratio": 0.7595
+  },
+  {
+    "exact": false,
+    "form": "assess the distance between aa and bb",
+    "id": "N04",
+    "prior": "what is the distance between aa and bb",
+    "ratio": 0.88
+  },
+  {
+    "exact": false,
+    "form": "quantify the variance between aa and bb",
+    "id": "N05",
+    "prior": "what is the distance between aa and bb",
+    "ratio": 0.8052
+  },
+  {
+    "exact": false,
+    "form": "resolve the discrepancy between aa and bb",
+    "id": "N06",
+    "prior": "compute the distance between aa and bb",
+    "ratio": 0.7848
+  },
+  {
+    "exact": false,
+    "form": "compute the gap and list the readings for aa and bb",
+    "id": "N07",
+    "prior": "what is the gap and the measurements for aa and bb",
+    "ratio": 0.7129
+  },
+  {
+    "exact": false,
+    "form": "determine the difference and state both aa and bb values",
+    "id": "N08",
+    "prior": "give me the difference and values please between aa and bb",
+    "ratio": 0.6842
+  },
+  {
+    "exact": false,
+    "form": "estimate the separation and report the respective aa and bb readings",
+    "id": "N09",
+    "prior": "report both aa and bb readings",
+    "ratio": 0.5714
+  },
+  {
+    "exact": false,
+    "form": "assess the distance and display the full aa and bb values",
+    "id": "N10",
+    "prior": "what s the difference and both readings for aa and bb",
+    "ratio": 0.5818
+  },
+  {
+    "exact": false,
+    "form": "quantify the spread and enumerate the aa and bb readings",
+    "id": "N11",
+    "prior": "aa and bb aa and bb readings",
+    "ratio": 0.619
+  },
+  {
+    "exact": false,
+    "form": "measure the offset and give both aa and bb values",
+    "id": "N12",
+    "prior": "measure the gap between aa and bb",
+    "ratio": 0.6098
+  },
+  {
+    "exact": false,
+    "form": "identify which has the minimal reading between aa and bb",
+    "id": "N13",
+    "prior": "what is the spread between aa and bb",
+    "ratio": 0.6739
+  },
+  {
+    "exact": false,
+    "form": "find the minimum between aa and bb",
+    "id": "N14",
+    "prior": "find the difference between aa and bb",
+    "ratio": 0.8169
+  },
+  {
+    "exact": false,
+    "form": "determine which record has the lower value between aa and bb",
+    "id": "N15",
+    "prior": "determine the unsigned gap and which site has the lesser value between aa and bb",
+    "ratio": 0.7571
+  },
+  {
+    "exact": false,
+    "form": "ascertain which has the least between aa and bb",
+    "id": "N16",
+    "prior": "what is the gap between aa and bb",
+    "ratio": 0.7
+  },
+  {
+    "exact": false,
+    "form": "establish which record has the least value between aa and bb",
+    "id": "N17",
+    "prior": "determine the unsigned gap and which site has the lesser value between aa and bb",
+    "ratio": 0.6714
+  },
+  {
+    "exact": false,
+    "form": "judge which of aa and bb has the smaller value",
+    "id": "N18",
+    "prior": "which of aa and bb has the smaller measure",
+    "ratio": 0.8636
+  },
+  {
+    "exact": false,
+    "form": "identify which record is smaller and compute the gap between aa and bb",
+    "id": "N19",
+    "prior": "tell me which record is smaller and the difference between aa and bb",
+    "ratio": 0.7536
+  },
+  {
+    "exact": false,
+    "form": "determine which has the lower value and estimate the gap between aa and bb",
+    "id": "N20",
+    "prior": "determine which site has the lesser value and report both measurements at aa and bb",
+    "ratio": 0.6752
+  },
+  {
+    "exact": false,
+    "form": "ascertain which record has the least value and assess the gap between aa and bb",
+    "id": "N21",
+    "prior": "determine which site has the lesser value and report both measurements at aa and bb",
+    "ratio": 0.6296
+  },
+  {
+    "exact": false,
+    "form": "establish which has the least and measure the gap between aa and bb",
+    "id": "N22",
+    "prior": "what is the values and sum between aa and bb",
+    "ratio": 0.6667
+  },
+  {
+    "exact": false,
+    "form": "judge which of aa and bb has the smaller value and measure the difference",
+    "id": "N23",
+    "prior": "which of aa and bb has the smaller measure",
+    "ratio": 0.7304
+  },
+  {
+    "exact": false,
+    "form": "resolve which record is smaller and quantify the gap between aa and bb",
+    "id": "N24",
+    "prior": "tell me which record is smaller and the difference between aa and bb",
+    "ratio": 0.7826
+  },
+  {
+    "exact": false,
+    "form": "list the respective values of aa and bb",
+    "id": "N25",
+    "prior": "what is the combined value of aa and bb",
+    "ratio": 0.6923
+  },
+  {
+    "exact": false,
+    "form": "report the readings for aa and bb in order",
+    "id": "N26",
+    "prior": "report the individual readings for aa and bb",
+    "ratio": 0.7674
+  },
+  {
+    "exact": false,
+    "form": "specify the corresponding values of aa and bb",
+    "id": "N27",
+    "prior": "what is the combined value of aa and bb",
+    "ratio": 0.6905
+  },
+  {
+    "exact": false,
+    "form": "display the full values for aa and bb",
+    "id": "N28",
+    "prior": "give me the values for aa and bb",
+    "ratio": 0.7536
+  },
+  {
+    "exact": false,
+    "form": "you decide whether to return gap smaller or values for aa and bb",
+    "id": "N29",
+    "prior": "you decide gap or smaller for aa and bb",
+    "ratio": 0.699
+  },
+  {
+    "exact": false,
+    "form": "for aa and bb i leave it to your discretion to choose gap or smaller",
+    "id": "N30",
+    "prior": "for aa and bb i m open to whichever you d report gap or smaller",
+    "ratio": 0.626
+  },
+  {
+    "exact": false,
+    "form": "choose for aa and bb between gap and smaller without further instruction",
+    "id": "N31",
+    "prior": "of aa and bb which is smaller and what are their values",
+    "ratio": 0.5512
+  },
+  {
+    "exact": false,
+    "form": "you pick one of gap smaller or values for aa and bb",
+    "id": "N32",
+    "prior": "you decide gap or smaller for aa and bb",
+    "ratio": 0.7111
+  },
+  {
+    "exact": false,
+    "form": "i leave the output choice to you for aa and bb",
+    "id": "N33",
+    "prior": "give me the values for aa and bb",
+    "ratio": 0.6154
+  },
+  {
+    "exact": false,
+    "form": "arbitrate the output for aa and bb gap smaller or values",
+    "id": "N34",
+    "prior": "aa and bb smaller or values",
+    "ratio": 0.6506
+  },
+  {
+    "exact": false,
+    "form": "decide for aa and bb which output to provide gap smaller or values",
+    "id": "N35",
+    "prior": "of aa and bb which has the smaller value",
+    "ratio": 0.6604
+  },
+  {
+    "exact": false,
+    "form": "you choose whether to give gap smaller or values for aa and bb",
+    "id": "N36",
+    "prior": "you decide gap or smaller for aa and bb",
+    "ratio": 0.6535
+  },
+  {
+    "exact": true,
+    "form": "does aa exceed bb",
+    "id": "N37",
+    "prior": "does aa exceed bb",
+    "ratio": 1.0
+  },
+  {
+    "exact": false,
+    "form": "evaluate if aa is significantly different from bb",
+    "id": "N38",
+    "prior": "what is the difference for aa or bb",
+    "ratio": 0.5476
+  },
+  {
+    "exact": false,
+    "form": "rank aa and bb by reading difficulty",
+    "id": "N39",
+    "prior": "aa and bb is the reading different",
+    "ratio": 0.6857
+  },
+  {
+    "exact": false,
+    "form": "classify the quality difference between aa and bb",
+    "id": "N40",
+    "prior": "what is the quality difference between aa and bb",
+    "ratio": 0.8866
+  },
+  {
+    "exact": false,
+    "form": "interpret the meaning of aa relative to bb",
+    "id": "N41",
+    "prior": "what is the reputation of aa relative to bb",
+    "ratio": 0.7059
+  },
+  {
+    "exact": false,
+    "form": "explain the discrepancy between aa and bb",
+    "id": "N42",
+    "prior": "explain the difference between aa and bb",
+    "ratio": 0.8889
+  },
+  {
+    "exact": false,
+    "form": "describe the relationship between aa and bb",
+    "id": "N43",
+    "prior": "explain the relationship between aa and bb",
+    "ratio": 0.8706
+  },
+  {
+    "exact": false,
+    "form": "among aa and bb which has the smaller value name only",
+    "id": "N44",
+    "prior": "of aa and bb which has the smaller value",
+    "ratio": 0.8387
+  },
+  {
+    "exact": false,
+    "form": "who has the smaller value aa or bb",
+    "id": "N45",
+    "prior": "which site has the smaller reading aa or bb",
+    "ratio": 0.7532
+  },
+  {
+    "exact": false,
+    "form": "who between aa and bb has the smaller value",
+    "id": "N46",
+    "prior": "between aa and bb which has the smaller value",
+    "ratio": 0.8864
+  },
+  {
+    "exact": false,
+    "form": "inside aa and bb which has the smaller value name only",
+    "id": "N47",
+    "prior": "of aa and bb which has the smaller value",
+    "ratio": 0.8085
+  },
+  {
+    "exact": false,
+    "form": "across aa and bb which has the smaller value name only",
+    "id": "N48",
+    "prior": "of aa and bb which has the smaller value",
+    "ratio": 0.8298
+  }
+]

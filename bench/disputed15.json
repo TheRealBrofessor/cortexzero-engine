@@ -1,0 +1,9 @@
+{
+ "H45": {
+  "frozen_label": "smaller+gap",
+  "prompt_faithful_label": "smaller",
+  "reason": "The R14 prompt 'whose reading is lower?' asks only which record has the lower reading. It does not request the difference. The frozen R14 oracle labels it smaller+gap, so a policy that answers the prompt exactly is graded partial.",
+  "effect_on_published_r14_score": "none: the R14 baseline refused H45, so it was a miss under either label",
+  "handling": "The frozen fixture is not modified. R15 reports this case separately, in both gradings."
+ }
+}

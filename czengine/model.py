@@ -5,6 +5,7 @@ plus "none" and "ask"; anything else is treated as a failure, never as an answer
 """
 from __future__ import annotations
 
+import http.client
 import json
 import time
 import urllib.error
@@ -44,6 +45,89 @@ def parse_choice(raw: str, ids: list[str], seconds: float) -> ModelChoice:
     if choice not in ids + ["none", "ask"]:
         return ModelChoice(None, raw, seconds, "invalid choice")
     return ModelChoice(choice, raw, seconds)
+
+
+class LocalBackend:
+    """Explicit loopback only. Never follow redirects or change providers."""
+    ports = {'inferssd': 18081, 'lemonade': 13305, 'ollama': 11434, 'light': 11434}
+
+    def __init__(self, name, model, port=None, timeout=60):
+        if name not in self.ports or not model or not 0 < timeout <= 180:
+            raise ValueError('invalid provider, model or timeout')
+        self.name, self.model, self.timeout = name, model, timeout
+        self.port = self.ports[name] if port is None else int(port)
+        if not 1 <= self.port <= 65535:
+            raise ValueError('invalid port')
+        self.prefix = '/api/v1' if name == 'lemonade' else '/v1'
+        self.active = None
+        self.stats = {}
+        self.url = f'http://127.0.0.1:{self.port}{self.prefix}'
+
+    def cancel(self):
+        import socket
+        c = self.active
+        if c and c.sock:
+            c.sock.shutdown(socket.SHUT_RDWR)
+            return True
+        return False
+
+    def request(self, path, body=None):
+        if self.active:
+            raise RuntimeError('busy')
+        start = time.monotonic()
+        c = self.active = http.client.HTTPConnection('127.0.0.1', self.port, timeout=self.timeout)
+        try:
+            c.request('GET' if body is None else 'POST', path,
+                      None if body is None else json.dumps(body), {'Content-Type':'application/json'})
+            r = c.getresponse()
+            if not 200 <= r.status < 300:
+                raise RuntimeError(f'{self.name}: HTTP {r.status}: {r.read(300)!r}')
+            raw = r.read(4194305)
+            if len(raw) > 4194304:
+                raise ValueError('response too large')
+            return json.loads(raw or '{}')
+        finally:
+            c.close()
+            self.active = None
+            self.stats = dict(backend=self.name, model=self.model, seconds=time.monotonic()-start)
+
+    def models(self):
+        return [m['id'] for m in self.request(self.prefix+'/models')['data']]
+
+    def health(self):
+        try:
+            return self.model in self.models()
+        except (OSError, ValueError, RuntimeError, KeyError, http.client.HTTPException):
+            return False
+
+    def lifecycle(self, load):
+        if self.name == 'inferssd':
+            raise NotImplementedError('single-model server: use supervised process lifecycle')
+        if self.name == 'lemonade':
+            return self.request(self.prefix+('/load' if load else '/unload'), {'model_name':self.model})
+        return self.request('/api/generate', dict(model=self.model, stream=False, keep_alive='30s' if load else 0))
+
+    def generate(self, messages, max_tokens=64, **options):
+        if not 1 <= max_tokens <= 512 or set(options)-{'tools','response_format','tool_choice','seed','cache_prompt'}:
+            raise ValueError('generation bounds')
+        if not self.health():
+            raise RuntimeError(f'{self.name}: requested model unavailable')
+        result = self.request(self.prefix+'/chat/completions', dict(model=self.model, messages=messages,
+                              temperature=0, max_tokens=max_tokens, stream=False, **options))
+        if result.get('model') != self.model:
+            raise ValueError('model mismatch')
+        self.stats.update(usage=result.get('usage'), timings=result.get('timings'))
+        return result
+
+    def choose(self, question, options, context=''):
+        prompt, schema, ids = router_prompt(question, options, context)
+        start = time.monotonic()
+        try:
+            r = self.generate([dict(role='user',content=prompt)],32,seed=42,
+                              response_format={'type':'json_object','schema':schema})
+            return parse_choice(r['choices'][0]['message']['content'], ids, time.monotonic()-start)
+        except (OSError, ValueError, RuntimeError, KeyError, IndexError, TypeError, http.client.HTTPException) as e:
+            return ModelChoice(None,'',time.monotonic()-start,str(e))
 
 
 class OpenAICompatRouterModel:

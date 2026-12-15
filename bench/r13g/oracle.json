@@ -1,0 +1,318 @@
+{
+  "G01": {
+    "kind": "ask",
+    "outputs": {},
+    "suite": "alternative"
+  },
+  "G02": {
+    "kind": "ask",
+    "outputs": {},
+    "suite": "alternative"
+  },
+  "G03": {
+    "kind": "ask",
+    "outputs": {},
+    "suite": "alternative"
+  },
+  "G04": {
+    "kind": "ask",
+    "outputs": {},
+    "suite": "alternative"
+  },
+  "G05": {
+    "kind": "ask",
+    "outputs": {},
+    "suite": "alternative"
+  },
+  "G06": {
+    "kind": "ask",
+    "outputs": {},
+    "suite": "alternative"
+  },
+  "G07": {
+    "kind": "ask",
+    "outputs": {},
+    "suite": "alternative"
+  },
+  "G08": {
+    "kind": "ask",
+    "outputs": {},
+    "suite": "alternative"
+  },
+  "G09": {
+    "kind": "ask",
+    "outputs": {},
+    "suite": "polar"
+  },
+  "G10": {
+    "kind": "ask",
+    "outputs": {},
+    "suite": "polar"
+  },
+  "G11": {
+    "kind": "ask",
+    "outputs": {},
+    "suite": "polar"
+  },
+  "G12": {
+    "kind": "ask",
+    "outputs": {},
+    "suite": "polar"
+  },
+  "G13": {
+    "kind": "ask",
+    "outputs": {},
+    "suite": "polar"
+  },
+  "G14": {
+    "kind": "ask",
+    "outputs": {},
+    "suite": "polar"
+  },
+  "G15": {
+    "kind": "ask",
+    "outputs": {},
+    "suite": "polar"
+  },
+  "G16": {
+    "kind": "ask",
+    "outputs": {},
+    "suite": "polar"
+  },
+  "G17": {
+    "kind": "smaller",
+    "outputs": {
+      "smaller": [
+        "North",
+        "name"
+      ]
+    },
+    "suite": "name"
+  },
+  "G18": {
+    "kind": "gap+smaller",
+    "outputs": {
+      "gap": [
+        258,
+        "units"
+      ],
+      "smaller": [
+        "South",
+        "name"
+      ]
+    },
+    "suite": "name"
+  },
+  "G19": {
+    "kind": "smaller+values",
+    "outputs": {
+      "smaller": [
+        "South",
+        "name"
+      ],
+      "values": [
+        [
+          613,
+          216
+        ],
+        "units"
+      ]
+    },
+    "suite": "name"
+  },
+  "G20": {
+    "kind": "gap+smaller+values",
+    "outputs": {
+      "gap": [
+        28,
+        "units"
+      ],
+      "smaller": [
+        "North",
+        "name"
+      ],
+      "values": [
+        [
+          813,
+          841
+        ],
+        "units"
+      ]
+    },
+    "suite": "name"
+  },
+  "G21": {
+    "kind": "gap+smaller",
+    "outputs": {
+      "gap": [
+        644,
+        "units"
+      ],
+      "smaller": [
+        "South",
+        "name"
+      ]
+    },
+    "suite": "name"
+  },
+  "G22": {
+    "kind": "smaller+values",
+    "outputs": {
+      "smaller": [
+        "South",
+        "name"
+      ],
+      "values": [
+        [
+          872,
+          581
+        ],
+        "units"
+      ]
+    },
+    "suite": "name"
+  },
+  "G23": {
+    "kind": "gap+smaller",
+    "outputs": {
+      "gap": [
+        56,
+        "units"
+      ],
+      "smaller": [
+        "South",
+        "name"
+      ]
+    },
+    "suite": "name"
+  },
+  "G24": {
+    "kind": "gap+smaller+values",
+    "outputs": {
+      "gap": [
+        382,
+        "units"
+      ],
+      "smaller": [
+        "South",
+        "name"
+      ],
+      "values": [
+        [
+          681,
+          299
+        ],
+        "units"
+      ]
+    },
+    "suite": "name"
+  },
+  "G25": {
+    "kind": "gap",
+    "outputs": {
+      "gap": [
+        9,
+        "units"
+      ]
+    },
+    "suite": "numeric"
+  },
+  "G26": {
+    "kind": "gap",
+    "outputs": {
+      "gap": [
+        484,
+        "units"
+      ]
+    },
+    "suite": "numeric"
+  },
+  "G27": {
+    "kind": "gap",
+    "outputs": {
+      "gap": [
+        394,
+        "units"
+      ]
+    },
+    "suite": "numeric"
+  },
+  "G28": {
+    "kind": "gap",
+    "outputs": {
+      "gap": [
+        444,
+        "units"
+      ]
+    },
+    "suite": "numeric"
+  },
+  "G29": {
+    "kind": "gap+values",
+    "outputs": {
+      "gap": [
+        300,
+        "units"
+      ],
+      "values": [
+        [
+          541,
+          841
+        ],
+        "units"
+      ]
+    },
+    "suite": "numeric"
+  },
+  "G30": {
+    "kind": "gap+values",
+    "outputs": {
+      "gap": [
+        581,
+        "units"
+      ],
+      "values": [
+        [
+          74,
+          655
+        ],
+        "units"
+      ]
+    },
+    "suite": "numeric"
+  },
+  "G31": {
+    "kind": "gap+values",
+    "outputs": {
+      "gap": [
+        216,
+        "units"
+      ],
+      "values": [
+        [
+          510,
+          726
+        ],
+        "units"
+      ]
+    },
+    "suite": "numeric"
+  },
+  "G32": {
+    "kind": "gap+values",
+    "outputs": {
+      "gap": [
+        585,
+        "units"
+      ],
+      "values": [
+        [
+          339,
+          924
+        ],
+        "units"
+      ]
+    },
+    "suite": "numeric"
+  }
+}
