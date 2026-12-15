@@ -1,0 +1,10 @@
+{
+ "round": "R17",
+ "stage": "novelty gate, before any scoring",
+ "source": "source17.json",
+ "sha256": "1b36c7b10fb303a7c9978ba9698675d51f494f9bfc4dfc62d11821a2850bf748",
+ "reason": "exact normalized repeat in a targeted stratum: N45 (inverted)",
+ "gate_rule": "reject when more than 4 exact repeats exist, or when any exact repeat falls in a stratum targeted by a repair in this round (gap, smaller, smaller-gap, inverted)",
+ "policy": "the author's wording must change; the draw is never repaired locally",
+ "scored": false
+}
