@@ -1,10 +1,10 @@
 {
  "A": {
   "cpu_seconds": {
-   "system": 0.003065,
-   "user": 0.00383
+   "system": 0.0018349999999999998,
+   "user": 0.0051220000000000016
   },
-  "cpu_utilisation": 1.0000211752127022,
+  "cpu_utilisation": 1.0000889830502384,
   "inference_tokens": 0,
   "io": {
    "read_bytes": 0,
@@ -13,29 +13,29 @@
    "write_bytes": 163840
   },
   "latency_ns": {
-   "max": 318910,
-   "mean": 178351,
-   "median": 187668,
-   "min": 34996,
-   "p95": 299954
+   "max": 216559,
+   "mean": 164484,
+   "median": 188540,
+   "min": 21671,
+   "p95": 209735
   },
   "model_calls": 0,
   "n": 40,
-  "peak_rss_kib": 19656,
+  "peak_rss_kib": 19768,
   "setup": {
-   "cpu_seconds": 0.001920999999999999,
-   "wall_ns": 18619827
+   "cpu_seconds": 0.0005669999999999981,
+   "wall_ns": 19449529
   },
-  "tasks_per_second": 5801.428137564624,
+  "tasks_per_second": 5750.116332041042,
   "variant": "A",
-  "wall_ns": 6894854
+  "wall_ns": 6956381
  },
  "B": {
   "cpu_seconds": {
-   "system": 0.0031999999999999997,
-   "user": 0.003357000000000006
+   "system": 0.003951999999999999,
+   "user": 0.003374999999999996
   },
-  "cpu_utilisation": 1.000001677599277,
+  "cpu_utilisation": 1.0000656519146398,
   "inference_tokens": 0,
   "io": {
    "read_bytes": 0,
@@ -44,29 +44,29 @@
    "write_bytes": 163840
   },
   "latency_ns": {
-   "max": 230855,
-   "mean": 166635,
-   "median": 187322,
-   "min": 28925,
-   "p95": 225815
+   "max": 220505,
+   "mean": 163432,
+   "median": 187844,
+   "min": 21891,
+   "p95": 210296
   },
   "model_calls": 0,
   "n": 40,
-  "peak_rss_kib": 19784,
+  "peak_rss_kib": 19768,
   "setup": {
-   "cpu_seconds": 0.0028680000000000025,
-   "wall_ns": 17983771
+   "cpu_seconds": 0.0024470000000000047,
+   "wall_ns": 18329587
   },
-  "tasks_per_second": 6100.361004113321,
+  "tasks_per_second": 5459.618681122645,
   "variant": "B",
-  "wall_ns": 6556989
+  "wall_ns": 7326519
  },
  "C": {
   "cpu_seconds": {
-   "system": 0.0019459999999999998,
-   "user": 0.007346000000000005
+   "system": 0.0030220000000000004,
+   "user": 0.006380000000000011
   },
-  "cpu_utilisation": 0.9998841072768476,
+  "cpu_utilisation": 0.9999977664376639,
   "inference_tokens": 0,
   "io": {
    "read_bytes": 0,
@@ -75,29 +75,29 @@
    "write_bytes": 163840
   },
   "latency_ns": {
-   "max": 304573,
-   "mean": 220194,
-   "median": 229161,
-   "min": 91562,
-   "p95": 275528
+   "max": 277834,
+   "mean": 223057,
+   "median": 235428,
+   "min": 95660,
+   "p95": 267985
   },
   "model_calls": 0,
   "n": 40,
-  "peak_rss_kib": 21592,
+  "peak_rss_kib": 21588,
   "setup": {
-   "cpu_seconds": 0.002148000000000004,
-   "wall_ns": 17557188
+   "cpu_seconds": 0.0015599999999999989,
+   "wall_ns": 18560403
   },
-  "tasks_per_second": 4304.279411437137,
+  "tasks_per_second": 4254.404451978995,
   "variant": "C",
-  "wall_ns": 9293077
+  "wall_ns": 9402021
  },
  "D": {
   "cpu_seconds": {
-   "system": 0.004063000000000001,
-   "user": 0.0078019999999999895
+   "system": 0.001905999999999998,
+   "user": 0.007669000000000009
   },
-  "cpu_utilisation": 0.9986787812196531,
+  "cpu_utilisation": 0.9999553022590747,
   "inference_tokens": 0,
   "io": {
    "read_bytes": 0,
@@ -106,29 +106,29 @@
    "write_bytes": 163840
   },
   "latency_ns": {
-   "max": 316315,
-   "mean": 242999,
-   "median": 261301,
-   "min": 78387,
-   "p95": 305004
+   "max": 346974,
+   "mean": 248769,
+   "median": 274677,
+   "min": 69371,
+   "p95": 305546
   },
   "model_calls": 0,
   "n": 40,
-  "peak_rss_kib": 21592,
+  "peak_rss_kib": 21588,
   "setup": {
-   "cpu_seconds": 0.00236900000000001,
-   "wall_ns": 16889621
+   "cpu_seconds": 0.0021049999999999958,
+   "wall_ns": 17694711
   },
-  "tasks_per_second": 3366.805836391585,
+  "tasks_per_second": 4177.358965050961,
   "variant": "D",
-  "wall_ns": 11880697
+  "wall_ns": 9575428
  },
  "E": {
   "cpu_seconds": {
-   "system": 0.001897999999999997,
-   "user": 0.007785999999999987
+   "system": 0.0029459999999999972,
+   "user": 0.006060999999999997
   },
-  "cpu_utilisation": 0.999369047670645,
+  "cpu_utilisation": 0.9999770184031515,
   "inference_tokens": 0,
   "io": {
    "read_bytes": 0,
@@ -137,21 +137,21 @@
    "write_bytes": 163840
   },
   "latency_ns": {
-   "max": 268245,
-   "mean": 217130,
-   "median": 228951,
-   "min": 88717,
-   "p95": 262184
+   "max": 263026,
+   "mean": 212776,
+   "median": 228410,
+   "min": 81864,
+   "p95": 255902
   },
   "model_calls": 0,
   "n": 40,
-  "peak_rss_kib": 21592,
+  "peak_rss_kib": 21588,
   "setup": {
-   "cpu_seconds": 0.0,
-   "wall_ns": 16927934
+   "cpu_seconds": 0.0021190000000000098,
+   "wall_ns": 17655608
   },
-  "tasks_per_second": 4127.91841251816,
+  "tasks_per_second": 4440.88827979639,
   "variant": "E",
-  "wall_ns": 9690114
+  "wall_ns": 9007207
  }
 }
