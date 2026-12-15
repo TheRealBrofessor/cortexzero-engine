@@ -90,3 +90,25 @@ not evidence of novelty.** The independent, locally computed gate is.
 The rule adopted in R17 and applied throughout R18 — every digest computed
 locally from the delivered file, every novelty claim checked by the gate, never
 by the author — is the correct rule and is retained.
+
+
+---
+
+## Third addendum — attempt-3 author report
+
+**Dated note, added when the attempt-3 authoring subagent's completion report
+arrived. Nothing changes a score, a decision row, a fixture file or the
+accepted draw.**
+
+| File | Author-reported SHA-256 | Locally computed SHA-256 | Match |
+|---|---|---|---|
+| `source18c.json` (validation attempt 3, rejected) | `5942e3bc…` | `5942e3bc…` | **yes** |
+
+The delivered file matches the digest pinned in the attempt-3 rejection record,
+and the archived rejected copy is byte-identical to the delivered file.
+
+**Gate outcome.** The gate rejected attempt 3 for **four exact normalized
+duplicates**, including one inside the `gap` stratum which the round's
+variants target, and near-duplicate overlap in the `polar` stratum above 25%.
+The rejection was logged before any candidate was executed against the draw,
+and the file was archived without local editing.
