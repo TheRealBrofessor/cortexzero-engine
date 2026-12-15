@@ -38,5 +38,17 @@
    "sha256_source": "computed locally from the delivered file",
    "digest_matches_author_report": true
   }
- ]
+ ],
+ "accepted": {
+  "attempt": 3,
+  "file": "source17c.json",
+  "sha256": "45320f1bf3d8ef3b17a9649ba6d01acaf802aa467a3f7a0e00fd556c5ff7b998",
+  "sha256_source": "computed locally from the delivered file",
+  "outcome": "accepted",
+  "before_scoring": true,
+  "gate_result": "pass: one exact repeat (N37, unclear stratum, not targeted), under the limit of four",
+  "author_reported_sha256": "45320f1bf3d8ef3b17a9649ba6d01acaf802aa467a3f7a0e00fd556c5ff7b998",
+  "digest_matches_author_report": true,
+  "note": "The delivered file, the archive copy, the fixture pin and the manifest all carry this digest."
+ }
 }
