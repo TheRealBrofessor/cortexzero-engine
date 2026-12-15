@@ -13,7 +13,7 @@ PLANS = tuple('+'.join(k for j,k in enumerate(FIELDS) if i & (1<<j)) for i in ra
 ERRORS = ('timeout','error','invalid')
 VERSION = sha256(Path(__file__).read_bytes()+transfer.VERSION.encode()).hexdigest()
 GAPS = set('gap difference apart differ disparity distance delta separation spread separates separate separating discrepancy'.split())
-LOW = set('lower smaller less lesser fewer minimum smallest lowest fewest least'.split())
+LOW = set('lower smaller fewer least lesser less minimum smallest lowest fewest least minimal'.split())
 # Require a second opinion on less literal expressions. Also benchmark direct admission.
 WEAK_GAP = set('interval differential shortfall offset margin equalize equalise diverge'.split())
 WEAK_LOW = set('trails trailing behind lags lagging lighter shortest shorter'.split())
@@ -38,6 +38,11 @@ WORDS = set("""north south and or from between for of on at in as to out by the 
 they them their theirs record records whose whom whose
 one two pair sites site entities entity side sides either vs versus compared with comparing compare
 can you please i me could would kindly want need like d we also just only along plus together well too
+know knows knowing state says say told tell telling report reports reported list lists listed show shows shown
+compute computes computed calculate calculates calculated quantify quantifies quantified determine determines determined
+find finds found specify specifies specified quote quotes quoted supply supplies supplied print prints printed
+display displays displayed return returns returned complete completes completed full entire respective individual
+correspond corresponds corresponding minimal minimum smallest least fewest lowest
 are is does do has have was carries shows holds holds contains reports reads records registers sits comes
 how much many what far large big small great wide size magnitude absolute unsigned numerical numeric exact
 extent quantitative measure measured scale terms actual current raw individual original respective recorded each both
@@ -126,16 +131,16 @@ def decompose(q):
         gap=True
     primary=OPERANDS.sub(' ',primary)
     values=bool(BOTH.search(primary) or PAIR_REQUEST.search(primary))
-    # R15A: a coordinated plural output noun is itself a request for both readings.
-    # "difference and values please." carries no verb, so the paired-request rule
-    # missed it and the engine returned only the gap. A partial answer is unsafe.
+    # R15A/R17A: a plural output noun that is not a site-bound operand is itself
+    # a request for both readings, with or without a verb or coordinator.
+    # "difference and values please." carries no verb; "and which values
+    # correspond to each" and "and their complete readings" carry modifiers the
+    # earlier coordination regex did not accept. A partial answer is unsafe, so
+    # the plural must be recognised rather than silently dropped.
     # A plural bound to a single site ("the readings at North") is an operand,
-    # not an output request, so it must not satisfy the coordination rule.
+    # not an output request, and must not satisfy this rule.
     SITE_BOUND=r'(?!\s+(?:at|for|of|from)\s+(?:north|south)\b)'
-    coordinated=re.compile(r'\b(?:and|plus|also|along with|alongside|together with) '
-                           r'(?:the )?(?:both |two |individual |respective |recorded |original |raw )?'
-                           +PLURAL+SITE_BOUND+r'\b')
-    if not values and (gap or lower) and coordinated.search(primary):
+    if not values and (gap or lower) and re.search(r'\b'+PLURAL+SITE_BOUND+r'\b',primary):
         values=True
     # R15A: never answer a compound request partially. If a plural output noun is
     # coordinated with another output request but no values plan was selected,
