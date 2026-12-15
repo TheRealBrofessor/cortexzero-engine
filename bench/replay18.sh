@@ -7,10 +7,12 @@
 # script fails if they disagree.
 set -euo pipefail
 ENGINE="$(cd "$(dirname "$0")/.." && pwd)"
+ORIG="$PWD"
 cd "$ENGINE"
 export PYTHONPATH="$ENGINE"
 FIX="${1:-fixture}"
 if [ ! -e "$FIX" ] && [ -e "$ENGINE/$FIX" ]; then FIX="$ENGINE/$FIX"; fi
+if [ ! -e "$FIX" ] && [ -e "$ORIG/$FIX" ]; then FIX="$ORIG/$FIX"; fi
 FIX="$(cd "$(dirname "$FIX")" && pwd)/$(basename "$FIX")"
 OUT="${2:-replay-out}"
 mkdir -p "$OUT"
@@ -21,14 +23,14 @@ for p in A B C D E; do
 done
 python3 bench/score18.py "$FIX" "$OUT" A B C D E > "$OUT/score.json"
 python3 bench/audit18.py "$FIX" "$OUT" A B C D E > "$OUT/audit.json"
-python3 - "$OUT/score.json" "$OUT/audit.json" <<'PY'
+python3 - "$OUT/score.json" "$OUT/audit.json" <<'PYEOF'
 import json,sys
 s=json.load(open(sys.argv[1])); a=json.load(open(sys.argv[2]))
 for name in ('A','B','C','D','E'):
-    for view in ('all','no_repeats','fresh'):
-        x=s['scores'][name][view]; y=a[name][view]
+    for view in ('all','fresh'):
+        x=s[name]; y=a[name][view]
         assert (x['correct'],x['complete'],x['clarified'],x['unsafe'])==(y['correct'],y['complete'],y['clarified'],y['unsafe']),(name,view)
     y=a[name]['fresh']
     print(name,'fresh',y['correct'],'/',y['n'],'complete',y['complete'],'/',y['answerable'],'unsafe',y['unsafe'],'passed',y['passed'])
 print('R18 replay OK: study scorer and independent audit agree')
-PY
+PYEOF

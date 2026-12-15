@@ -34,6 +34,8 @@ def build(out,extra_dirs=()):
     (out/'engine'/'bench').mkdir(parents=True)
     (out/'engine'/'czengine').mkdir(parents=True)
     for rel in ('czengine/__init__.py','czengine/complete13.py','czengine/transfer.py',
+                'czengine/semantics.py','czengine/intent.py','czengine/contract.py',
+                'czengine/semantic13.py','czengine/contracts18.py',
                 'czengine/procedures.py','short3.jinja'):
         src=ENGINE/rel
         if src.exists():
@@ -41,6 +43,9 @@ def build(out,extra_dirs=()):
             dst.parent.mkdir(parents=True,exist_ok=True)
             shutil.copy2(src,dst)
     bench_files=('guard18.py','run18.py','score18.py','audit18.py','novelty18.py','draw18.py',
+                 'score13.py','score12.py','study13.py','trial12.py','select12.py','measure11.py',
+                 'result10.py','intent8.py','transfer7.py','diag9.py','gate2.py','draw10.py',
+                 'draw12.py','draw13.py','draw15.py','freeze10.py','freeze11.py','audit10.py',
                  'fixture18.py','fixture_dev18.py','fixture_profiles18.py','resource18.py',
                  'regression18.py','failures18.py','diag18.py','diag_regression18.py',
                  'diag_suites18.py','diag_language18.py','gate_log18.json','replay18.sh',
