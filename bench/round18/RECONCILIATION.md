@@ -53,3 +53,40 @@ The gate outcomes, the rejected-draw archives and every score are unchanged by
 this correction. The archive was rebuilt and re-verified after it: the manifest
 covers every archived file, and the replay from a clean extraction reproduces
 every variant's score.
+
+
+---
+
+## Second addendum — attempt-2 author report, and a self-validation discrepancy
+
+**Dated note, added when the attempt-2 authoring subagent's completion report
+arrived. Nothing changes a score, a decision row, a fixture file or the
+accepted draw.**
+
+| File | Author-reported SHA-256 | Locally computed SHA-256 | Match |
+|---|---|---|---|
+| `source18b.json` (validation attempt 2, rejected) | `c81bb0c2…` | `c81bb0c2…` | **yes** |
+
+The delivered file matches the digest pinned in the attempt-2 rejection record,
+and the archived rejected copy is byte-identical to the delivered file.
+
+**A more important finding than the digest.** The attempt-2 author's completion
+report asserted two things about its own file:
+
+- "every four-word opening is unique (max share 1, zero collisions)"
+- "no reused rejected/near-duplicate sentences or discouraged openings"
+
+The gate rejected that file for **one exact normalized duplicate** — ID 101 in
+the `polar` stratum, `does aa fall short of bb`, which matched a prompt already
+present in the historical reference pool. The author's own validation therefore
+did not catch what the gate caught.
+
+This is not an accusation against the author. It is a demonstration of why the
+gate is code rather than a request to an author: an author asked to validate its
+own output against a reference pool it cannot see will reliably report success,
+because it has no way to know the pool's contents. **Author self-validation is
+not evidence of novelty.** The independent, locally computed gate is.
+
+The rule adopted in R17 and applied throughout R18 — every digest computed
+locally from the delivered file, every novelty claim checked by the gate, never
+by the author — is the correct rule and is retained.
