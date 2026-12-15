@@ -13,7 +13,18 @@
    "author_reported_sha256": "65133309e161ee8678b41e75bbada45c33ec2efcd55379e9b65ad0d096953eed",
    "sha256_source": "computed locally from the delivered file",
    "digest_matches_author_report": false,
-   "note": "The author reported a digest that does not match the delivered file. The locally computed digest is authoritative and is the one pinned in the rejection record."
+   "note": "Two author reports gave different digests for the same file, and neither matches the delivered file. The file on disk is unchanged (same mtime, same digest) since it was rejected. The locally computed digest is authoritative and is the one pinned in the rejection record; author-reported digests are not used anywhere.",
+   "author_reported_digests": [
+    {
+     "digest": "65133309e161ee8678b41e75bbada45c33ec2efcd55379e9b65ad0d096953eed",
+     "matches_delivered_file": false
+    },
+    {
+     "digest": "3a493d02f26dd3fdc7ee74f46fa4c8c6c990b334a5cdf95510b585aaa9960d7d",
+     "matches_delivered_file": false
+    }
+   ],
+   "delivered_file_unchanged_since_rejection": true
   },
   {
    "attempt": 2,
