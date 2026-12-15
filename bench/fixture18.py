@@ -6,6 +6,12 @@ descending readings (South is lower) and near-equal readings. The profile
 rotates with the seeded draw, and every numeric expectation comes from an
 independent SQL query, never from the interpreter.
 
+The stratum layout is frozen in PROTOCOL18.md, so the expected output set for
+each position is derived from the layout rather than taken from the author.
+The author's own `kind` label is checked against the layout for every prompt;
+if the author stated an `op` label it is checked too. A mismatch is an error,
+never a silent correction.
+
 The overlap file records, for every prompt, the nearest historical prompt and
 its similarity, so the novelty analysis can be re-run from the archive.
 """
@@ -29,12 +35,18 @@ SEED=18081
 PROFILES=('ascending','descending','near-equal')
 
 
+def layout():
+    out=[]
+    for kind,n,op in STRATA: out.extend((kind,op) for _ in range(n))
+    return out
+
+
 def validate(x):
-    if not isinstance(x,dict) or set(x)!={'id','kind','q','op','why'}: raise ValueError('fields')
+    if not isinstance(x,dict): raise ValueError('not an object')
+    if not {'id','kind','q','why'}<=set(x): raise ValueError('fields')
     if type(x['id']) is not int or not 1<=x['id']<=200: raise ValueError('id')
-    if not all(isinstance(x[k],str) and x[k].strip() for k in ('kind','q','op','why')): raise ValueError('text')
+    if not all(isinstance(x[k],str) and x[k].strip() for k in ('kind','q','why')): raise ValueError('text')
     if x['kind'] not in KINDS: raise ValueError('kind')
-    if x['op'] not in PLANS: raise ValueError('op')
     q=x['q']
     if (q.count('{A}')!=1 or q.count('{B}')!=1 or q.index('{A}')>=q.index('{B}') or
             q.count('{')!=2 or q.count('}')!=2): raise ValueError('placeholders')
@@ -46,12 +58,12 @@ def build(source,folder):
     if not isinstance(items,list) or len(items)!=120: raise ValueError('size')
     for x in items: validate(x)
     if {x['id'] for x in items}!=set(range(1,121)): raise ValueError('ids')
-    plan=[]
-    for kind,n,op in STRATA: plan.extend((kind,op) for _ in range(n))
+    plan=layout()
     seen=set(); rng=random.Random(SEED); inputs=[]; labels={}; profiles={}
     for x in sorted(items,key=lambda r:r['id']):
         i=x['id']; kind,op=plan[i-1]
-        if x['kind']!=kind or x['op']!=op: raise ValueError('stratum '+str(i))
+        if x['kind']!=kind: raise ValueError('stratum '+str(i))
+        if 'op' in x and x['op']!=op: raise ValueError('op '+str(i))
         name='V%03d'%i; q=x['q'].format(A='North',B='South')
         if q in seen: raise ValueError('duplicate '+name)
         seen.add(q)
@@ -74,7 +86,10 @@ def build(source,folder):
             "case when (select value from stock where site='North' and state='verified')"
             "<(select value from stock where site='South' and state='verified')"
             " then 'North' else 'South' end").fetchone()
-        values=con.execute("select value from stock where state='verified' order by site desc").fetchall()
+        # North first, then South. This is the pair-of-readings order fixed by
+        # the R13-R17 frozen suites; the engine's contract is site order, not
+        # magnitude order.
+        values=con.execute("select value from stock where state='verified' order by site asc").fetchall()
         con.close()
         v=[values[0][0],values[1][0]]
         result={'gap':[gap,'units'],'smaller':[namev,'name'],'values':[v,'units']}

@@ -19,9 +19,9 @@ def transitions(a_rows,b_rows,keys):
 
 if __name__=='__main__':
     root=Path(sys.argv[1]);folder=Path(sys.argv[2]);variants=sys.argv[3:]
-    report=compare(root,results={v:json.loads((folder/(v+'.json')).read_text()) for v in variants},
-                   variants=variants)
+    results={v:json.loads((folder/(v+'.json')).read_text()) for v in variants}
+    report=compare(root,results,variants)
     keys=json.loads((root/'oracle.json').read_text())
-    rows={v:json.loads((folder/(v+'.json')).read_text())['rows'] for v in variants}
+    rows={v:results[v]['rows'] for v in variants}
     report['transitions']={v:transitions(rows['A'],rows[v],keys) for v in variants if v!='A'}
     print(json.dumps(report,sort_keys=True,indent=1))

@@ -82,7 +82,7 @@ def main(root,folder,variants):
         assert len(rows)==len(questions)==len(oracle)
         assert {r['id'] for r in rows}==set(oracle)
         for r in rows:
-            assert r['arm']=='local' and r['calls']==0
+            assert r['calls']==0 and r['variant']==v
             q=next(x for x in questions if x['id']==r['id'])
             assert r['q']==q['q']
         report[v]={'all':score(rows,questions,oracle),

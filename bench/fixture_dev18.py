@@ -52,7 +52,8 @@ def build(source,folder):
             "case when (select value from stock where site='North' and state='verified')"
             "<(select value from stock where site='South' and state='verified')"
             " then 'North' else 'South' end").fetchone()
-        values=con.execute("select value from stock where state='verified' order by site desc").fetchall()
+        # North first, then South, matching the frozen R13-R17 contract.
+        values=con.execute("select value from stock where state='verified' order by site asc").fetchall()
         con.close()
         v=[values[0][0],values[1][0]]
         result={'gap':[gap,'units'],'smaller':[namev,'name'],'values':[v,'units']}

@@ -17,11 +17,13 @@ def main(root):
     root=Path(root)
     labels=json.loads((root/'oracle.json').read_text())
     profiles=Counter(v['profile'] for v in labels.values())
-    lower=Counter(v['outputs']['smaller'][0] for v in labels.values() if v['outputs'])
+    lower=Counter(v['outputs']['smaller'][0] for v in labels.values()
+                  if 'smaller' in v.get('outputs',{}))
     print('profiles:',dict(profiles))
     print('lower site distribution:',dict(lower))
     # confirm every answerable case has a non-degenerate answer
-    degenerate=[i for i,v in labels.items() if v['outputs'] and v['outputs'].get('gap',[0])[0]==0]
+    degenerate=[i for i,v in labels.items()
+                if 'gap' in v.get('outputs',{}) and v['outputs']['gap'][0]==0]
     print('zero-gap answerable cases:',degenerate)
     gaps=[v['outputs']['gap'][0] for v in labels.values() if v['outputs'] and 'gap' in v['outputs']]
     print('gap values: min',min(gaps),'max',max(gaps),'distinct',len(set(gaps)))

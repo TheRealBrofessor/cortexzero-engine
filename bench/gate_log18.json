@@ -147,5 +147,29 @@
    "unsupported": 16,
    "values": 10
   }
+ },
+ {
+  "attempt": 4,
+  "digest": "795abcbb16604ed71099f9e1a292e423d1b25505e1372c162f7905e7820363cd",
+  "exact_ids": [],
+  "file": "source18d.json",
+  "near_ids": [
+   9
+  ],
+  "note": "Accepted. Zero exact normalized duplicates, one near-duplicate (0.83% of the draw), two shared four-word openings, no stratum over 40%. The author omitted the redundant \"op\" field; it is derived from the predeclared stratum layout frozen in PROTOCOL18.md and the derivation is recorded in the fixture builder.",
+  "passed": true,
+  "reasons": [],
+  "reference_prompts": 1036,
+  "scored": true,
+  "strata": {
+   "gap": 16,
+   "gap-values": 16,
+   "output-choice": 16,
+   "polar": 14,
+   "smaller": 16,
+   "smaller-gap": 16,
+   "unsupported": 16,
+   "values": 10
+  }
  }
 ]
