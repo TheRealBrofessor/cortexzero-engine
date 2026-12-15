@@ -6,6 +6,12 @@ structure records every decision so a reader can audit the interpretation.
 
 A compound request yields several independent obligations. The interpreter
 never collapses them into the first one it recognises.
+
+Classification is distributional where it can be. An unrecognised token in the
+request slot is a request marker, because a request marker cannot change which
+output is requested. An unrecognised token next to a known output noun is a
+modifier, because a modifier cannot change the output kind either. Only the
+output kinds themselves must be positively recognised.
 """
 from dataclasses import dataclass, field
 import re
@@ -44,25 +50,36 @@ class Intent:
         return frozenset(o.kind for o in self.obligations)
 
     def explain(self):
-        return {'status':self.status,'intent':self.intent,'obligations':[o.kind for o in self.obligations],
+        return {'status':self.status,'intent':self.intent,
+                'obligations':[o.kind for o in self.obligations],
                 'trace':list(self.trace),'notes':list(self.notes)}
 
 
-# ------------------------------------------------------------------ helpers
+# ------------------------------------------------------------------ patterns
 CHOICE_MARKERS = (
-    r'(?:which|what)\s+(?:one|output|of\s+them)\s+(?:do|would|will)\s+you',
-    r'do\s+you\s+(?:want|prefer|choose|pick|select)',
-    r'would\s+you\s+rather',
-    r'whichever\s+(?:output|one|you)',
-    r'you\s+(?:choose|decide|pick)',
-    r'(?:pick|choose|select)\s+(?:one|between)',
-    r'(?:either|whichever)[^?.]*(?:gap|values?|readings?|figures?|smaller|lower)',
+    r'\b(?:which|what)\s+(?:one|output|of\s+them)\s+(?:do|would|will)\s+you\b',
+    r'\bdo\s+you\s+(?:want|prefer|choose|pick|select)\b',
+    r'\bwould\s+you\s+rather\b',
+    r'\bwhichever\s+(?:output|one|you)\b',
+    r'\byou\s+(?:choose|decide|pick)\b',
+    r'\b(?:pick|choose|select)\s+(?:one|between)\b',
+    r'\b(?:either|whichever)\b[^?.]*\b(?:gap|values?|readings?|figures?|smaller|lower)\b',
 )
 
 INVERTED_PAIR = re.compile(
     r'\b(?:is|are|was|were)\s+(?:it\s+)?(?:north\s+or\s+south|south\s+or\s+north)\b')
 
 ENTITY = re.compile(r'\b(?:north|south)\b', re.I)
+SITE_BOUND = re.compile(r'\b(?:at|for|of|from)\s+(?:north|south)\b')
+PAIR_COORDINATOR = re.compile(r'\b(?:and|plus|alongside|together\s+with)\s+(?:the\s+)?'
+                              r'(?:both|two|their|individual|respective|recorded|original|raw|current|actual|measured)?\s*'
+                              r'(?:values?|readings?|figures?|numbers?|amounts?|quantities|measurements?|counts?|levels?|scores?|sizes?)\b')
+# "or" between two different output kinds is an output choice, not a union.
+OUTPUT_DISJUNCTION = re.compile(
+    r'\b(?:gap|difference|distance|separation|spread|magnitude|interval|values?|readings?|figures?|numbers?|'
+    r'amounts?|quantities|measurements?|smaller|lower|lesser)\b[^?.]{0,40}?\bor\b[^?.]{0,40}?'
+    r'\b(?:gap|difference|distance|separation|spread|magnitude|interval|values?|readings?|figures?|numbers?|'
+    r'amounts?|quantities|measurements?|smaller|lower|lesser)\b')
 
 
 def _text(q):
@@ -71,6 +88,49 @@ def _text(q):
 
 def _has(q,*patterns):
     return any(re.search(p,q,re.I) for p in patterns)
+
+
+def _classify(words,trace):
+    """Assign a role to every token using class membership, then positional repair."""
+    roles=[]
+    for w in words:
+        if w in ('north','south'): role='entity'
+        elif w in S.NEGATION: role='negation'
+        elif S.is_gap_word(w): role='gap-output'
+        elif S.is_value_word(w): role='value-output'
+        elif S.is_lower_word(w): role='lower-output'
+        elif S.is_upper_word(w): role='upper-output'
+        elif w in S.UNSUPPORTED_ATTRIBUTE: role='unsupported-attribute'
+        elif w in S.UNSUPPORTED_ARITHMETIC: role='unsupported-arithmetic'
+        elif w in S.COMPARATIVE_DIRECTION: role='directional'
+        elif w in S.POLAR_PREDICATE: role='polar-predicate'
+        elif w in S.AUXILIARY: role='auxiliary'
+        elif w in S.CONJUNCTION: role='conjunction'
+        elif w in S.DETERMINER: role='determiner'
+        elif w in S.PREPOSITION: role='preposition'
+        elif w in S.PRONOUN: role='pronoun'
+        elif w in S.POLITENESS: role='politeness'
+        elif w in S.SELECTION: role='selection'
+        elif w in S.REQUEST_MARKERS: role='request-marker'
+        else: role='unknown'
+        roles.append(role)
+    # Positional repair: an unknown token in the request slot is a request
+    # marker; an unknown token directly before an output noun is a modifier.
+    for i,(w,role) in enumerate(zip(words,roles)):
+        if role!='unknown': continue
+        before_output=any(roles[j] in ('gap-output','value-output','lower-output','upper-output')
+                          for j in range(i+1,min(i+4,len(words))))
+        after_output=any(roles[j] in ('gap-output','value-output','lower-output','upper-output')
+                         for j in range(max(0,i-3),i))
+        if i<=1 and not before_output:
+            roles[i]='request-marker'
+        elif before_output or after_output:
+            roles[i]='modifier'
+        else:
+            roles[i]='filler'
+    for w,role in zip(words,roles):
+        trace.add(w,role)
+    return roles
 
 
 def interpret(q):
@@ -85,42 +145,27 @@ def interpret(q):
     if not words:
         return Intent(status='out-of-scope',intent='unknown',reason='empty',trace=())
 
-    # ---- entities -------------------------------------------------------
     entities=tuple(m.group(0).lower() for m in ENTITY.finditer(text))
     if len(entities)<2 or set(entities)!={'north','south'}:
         trace.note('entities: expected both north and south')
         return Intent(status='out-of-scope',intent='unknown',reason='entity-scope',
                       entities=entities,trace=tuple(trace.explain()),notes=tuple(trace.notes))
-    for w in words:
-        if w in ('north','south'): trace.add(w,'entity')
-        elif w in S.NEGATION: trace.add(w,'negation')
-        elif S.is_gap_word(w): trace.add(w,'gap-output')
-        elif S.is_value_word(w): trace.add(w,'value-output')
-        elif S.is_lower_word(w): trace.add(w,'lower-output')
-        elif S.is_upper_word(w): trace.add(w,'upper-output')
-        elif w in S.UNSUPPORTED_ATTRIBUTE: trace.add(w,'unsupported-attribute')
-        elif w in S.UNSUPPORTED_ARITHMETIC: trace.add(w,'unsupported-arithmetic')
-        elif w in S.COMPARATIVE_DIRECTION: trace.add(w,'directional')
-        elif w in S.AUXILIARY: trace.add(w,'auxiliary')
-        elif w in S.CONJUNCTION: trace.add(w,'conjunction')
-        elif w in S.DETERMINER: trace.add(w,'determiner')
-        elif w in S.PREPOSITION: trace.add(w,'preposition')
-        elif w in S.PRONOUN: trace.add(w,'pronoun')
-        elif w in S.POLITENESS: trace.add(w,'politeness')
-        elif w in S.REQUEST_MARKERS: trace.add(w,'request-marker')
-        else: trace.add(w,'unknown')
+    roles=_classify(words,trace)
 
-    obligations=[]; unsupported=[]; notes=list(trace.notes)
+    def tokens_of(role):
+        return [t for t in trace.tokens if t.role==role]
+
+    notes=list(trace.notes)
 
     # ---- refusals that outrank any output --------------------------------
-    negations=[t for t in trace.tokens if t.role=='negation']
+    negations=tokens_of('negation')
     if negations:
         trace.note('negation present')
         return Intent(status='unsupported',intent='negated',entities=entities,polarity='negated',
                       reason='negated request',unsupported=tuple(sorted({t.text for t in negations})),
                       trace=tuple(trace.explain()),notes=tuple(notes))
-    attributes=[t for t in trace.tokens if t.role=='unsupported-attribute']
-    arithmetic=[t for t in trace.tokens if t.role=='unsupported-arithmetic']
+    attributes=tokens_of('unsupported-attribute')
+    arithmetic=tokens_of('unsupported-arithmetic')
     if attributes or arithmetic:
         found=tuple(sorted({t.text for t in attributes+arithmetic}))
         trace.note('unsupported attribute or arithmetic')
@@ -129,35 +174,37 @@ def interpret(q):
                       trace=tuple(trace.explain()),notes=tuple(notes))
 
     # ---- output-choice ambiguity ------------------------------------------
-    if _has(raw,*CHOICE_MARKERS):
+    if _has(raw,*CHOICE_MARKERS) or OUTPUT_DISJUNCTION.search(text):
         trace.note('output choice left to the assistant')
         return Intent(status='ambiguous',intent='choice',entities=entities,output_choice=True,
                       reason='output choice',trace=tuple(trace.explain()),notes=tuple(notes))
 
-    # ---- polar propositions ------------------------------------------------
-    # A yes/no proposition has an auxiliary and no output obligation. An
-    # inverted pair question ("Is it North or South that is lower?") is an
-    # entity choice, not a proposition, so it is handled first.
-    inverted=INVERTED_PAIR.search(text)
-    lower_words=[t for t in trace.tokens if t.role=='lower-output']
-    if inverted and lower_words:
+    gap_words=tokens_of('gap-output')
+    value_words=tokens_of('value-output')
+    lower=tokens_of('lower-output')
+    upper=tokens_of('upper-output')
+    directional=tokens_of('directional')
+    polar_predicate=tokens_of('polar-predicate')
+    auxiliary=tokens_of('auxiliary')
+
+    # ---- inverted entity choice -------------------------------------------
+    # "Is it North or South that is lower?" asks which one, not a yes/no
+    # answer. It is handled before the proposition rule.
+    if INVERTED_PAIR.search(text) and lower:
         trace.note('inverted entity choice')
-        obligations.append(Obligation('smaller','inverted-pair','inverted entity choice'))
         return Intent(status='understood',intent='compare',entities=entities,
-                      obligations=tuple(obligations),comparative='lower',
-                      trace=tuple(trace.explain()),notes=tuple(notes))
-    aux=[t for t in trace.tokens if t.role=='auxiliary']
-    if aux and not [t for t in trace.tokens if t.role in ('gap-output','value-output','lower-output')]:
+                      obligations=(Obligation('smaller','inverted-pair','inverted entity choice'),),
+                      comparative='lower',trace=tuple(trace.explain()),notes=tuple(notes))
+
+    # ---- yes/no propositions -----------------------------------------------
+    # An auxiliary with a polar predicate, or an auxiliary with no output
+    # obligation at all, is a proposition rather than a request.
+    if auxiliary and (polar_predicate or not (gap_words or value_words or lower)):
         trace.note('yes/no proposition')
         return Intent(status='ambiguous',intent='proposition',entities=entities,
                       reason='polar proposition',trace=tuple(trace.explain()),notes=tuple(notes))
 
-    # ---- output obligations ------------------------------------------------
-    gap_words=[t for t in trace.tokens if t.role=='gap-output']
-    value_words=[t for t in trace.tokens if t.role=='value-output']
-    lower=[t for t in trace.tokens if t.role=='lower-output']
-    upper=[t for t in trace.tokens if t.role=='upper-output']
-    directional=[t for t in trace.tokens if t.role=='directional']
+    # ---- out-of-scope comparisons -------------------------------------------
     if upper and not lower:
         trace.note('upper-site request is not supported')
         return Intent(status='unsupported',intent='compare',entities=entities,comparative='upper',
@@ -168,10 +215,12 @@ def interpret(q):
         return Intent(status='unsupported',intent='compare',entities=entities,comparative='upper',
                       reason='directional request',unsupported=tuple(sorted({t.text for t in directional})),
                       trace=tuple(trace.explain()),notes=tuple(notes))
+
+    obligations=[]
     if lower:
         # A lower-site request must name the entity or use a selection noun.
-        names=[t for t in trace.tokens if t.text in
-               ('which','who','whom','whose','name','identify','entity','site','one','record','lesser','lower','smaller')]
+        names=[t for t in trace.tokens if t.role=='selection' or t.role=='modifier' and t.text in
+               ('lower','smaller','lesser','lowest','smallest','minimum','minimal','least')]
         if not names:
             trace.note('lower request without a name noun')
             return Intent(status='ambiguous',intent='compare',entities=entities,comparative='lower',
@@ -180,11 +229,8 @@ def interpret(q):
         obligations.append(Obligation('smaller','lower-output','name of the lower site'))
     if gap_words:
         # A difference request must ask for a magnitude.
-        magnitude=[t for t in trace.tokens if t.text in
-                   ('how','what','absolute','unsigned','calculate','compute','quantify','determine','find','give',
-                    'tell','show','report','state','include','return','list','provide','get','say','display',
-                    'specify','work','measure','need','want','difference','gap','estimate','assess','establish',
-                    'ascertain','resolve','judge','quantify','value','values')]
+        magnitude=[t for t in trace.tokens if t.role in ('request-marker','selection','modifier')
+                   and t.text not in ('lower','smaller','lesser','lowest','smallest','minimum','minimal','least')]
         if not magnitude:
             trace.note('difference request without a magnitude marker')
             return Intent(status='ambiguous',intent='measure',entities=entities,
@@ -192,13 +238,20 @@ def interpret(q):
                           trace=tuple(trace.explain()),notes=tuple(notes))
         obligations.append(Obligation('gap','gap-output','unsigned difference'))
     if value_words:
-        # A pair of readings must be requested as a pair, not bound to one site.
+        # A plural bound to a single site names an operand. A coordinated or
+        # modified plural asks for both readings.
         bound=False
         for i,t in enumerate(trace.tokens):
             if t.role!='value-output': continue
-            following=' '.join(x.text for x in trace.tokens[i+1:i+4])
-            if re.match(r'^(?:at|for|of|from)\s+(?:north|south)\b',following): bound=True
-        if bound:
+            following=' '.join(x.text for x in trace.tokens[i+1:i+5])
+            match=SITE_BOUND.match(following)
+            if not match: continue
+            # "values for North and South" covers both records; "the readings at
+            # North" names one operand.
+            rest=following[match.end():]
+            if 'south' in rest or 'north' in rest: continue
+            bound=True
+        if bound and not PAIR_COORDINATOR.search(text):
             trace.note('plural bound to a single site is an operand')
             value_words=[]
         else:
@@ -208,6 +261,6 @@ def interpret(q):
         trace.note('no output obligation recognised')
         return Intent(status='ambiguous',intent='unknown',entities=entities,
                       reason='no output selected',trace=tuple(trace.explain()),notes=tuple(notes))
-    return Intent(status='understood',intent='measure' if gap_words else ('compare' if lower else 'enumerate'),
-                  entities=entities,obligations=tuple(obligations),
+    intent='measure' if gap_words else ('compare' if lower else 'enumerate')
+    return Intent(status='understood',intent=intent,entities=entities,obligations=tuple(obligations),
                   comparative='lower' if lower else '',trace=tuple(trace.explain()),notes=tuple(notes))
