@@ -105,7 +105,13 @@ def decompose(q):
     # word is an entity choice, not a yes/no proposition: "Is it North or South
     # that is lower?" asks which one is lower. The candidate must be the site
     # pair itself; a yes/no question with no candidates stays out of scope.
-    inverted=re.search(r'\b(?:is|are|was|were)\s+(?:it\s+)?(?:north\s+or\s+south|south\s+or\s+north)\b',text)
+    # R17B: the candidate pair and the comparison phrase are matched together.
+    # "Is it North or South that has the smaller value?" is the same entity
+    # choice as "Is it North or South that is lower?", not a yes/no proposition.
+    # An inverted question with no comparison phrase stays out of scope.
+    inverted=re.search(
+        r'\b(?:is|are|was|were)\s+(?:it\s+)?(?:north\s+or\s+south|south\s+or\s+north)'
+        r'(?:\s+\w+){0,3}?\s+(?:lower|smaller|lesser|lowest|smallest|minimum|fewest|least|minimal)\b',text)
     if (inverted and bag & (LOW|WEAK_LOW)
             and not re.search(r'\b(?:more|less|greater|bigger|larger|higher)\b',text)):
         # An inverted entity choice names its candidates, so it satisfies the
@@ -167,7 +173,10 @@ def decompose(q):
     if OUTPUT_CHOICE.search(text) and not (lower and tokens.count('or') == 1 and
                                            'north or south' in text):
         return reject
-    if re.search(r'\b(?:the |its |a )?(?:lower|smaller|lesser|lowest) '+QUANT+r'\b',text) and not bag & {'which','who','name','identify','entity','site'}:
+    # R17B: in an inverted entity choice the comparison phrase describes which
+    # candidate is lower; the user still wants the name, not the quantity.
+    if (re.search(r'\b(?:the |its |a )?(?:lower|smaller|lesser|lowest) '+QUANT+r'\b',text)
+            and not bag & {'which','who','name','identify','entity','site'} and not inverted):
         return reject
     if lower and re.search(r'\b(?:and|also|plus|then) (?:give |report |show |state |tell me )?(?:the )?(?:smaller |lower )?(?:reading|value|amount|number)\b',text):
         return reject
