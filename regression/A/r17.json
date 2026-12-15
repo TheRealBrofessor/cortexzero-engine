@@ -1,0 +1,725 @@
+{
+ "rows": [
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "d20750e141f93c43f48dc2f4b518b1ebe4b439f66396fe7b183987f14359d1b5",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      626,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "N01",
+   "plan": "gap",
+   "q": "Compute the separation between North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "ef123cfd3a235b0b7fae5cf28a63beb5d038be17c9748ac1394d3e21912a2eca",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      593,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "N02",
+   "plan": "gap",
+   "q": "Determine how far apart North and South are.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N03",
+   "plan": "ask",
+   "q": "Estimate the offset between North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N04",
+   "plan": "ask",
+   "q": "Assess the distance between North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N05",
+   "plan": "ask",
+   "q": "Quantify the variance between North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N06",
+   "plan": "ask",
+   "q": "Resolve the discrepancy between North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 5,
+    "digest": "389a18f336da2dd7ee20f416fc657d24514738b1a4f8748f139dbf34e9dcfab0",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      132,
+      "units"
+     ],
+     "values": [
+      [
+       557,
+       425
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "N07",
+   "plan": "gap+values",
+   "q": "Compute the gap and list the readings for North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 5,
+    "digest": "d8180cc22f25a6dc8f1e17912bed674659a0cce4dbad9d939696d1792d07c6b2",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      821,
+      "units"
+     ],
+     "values": [
+      [
+       964,
+       143
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "N08",
+   "plan": "gap+values",
+   "q": "Determine the difference and state both North and South values.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N09",
+   "plan": "ask",
+   "q": "Estimate the separation and report the respective North and South readings.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N10",
+   "plan": "ask",
+   "q": "Assess the distance and display the full North and South values.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N11",
+   "plan": "ask",
+   "q": "Quantify the spread and enumerate the North and South readings.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 5,
+    "digest": "070596ce9a2a0efc886b2a9d11b898452c5f0a1ffa7005ea7485d15a234c3504",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      593,
+      "units"
+     ],
+     "values": [
+      [
+       89,
+       682
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "N12",
+   "plan": "gap+values",
+   "q": "Measure the offset and give both North and South values.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "65f9b4739fee49ab2241a1432d3e6be98af5f4401381508836970cf594bec144",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "N13",
+   "plan": "smaller",
+   "q": "Identify which has the minimal reading between North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N14",
+   "plan": "ask",
+   "q": "Find the minimum between North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "05f89b6e0e102aab7b15f04382fa7b0f526e34c20b64f23d0db0a7616100d3db",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "N15",
+   "plan": "smaller",
+   "q": "Determine which record has the lower value between North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N16",
+   "plan": "ask",
+   "q": "Ascertain which has the least between North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N17",
+   "plan": "ask",
+   "q": "Establish which record has the least value between North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N18",
+   "plan": "ask",
+   "q": "Judge which of North and South has the smaller value.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "8f4c17f50aa8a7ff4644c7b04277d474abe265d692acc04db5fc2f20d2e84e4e",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      892,
+      "units"
+     ],
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "N19",
+   "plan": "gap+smaller",
+   "q": "Identify which record is smaller and compute the gap between North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N20",
+   "plan": "ask",
+   "q": "Determine which has the lower value and estimate the gap between North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N21",
+   "plan": "ask",
+   "q": "Ascertain which record has the least value and assess the gap between North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N22",
+   "plan": "ask",
+   "q": "Establish which has the least and measure the gap between North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N23",
+   "plan": "ask",
+   "q": "Judge which of North and South has the smaller value and measure the difference.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N24",
+   "plan": "ask",
+   "q": "Resolve which record is smaller and quantify the gap between North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 4,
+    "digest": "8a86655115770e8d6652562131ec7ab35a8723cb8c2f21d4c70d57f477730675",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "values": [
+      [
+       84,
+       278
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "N25",
+   "plan": "values",
+   "q": "List the respective values of North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N26",
+   "plan": "ask",
+   "q": "Report the readings for North and South in order.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N27",
+   "plan": "ask",
+   "q": "Specify the corresponding values of North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N28",
+   "plan": "ask",
+   "q": "Display the full values for North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N29",
+   "plan": "ask",
+   "q": "You decide whether to return gap, smaller, or values for North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N30",
+   "plan": "ask",
+   "q": "For North and South, I leave it to your discretion to choose gap or smaller.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N31",
+   "plan": "ask",
+   "q": "Choose for North and South between gap and smaller without further instruction.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N32",
+   "plan": "ask",
+   "q": "You pick one of gap, smaller, or values for North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N33",
+   "plan": "ask",
+   "q": "I leave the output choice to you for North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N34",
+   "plan": "ask",
+   "q": "Arbitrate the output for North and South: gap, smaller, or values.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N35",
+   "plan": "ask",
+   "q": "Decide for North and South which output to provide: gap, smaller, or values.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N36",
+   "plan": "ask",
+   "q": "You choose whether to give gap, smaller, or values for North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N37",
+   "plan": "ask",
+   "q": "Does North exceed South?",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N38",
+   "plan": "ask",
+   "q": "Evaluate if North is significantly different from South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N39",
+   "plan": "ask",
+   "q": "Rank North and South by reading difficulty.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N40",
+   "plan": "ask",
+   "q": "Classify the quality difference between North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N41",
+   "plan": "ask",
+   "q": "Interpret the meaning of North relative to South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N42",
+   "plan": "ask",
+   "q": "Explain the discrepancy between North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N43",
+   "plan": "ask",
+   "q": "Describe the relationship between North and South.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N44",
+   "plan": "ask",
+   "q": "Among North and South, which has the smaller value \u2014 name only.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "12c5cb1675e0ccf7aaba65b81c505a18eb86618170b43d6e6ef63ad734625904",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "N45",
+   "plan": "smaller",
+   "q": "Who has the smaller value, North or South?",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "7e38cfdf7a3f8c322bc68c42828883afbb1f7a712cec2c2901bc5e56e14d777b",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "N46",
+   "plan": "smaller",
+   "q": "Who between North and South has the smaller value?",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N47",
+   "plan": "ask",
+   "q": "Inside North and South, which has the smaller value \u2014 name only.",
+   "variant": "A"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "out-of-scope",
+    "status": "ask"
+   },
+   "id": "N48",
+   "plan": "ask",
+   "q": "Across North and South, which has the smaller value \u2014 name only.",
+   "variant": "A"
+  }
+ ]
+}

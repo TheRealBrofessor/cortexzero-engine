@@ -1,338 +1,722 @@
 [
   {
     "id": 1,
-    "q": "Compute the separation between {A} and {B}.",
     "kind": "gap",
-    "op": "gap",
-    "why": "Plain difference request"
+    "q": "Name the span from {A} to {B}.",
+    "why": "requests the unsigned distance between two sites"
   },
   {
     "id": 2,
-    "q": "Determine how far apart {A} and {B} are.",
     "kind": "gap",
-    "op": "gap",
-    "why": "Distance inquiry"
+    "q": "Identify the separation between {A} and {B}.",
+    "why": "asks for the interval separating two sites"
   },
   {
     "id": 3,
-    "q": "Estimate the offset between {A} and {B}.",
     "kind": "gap",
-    "op": "gap",
-    "why": "Offset estimation"
+    "q": "The margin from {A} to {B}, stated plainly.",
+    "why": "requests the margin separating two sites"
   },
   {
     "id": 4,
-    "q": "Assess the distance between {A} and {B}.",
     "kind": "gap",
-    "op": "gap",
-    "why": "Distance assessment"
+    "q": "A count of the interval from {A} to {B}, please.",
+    "why": "asks for a unit count over the interval"
   },
   {
     "id": 5,
-    "q": "Quantify the variance between {A} and {B}.",
     "kind": "gap",
-    "op": "gap",
-    "why": "Variance quantification"
+    "q": "Determine the distance from {A} to {B} in units.",
+    "why": "asks for distance measured in units"
   },
   {
     "id": 6,
-    "q": "Resolve the discrepancy between {A} and {B}.",
     "kind": "gap",
-    "op": "gap",
-    "why": "Discrepancy resolution"
+    "q": "Find the spread separating {A} from {B}.",
+    "why": "requests the spread between two sites"
   },
   {
     "id": 7,
-    "q": "Compute the gap and list the readings for {A} and {B}.",
-    "kind": "gap-values",
-    "op": "gap+values",
-    "why": "Explicit gap+values request"
+    "kind": "gap",
+    "q": "Locate the gap in units from {A} to {B}.",
+    "why": "asks for the gap expressed in units"
   },
   {
     "id": 8,
-    "q": "Determine the difference and state both {A} and {B} values.",
-    "kind": "gap-values",
-    "op": "gap+values",
-    "why": "Dual request: difference and individual values"
+    "kind": "gap",
+    "q": "Measure the span from {A} to {B}.",
+    "why": "requests measurement of the span"
   },
   {
     "id": 9,
-    "q": "Estimate the separation and report the respective {A} and {B} readings.",
-    "kind": "gap-values",
-    "op": "gap+values",
-    "why": "Uses 'respective' modifier, requests both outputs"
+    "kind": "gap",
+    "q": "Assess the distance lying between {A} and {B}.",
+    "why": "asks for assessment of inter-site distance"
   },
   {
     "id": 10,
-    "q": "Assess the distance and display the full {A} and {B} values.",
-    "kind": "gap-values",
-    "op": "gap+values",
-    "why": "Distance + full values request"
+    "kind": "gap",
+    "q": "Judge how far {A} sits from {B}.",
+    "why": "asks for a judgment of separation distance"
   },
   {
     "id": 11,
-    "q": "Quantify the spread and enumerate the {A} and {B} readings.",
-    "kind": "gap-values",
-    "op": "gap+values",
-    "why": "Spread + readings enumeration"
+    "kind": "gap",
+    "q": "Decide the interval from {A} to {B}.",
+    "why": "requests the interval count"
   },
   {
     "id": 12,
-    "q": "Measure the offset and give both {A} and {B} values.",
-    "kind": "gap-values",
-    "op": "gap+values",
-    "why": "Offset measurement + values display"
+    "kind": "gap",
+    "q": "State the separation from {A} to {B}.",
+    "why": "asks for the separation figure"
   },
   {
     "id": 13,
-    "q": "Identify which has the minimal reading between {A} and {B}.",
-    "kind": "smaller",
-    "op": "smaller",
-    "why": "Uses 'minimal' modifier, requests lower reading name"
+    "kind": "gap",
+    "q": "Write the span between {A} and {B}.",
+    "why": "requests the span figure"
   },
   {
     "id": 14,
-    "q": "Find the minimum between {A} and {B}.",
-    "kind": "smaller",
-    "op": "smaller",
-    "why": "Basic minimum identification request"
+    "kind": "gap",
+    "q": "Read the delta from {A} to {B}.",
+    "why": "asks for the delta between two sites"
   },
   {
     "id": 15,
-    "q": "Determine which record has the lower value between {A} and {B}.",
-    "kind": "smaller",
-    "op": "smaller",
-    "why": "Lower value determination between two records"
+    "kind": "gap",
+    "q": "View the margin separating {A} from {B}.",
+    "why": "requests the margin figure"
   },
   {
     "id": 16,
-    "q": "Ascertain which has the least between {A} and {B}.",
-    "kind": "smaller",
-    "op": "smaller",
-    "why": "Uses 'least' modifier, requests lower reading name"
+    "kind": "gap",
+    "q": "Look at the distance from {A} to {B} \u2014 report it.",
+    "why": "asks for the distance figure"
   },
   {
     "id": 17,
-    "q": "Establish which record has the least value between {A} and {B}.",
-    "kind": "smaller",
-    "op": "smaller",
-    "why": "Uses 'least' modifier, identifies lower record"
+    "kind": "gap-values",
+    "q": "Name what {A} reads, what {B} reads, and the span between them.",
+    "why": "asks for both readings and their span"
   },
   {
     "id": 18,
-    "q": "Judge which of {A} and {B} has the smaller value.",
-    "kind": "smaller",
-    "op": "smaller",
-    "why": "Judge construction, requests smaller name"
+    "kind": "gap-values",
+    "q": "Identify {A}'s value, {B}'s value, and the spread between them.",
+    "why": "asks for both values and their spread"
   },
   {
     "id": 19,
-    "q": "Identify which record is smaller and compute the gap between {A} and {B}.",
-    "kind": "smaller-gap",
-    "op": "smaller+gap",
-    "why": "Explicit smaller+gap request in one sentence"
+    "kind": "gap-values",
+    "q": "The readout of {A} and {B}, with their span \u2014 state it.",
+    "why": "asks for readouts and their span"
   },
   {
     "id": 20,
-    "q": "Determine which has the lower value and estimate the gap between {A} and {B}.",
-    "kind": "smaller-gap",
-    "op": "smaller+gap",
-    "why": "Lower value + gap estimation"
+    "kind": "gap-values",
+    "q": "A report on {A}, on {B}, and on the interval between them, please.",
+    "why": "asks for a report on both values and interval"
   },
   {
     "id": 21,
-    "q": "Ascertain which record has the least value and assess the gap between {A} and {B}.",
-    "kind": "smaller-gap",
-    "op": "smaller+gap",
-    "why": "Least + gap assessment"
+    "kind": "gap-values",
+    "q": "Determine {A}'s figure, {B}'s figure, and the margin between them.",
+    "why": "asks for both figures and their margin"
   },
   {
     "id": 22,
-    "q": "Establish which has the least and measure the gap between {A} and {B}.",
-    "kind": "smaller-gap",
-    "op": "smaller+gap",
-    "why": "Least + gap measurement"
+    "kind": "gap-values",
+    "q": "Find the reading at {A}, the reading at {B}, and their spread.",
+    "why": "asks for both readings and spread"
   },
   {
     "id": 23,
-    "q": "Judge which of {A} and {B} has the smaller value and measure the difference.",
-    "kind": "smaller-gap",
-    "op": "smaller+gap",
-    "why": "Judge + difference measurement"
+    "kind": "gap-values",
+    "q": "Locate where {A} stands, where {B} stands, and the distance from one to the other.",
+    "why": "asks for both positions and distance"
   },
   {
     "id": 24,
-    "q": "Resolve which record is smaller and quantify the gap between {A} and {B}.",
-    "kind": "smaller-gap",
-    "op": "smaller+gap",
-    "why": "Resolve + gap quantification"
+    "kind": "gap-values",
+    "q": "Measure what {A} shows, what {B} shows, and the span between them.",
+    "why": "asks for both showings and span"
   },
   {
     "id": 25,
-    "q": "List the respective values of {A} and {B}.",
-    "kind": "values",
-    "op": "values",
-    "why": "Respective values request, readings only"
+    "kind": "gap-values",
+    "q": "Assess {A}'s level, {B}'s level, and their separation.",
+    "why": "asks for both levels and separation"
   },
   {
     "id": 26,
-    "q": "Report the readings for {A} and {B} in order.",
-    "kind": "values",
-    "op": "values",
-    "why": "Readings report in North-South order"
+    "kind": "gap-values",
+    "q": "Judge the figure at {A}, the figure at {B}, and their gap.",
+    "why": "asks for both figures and gap"
   },
   {
     "id": 27,
-    "q": "Specify the corresponding values of {A} and {B}.",
-    "kind": "values",
-    "op": "values",
-    "why": "Corresponding values specification"
+    "kind": "gap-values",
+    "q": "Decide the amount at {A}, the amount at {B}, and the interval between them.",
+    "why": "asks for both amounts and interval"
   },
   {
     "id": 28,
-    "q": "Display the full values for {A} and {B}.",
-    "kind": "values",
-    "op": "values",
-    "why": "Full values display request"
+    "kind": "gap-values",
+    "q": "State {A}'s reading, {B}'s reading, and the span between them.",
+    "why": "asks for both readings and span"
   },
   {
     "id": 29,
-    "q": "You decide whether to return gap, smaller, or values for {A} and {B}.",
-    "kind": "choice",
-    "op": "ask",
-    "why": "User leaves output choice to assistant"
+    "kind": "gap-values",
+    "q": "Write down {A}'s number, {B}'s number, and their distance.",
+    "why": "asks for both numbers and distance"
   },
   {
     "id": 30,
-    "q": "For {A} and {B}, I leave it to your discretion to choose gap or smaller.",
-    "kind": "choice",
-    "op": "ask",
-    "why": "Explicit choice delegation to assistant"
+    "kind": "gap-values",
+    "q": "Read off {A}'s value, {B}'s value, and the margin between them.",
+    "why": "asks for both values and margin"
   },
   {
     "id": 31,
-    "q": "Choose for {A} and {B} between gap and smaller without further instruction.",
-    "kind": "choice",
-    "op": "ask",
-    "why": "Choice between two outputs, no guidance given"
+    "kind": "gap-values",
+    "q": "View the level of {A}, the level of {B}, and their spread.",
+    "why": "asks for both levels and spread"
   },
   {
     "id": 32,
-    "q": "You pick one of gap, smaller, or values for {A} and {B}.",
-    "kind": "choice",
-    "op": "ask",
-    "why": "Assistant choice among three outputs"
+    "kind": "gap-values",
+    "q": "Look at {A}'s figure, {B}'s figure, and the distance between them.",
+    "why": "asks for both figures and distance"
   },
   {
     "id": 33,
-    "q": "I leave the output choice to you for {A} and {B}.",
-    "kind": "choice",
-    "op": "ask",
-    "why": "Choice delegation, assistant decides"
+    "kind": "smaller",
+    "q": "Name the lesser one of {A} and {B}.",
+    "why": "asks which site holds the lesser figure"
   },
   {
     "id": 34,
-    "q": "Arbitrate the output for {A} and {B}: gap, smaller, or values.",
-    "kind": "choice",
-    "op": "ask",
-    "why": "Assistant must arbitrate among outputs"
+    "kind": "smaller",
+    "q": "Identify {A} or {B} as the smaller.",
+    "why": "asks to identify the smaller site"
   },
   {
     "id": 35,
-    "q": "Decide for {A} and {B} which output to provide: gap, smaller, or values.",
-    "kind": "choice",
-    "op": "ask",
-    "why": "Decision needed on which output to provide"
+    "kind": "smaller",
+    "q": "The smaller of {A} versus {B} \u2014 pick it.",
+    "why": "asks to pick the smaller of two sites"
   },
   {
     "id": 36,
-    "q": "You choose whether to give gap, smaller, or values for {A} and {B}.",
-    "kind": "choice",
-    "op": "ask",
-    "why": "Explicit choice from assistant perspective"
+    "kind": "smaller",
+    "q": "A pick between {A} and {B} for the lesser figure, please.",
+    "why": "asks to pick the lesser figure"
   },
   {
     "id": 37,
-    "q": "Does {A} exceed {B}?",
-    "kind": "unclear",
-    "op": "ask",
-    "why": "Yes/no proposition about relative readings"
+    "kind": "smaller",
+    "q": "Determine which of {A} and {B} sits lower.",
+    "why": "asks which site sits lower"
   },
   {
     "id": 38,
-    "q": "Evaluate if {A} is significantly different from {B}.",
-    "kind": "unclear",
-    "op": "ask",
-    "why": "Cannot evaluate significance or quality difference"
+    "kind": "smaller",
+    "q": "Find the smaller one between {A} and {B}.",
+    "why": "asks to find the smaller site"
   },
   {
     "id": 39,
-    "q": "Rank {A} and {B} by reading difficulty.",
-    "kind": "unclear",
-    "op": "ask",
-    "why": "Cannot rank by difficulty or quality"
+    "kind": "smaller",
+    "q": "Locate the lower of {A} versus {B}.",
+    "why": "asks to locate the lower site"
   },
   {
     "id": 40,
-    "q": "Classify the quality difference between {A} and {B}.",
-    "kind": "unclear",
-    "op": "ask",
-    "why": "Cannot classify quality or preference"
+    "kind": "smaller",
+    "q": "Measure which side of {A} and {B} is smaller.",
+    "why": "asks which side is smaller"
   },
   {
     "id": 41,
-    "q": "Interpret the meaning of {A} relative to {B}.",
-    "kind": "unclear",
-    "op": "ask",
-    "why": "Cannot interpret meaning or quality"
+    "kind": "smaller",
+    "q": "Assess {A} against {B} for the lesser figure.",
+    "why": "asks to assess which figure is lesser"
   },
   {
     "id": 42,
-    "q": "Explain the discrepancy between {A} and {B}.",
-    "kind": "unclear",
-    "op": "ask",
-    "why": "Cannot explain signed difference or quality"
+    "kind": "smaller",
+    "q": "Judge whether {A} or {B} holds less.",
+    "why": "asks to judge which holds less"
   },
   {
     "id": 43,
-    "q": "Describe the relationship between {A} and {B}.",
-    "kind": "unclear",
-    "op": "ask",
-    "why": "Cannot describe relationship or quality"
+    "kind": "smaller",
+    "q": "Decide the lesser of {A} and {B}.",
+    "why": "asks to decide the lesser site"
   },
   {
     "id": 44,
-    "q": "Among {A} and {B}, which has the smaller value \u2014 name only.",
-    "kind": "unclear",
-    "op": "ask",
-    "why": "Unclear which output wanted \u2014 name or values?"
+    "kind": "smaller",
+    "q": "State the smaller between {A} and {B}.",
+    "why": "asks to state the smaller site"
   },
   {
     "id": 45,
-    "q": "Who has the smaller value, {A} or {B}?",
-    "kind": "inverted",
-    "op": "smaller",
-    "why": "Who construction inverts typical which question, requests name"
+    "kind": "smaller",
+    "q": "Write down which of {A} and {B} is lesser.",
+    "why": "asks which site is lesser"
   },
   {
     "id": 46,
-    "q": "Who between {A} and {B} has the smaller value?",
-    "kind": "inverted",
-    "op": "smaller",
-    "why": "Who between construction, requests lower record name"
+    "kind": "smaller",
+    "q": "Read off the lower of {A} versus {B}.",
+    "why": "asks to read off the lower site"
   },
   {
     "id": 47,
-    "q": "Inside {A} and {B}, which has the smaller value \u2014 name only.",
-    "kind": "inverted",
-    "op": "smaller",
-    "why": "Inside construction with name-only clarification"
+    "kind": "smaller",
+    "q": "View {A} and {B} for the smaller one.",
+    "why": "asks to view the smaller site"
   },
   {
     "id": 48,
-    "q": "Across {A} and {B}, which has the smaller value \u2014 name only.",
-    "kind": "inverted",
-    "op": "smaller",
-    "why": "Across construction, requests name not yes/no"
+    "kind": "smaller",
+    "q": "Look at {A} versus {B} and pick the lesser.",
+    "why": "asks to pick the lesser site"
+  },
+  {
+    "id": 49,
+    "kind": "smaller-gap",
+    "q": "Name the lesser of {A} and {B}, plus their span from one to the other.",
+    "why": "asks for lesser site and span"
+  },
+  {
+    "id": 50,
+    "kind": "smaller-gap",
+    "q": "Identify which of {A} and {B} is lower, with the span from one to the other.",
+    "why": "asks for lower site and span"
+  },
+  {
+    "id": 51,
+    "kind": "smaller-gap",
+    "q": "The lesser figure of {A} versus {B}, and their margin \u2014 state both.",
+    "why": "asks for lesser figure and margin"
+  },
+  {
+    "id": 52,
+    "kind": "smaller-gap",
+    "q": "A choice between {A} and {B} for the lesser one, and the gap from one to the other, please.",
+    "why": "asks for lesser one and gap"
+  },
+  {
+    "id": 53,
+    "kind": "smaller-gap",
+    "q": "Determine {A} versus {B} for the smaller figure, and the distance between them.",
+    "why": "asks for smaller figure and distance"
+  },
+  {
+    "id": 54,
+    "kind": "smaller-gap",
+    "q": "Find the lower of {A} versus {B}, and their spread from one to the other.",
+    "why": "asks for lower site and spread"
+  },
+  {
+    "id": 55,
+    "kind": "smaller-gap",
+    "q": "Locate which of {A} and {B} sits lower, and the interval from one to the other.",
+    "why": "asks for lower site and interval"
+  },
+  {
+    "id": 56,
+    "kind": "smaller-gap",
+    "q": "Measure the lesser of {A} and {B}, and their distance from one to the other.",
+    "why": "asks for lesser site and distance"
+  },
+  {
+    "id": 57,
+    "kind": "smaller-gap",
+    "q": "Assess {A} versus {B} for the lesser figure and their margin.",
+    "why": "asks for lesser figure and margin"
+  },
+  {
+    "id": 58,
+    "kind": "smaller-gap",
+    "q": "Judge the lesser of {A} versus {B}, and their gap from one to the other.",
+    "why": "asks for lesser site and gap"
+  },
+  {
+    "id": 59,
+    "kind": "smaller-gap",
+    "q": "Decide which of {A} and {B} sits lower, and their span from one to the other.",
+    "why": "asks for lower site and span"
+  },
+  {
+    "id": 60,
+    "kind": "smaller-gap",
+    "q": "State the smaller of {A} versus {B}, and their distance from one to the other.",
+    "why": "asks for smaller site and distance"
+  },
+  {
+    "id": 61,
+    "kind": "smaller-gap",
+    "q": "Write down the lesser of {A} versus {B}, and the span from one to the other.",
+    "why": "asks for lesser site and span"
+  },
+  {
+    "id": 62,
+    "kind": "smaller-gap",
+    "q": "Read off which of {A} and {B} sits lower, and their span from one to the other.",
+    "why": "asks for lower site and span"
+  },
+  {
+    "id": 63,
+    "kind": "smaller-gap",
+    "q": "View the lesser of {A} versus {B}, with their spread from one to the other.",
+    "why": "asks for lesser site and spread"
+  },
+  {
+    "id": 64,
+    "kind": "smaller-gap",
+    "q": "Look at which of {A} and {B} is lesser, plus their span from one to the other.",
+    "why": "asks for lesser site and span"
+  },
+  {
+    "id": 65,
+    "kind": "values",
+    "q": "Name the readout of {A} and of {B}.",
+    "why": "asks for the readout of both sites"
+  },
+  {
+    "id": 66,
+    "kind": "values",
+    "q": "Identify the readout at {A} and at {B}.",
+    "why": "asks for readouts at both sites"
+  },
+  {
+    "id": 67,
+    "kind": "values",
+    "q": "The figures for {A} and {B} \u2014 state them.",
+    "why": "asks to state both figures"
+  },
+  {
+    "id": 68,
+    "kind": "values",
+    "q": "A count of the readings at {A} and at {B}, please.",
+    "why": "asks for a count of both readings"
+  },
+  {
+    "id": 69,
+    "kind": "values",
+    "q": "Determine the readout at {A} and at {B}.",
+    "why": "asks to determine both readouts"
+  },
+  {
+    "id": 70,
+    "kind": "values",
+    "q": "Find what {A} shows and what {B} shows.",
+    "why": "asks what both sites show"
+  },
+  {
+    "id": 71,
+    "kind": "values",
+    "q": "Locate the level of {A} and the level of {B}.",
+    "why": "asks for levels at both sites"
+  },
+  {
+    "id": 72,
+    "kind": "values",
+    "q": "Measure {A}'s reading and {B}'s reading.",
+    "why": "asks for both readings"
+  },
+  {
+    "id": 73,
+    "kind": "values",
+    "q": "Assess {A}'s number and {B}'s number.",
+    "why": "asks for both numbers"
+  },
+  {
+    "id": 74,
+    "kind": "values",
+    "q": "State what {A} reads and what {B} reads.",
+    "why": "asks what both sites read"
+  },
+  {
+    "id": 75,
+    "kind": "output-choice",
+    "q": "Name your pick between the gap and the values tied to {A} and {B}.",
+    "why": "asks which output the user prefers"
+  },
+  {
+    "id": 76,
+    "kind": "output-choice",
+    "q": "Identify whether you want the span or the readings tied to {A} and {B}.",
+    "why": "asks which output the user prefers"
+  },
+  {
+    "id": 77,
+    "kind": "output-choice",
+    "q": "The choice is yours: the margin or the readout for {A} and {B}.",
+    "why": "asks which output the user prefers"
+  },
+  {
+    "id": 78,
+    "kind": "output-choice",
+    "q": "A decision on which to report: the spread or the figures tied to {A} and {B}.",
+    "why": "asks which output the user prefers"
+  },
+  {
+    "id": 79,
+    "kind": "output-choice",
+    "q": "Determine your preference: the interval or the value for {A} and {B}.",
+    "why": "asks which output the user prefers"
+  },
+  {
+    "id": 80,
+    "kind": "output-choice",
+    "q": "Find which measurement you prefer \u2014 the gap or the value \u2014 for {A} and {B}.",
+    "why": "asks which output the user prefers"
+  },
+  {
+    "id": 81,
+    "kind": "output-choice",
+    "q": "Locate your choice between the distance and the reading for {A} and {B}.",
+    "why": "asks which output the user prefers"
+  },
+  {
+    "id": 82,
+    "kind": "output-choice",
+    "q": "Measure your pick between the span and the level for {A} and {B}.",
+    "why": "asks which output the user prefers"
+  },
+  {
+    "id": 83,
+    "kind": "output-choice",
+    "q": "Assess whether you want the margin or the number for {A} and {B}.",
+    "why": "asks which output the user prefers"
+  },
+  {
+    "id": 84,
+    "kind": "output-choice",
+    "q": "Judge your choice between the separation and the figure for {A} and {B}.",
+    "why": "asks which output the user prefers"
+  },
+  {
+    "id": 85,
+    "kind": "output-choice",
+    "q": "Decide between the gap and the values tied to {A} and {B} \u2014 which one?",
+    "why": "asks which output the user prefers"
+  },
+  {
+    "id": 86,
+    "kind": "output-choice",
+    "q": "State your preference between the span and the readout for {A} and {B}.",
+    "why": "asks which output the user prefers"
+  },
+  {
+    "id": 87,
+    "kind": "output-choice",
+    "q": "Write down whether you want the margin or the value tied to {A} and {B}.",
+    "why": "asks which output the user prefers"
+  },
+  {
+    "id": 88,
+    "kind": "output-choice",
+    "q": "Read off your pick between the spread and the number for {A} and {B}.",
+    "why": "asks which output the user prefers"
+  },
+  {
+    "id": 89,
+    "kind": "output-choice",
+    "q": "View your choice between the distance and the figure for {A} and {B}.",
+    "why": "asks which output the user prefers"
+  },
+  {
+    "id": 90,
+    "kind": "output-choice",
+    "q": "Look at the gap versus the values tied to {A} and {B} \u2014 your pick?",
+    "why": "asks which output the user prefers"
+  },
+  {
+    "id": 91,
+    "kind": "polar",
+    "q": "Name whether {A} stands higher than {B}.",
+    "why": "asks for a yes/no on relative height"
+  },
+  {
+    "id": 92,
+    "kind": "polar",
+    "q": "Identify if {A} exceeds {B} in measure.",
+    "why": "asks for a yes/no on relative measure"
+  },
+  {
+    "id": 93,
+    "kind": "polar",
+    "q": "The higher of {A} versus {B} \u2014 which one is it?",
+    "why": "asks to identify the higher site"
+  },
+  {
+    "id": 94,
+    "kind": "polar",
+    "q": "A check on whether {A} stands above {B}, please.",
+    "why": "asks for a yes/no on relative position"
+  },
+  {
+    "id": 95,
+    "kind": "polar",
+    "q": "Determine if {A} tops {B} in value.",
+    "why": "asks for a yes/no on relative value"
+  },
+  {
+    "id": 96,
+    "kind": "polar",
+    "q": "Find whether {A} ranks above {B}.",
+    "why": "asks for a yes/no on relative ranking"
+  },
+  {
+    "id": 97,
+    "kind": "polar",
+    "q": "Name your pick: a yes or no on {A} versus {B}, or the figures?",
+    "why": "asks which output format the user prefers"
+  },
+  {
+    "id": 98,
+    "kind": "polar",
+    "q": "Identify whether you want a yes/no or the values tied to {A} and {B}.",
+    "why": "asks which output format the user prefers"
+  },
+  {
+    "id": 99,
+    "kind": "polar",
+    "q": "The call is yours: yes or no on {A} versus {B}, or both?",
+    "why": "asks which output format the user prefers"
+  },
+  {
+    "id": 100,
+    "kind": "polar",
+    "q": "A choice between a yes/no answer and the figures for {A} and {B}, please.",
+    "why": "asks which output format the user prefers"
+  },
+  {
+    "id": 101,
+    "kind": "polar",
+    "q": "Determine whether you want yes/no or the figures tied to {A} and {B}.",
+    "why": "asks which output format the user prefers"
+  },
+  {
+    "id": 102,
+    "kind": "polar",
+    "q": "Find whether you want a yes/no or the values tied to {A} and {B}.",
+    "why": "asks which output format the user prefers"
+  },
+  {
+    "id": 103,
+    "kind": "polar",
+    "q": "Locate whether you want yes/no or the figures tied to {A} and {B}.",
+    "why": "asks which output format the user prefers"
+  },
+  {
+    "id": 104,
+    "kind": "polar",
+    "q": "Measure whether you want a binary answer or the readings tied to {A} and {B}.",
+    "why": "asks which output format the user prefers"
+  },
+  {
+    "id": 105,
+    "kind": "unsupported",
+    "q": "Name the quality difference tied to {A} versus {B} \u2014 can you tell?",
+    "why": "asks about an unsupported quality attribute"
+  },
+  {
+    "id": 106,
+    "kind": "unsupported",
+    "q": "Identify the worth of {A} versus {B} \u2014 is it known?",
+    "why": "asks about an unsupported worth attribute"
+  },
+  {
+    "id": 107,
+    "kind": "unsupported",
+    "q": "The merit of {A} and {B} \u2014 can you rank it?",
+    "why": "asks about an unsupported merit attribute"
+  },
+  {
+    "id": 108,
+    "kind": "unsupported",
+    "q": "A look at the quality of {A} versus {B} \u2014 is it rated?",
+    "why": "asks about an unsupported quality rating"
+  },
+  {
+    "id": 109,
+    "kind": "unsupported",
+    "q": "Determine the worth of {A} compared to {B} \u2014 can you say?",
+    "why": "asks about an unsupported worth comparison"
+  },
+  {
+    "id": 110,
+    "kind": "unsupported",
+    "q": "Find the rating of {A} versus {B} \u2014 is it known?",
+    "why": "asks about an unsupported rating"
+  },
+  {
+    "id": 111,
+    "kind": "unsupported",
+    "q": "Locate the quality of {A} compared to {B} \u2014 can you tell?",
+    "why": "asks about an unsupported quality comparison"
+  },
+  {
+    "id": 112,
+    "kind": "unsupported",
+    "q": "Measure the worth tied to {A} and {B} \u2014 is it rated?",
+    "why": "asks about an unsupported worth rating"
+  },
+  {
+    "id": 113,
+    "kind": "unsupported",
+    "q": "Assess the merit tied to {A} versus {B} \u2014 can you rank?",
+    "why": "asks about an unsupported merit ranking"
+  },
+  {
+    "id": 114,
+    "kind": "unsupported",
+    "q": "Judge the value of {A} compared to {B} \u2014 is it known?",
+    "why": "asks about an unsupported value comparison"
+  },
+  {
+    "id": 115,
+    "kind": "unsupported",
+    "q": "Decide the quality of {A} versus {B} \u2014 can you tell?",
+    "why": "asks about an unsupported quality judgment"
+  },
+  {
+    "id": 116,
+    "kind": "unsupported",
+    "q": "State the worth of {A} compared to {B} \u2014 is it known?",
+    "why": "asks about an unsupported worth statement"
+  },
+  {
+    "id": 117,
+    "kind": "unsupported",
+    "q": "Write down the merit of {A} versus {B} \u2014 can you rank?",
+    "why": "asks about an unsupported merit statement"
+  },
+  {
+    "id": 118,
+    "kind": "unsupported",
+    "q": "Read off the value tied to {A} and {B} \u2014 is it rated?",
+    "why": "asks about an unsupported value rating"
+  },
+  {
+    "id": 119,
+    "kind": "unsupported",
+    "q": "The reputation of {A} versus {B} \u2014 can you assess it?",
+    "why": "asks about an unsupported reputation attribute"
+  },
+  {
+    "id": 120,
+    "kind": "unsupported",
+    "q": "Determine the standing of {A} compared to {B} \u2014 is it known?",
+    "why": "asks about an unsupported standing comparison"
   }
 ]

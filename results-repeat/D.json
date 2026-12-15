@@ -1,0 +1,1475 @@
+{
+ "rows": [
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V001",
+   "plan": "ask",
+   "q": "Name the span from North to South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V002",
+   "plan": "ask",
+   "q": "Identify the separation between North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V003",
+   "plan": "ask",
+   "q": "The margin from North to South, stated plainly.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V004",
+   "plan": "ask",
+   "q": "A count of the interval from North to South, please.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V005",
+   "plan": "gap",
+   "q": "Determine the distance from North to South in units.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "9702c1852f54f2e4f9d36abda741e7b8dd96e72807d75e6efba4565fa85ad7fc",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      4,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V006",
+   "plan": "gap",
+   "q": "Find the spread separating North from South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V007",
+   "plan": "ask",
+   "q": "Locate the gap in units from North to South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V008",
+   "plan": "ask",
+   "q": "Measure the span from North to South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V009",
+   "plan": "ask",
+   "q": "Assess the distance lying between North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V010",
+   "plan": "ask",
+   "q": "Judge how far North sits from South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V011",
+   "plan": "ask",
+   "q": "Decide the interval from North to South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "7ee369fe0a2cb082e84ba63fe8834ac92f6c57675da730ac30470192e0d1ffe5",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      5,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V012",
+   "plan": "gap",
+   "q": "State the separation from North to South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V013",
+   "plan": "ask",
+   "q": "Write the span between North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V014",
+   "plan": "ask",
+   "q": "Read the delta from North to South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V015",
+   "plan": "ask",
+   "q": "View the margin separating North from South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V016",
+   "plan": "ask",
+   "q": "Look at the distance from North to South \u2014 report it.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V017",
+   "plan": "ask",
+   "q": "Name what North reads, what South reads, and the span between them.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V018",
+   "plan": "ask",
+   "q": "Identify North's value, South's value, and the spread between them.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V019",
+   "plan": "ask",
+   "q": "The readout of North and South, with their span \u2014 state it.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "1a456c6bf9f4af02b82a50500cdf77ea2465642375540940ad1ef64606e3bf0e",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      293,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V020",
+   "plan": "gap",
+   "q": "A report on North, on South, and on the interval between them, please.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "895e2ac84455dce933a6ac1352bb9215f5b6f37318d0613d5c17a245240c76a4",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      4,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V021",
+   "plan": "gap",
+   "q": "Determine North's figure, South's figure, and the margin between them.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "ef9de8527418b18f2386c031ad56d530a5f569fa57d5d76114d4444f65ac077a",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      468,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V022",
+   "plan": "gap",
+   "q": "Find the reading at North, the reading at South, and their spread.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V023",
+   "plan": "ask",
+   "q": "Locate where North stands, where South stands, and the distance from one to the other.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V024",
+   "plan": "ask",
+   "q": "Measure what North shows, what South shows, and the span between them.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V025",
+   "plan": "ask",
+   "q": "Assess North's level, South's level, and their separation.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V026",
+   "plan": "ask",
+   "q": "Judge the figure at North, the figure at South, and their gap.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V027",
+   "plan": "ask",
+   "q": "Decide the amount at North, the amount at South, and the interval between them.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V028",
+   "plan": "ask",
+   "q": "State North's reading, South's reading, and the span between them.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V029",
+   "plan": "ask",
+   "q": "Write down North's number, South's number, and their distance.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V030",
+   "plan": "ask",
+   "q": "Read off North's value, South's value, and the margin between them.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V031",
+   "plan": "ask",
+   "q": "View the level of North, the level of South, and their spread.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V032",
+   "plan": "ask",
+   "q": "Look at North's figure, South's figure, and the distance between them.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "c788fd74e942ec58dcb049b4be0c53c6702f9540db5f2a82dd93c03ecb8375b2",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V033",
+   "plan": "smaller",
+   "q": "Name the lesser one of North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "55add5ff0660dd208b11f2d4970540af69cafd829380c68cc8be43b598962076",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V034",
+   "plan": "smaller",
+   "q": "Identify North or South as the smaller.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V035",
+   "plan": "smaller",
+   "q": "The smaller of North versus South \u2014 pick it.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V036",
+   "plan": "ask",
+   "q": "A pick between North and South for the lesser figure, please.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "f762bf37e61483f3df501f67ed2ec58c351a8570f025cd19b75a2e0097616bf8",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V037",
+   "plan": "smaller",
+   "q": "Determine which of North and South sits lower.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "a1126d7d7924e272e17fe663593b3705e5d5c3f5dc312600149f54532976d592",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V038",
+   "plan": "smaller",
+   "q": "Find the smaller one between North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V039",
+   "plan": "ask",
+   "q": "Locate the lower of North versus South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "13b07dd44546138c8ec38d9f176878d1a75b2ed82ee2d6b71dc8c9c68ab72d72",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V040",
+   "plan": "smaller",
+   "q": "Measure which side of North and South is smaller.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V041",
+   "plan": "ask",
+   "q": "Assess North against South for the lesser figure.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V042",
+   "plan": "ask",
+   "q": "Judge whether North or South holds less.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V043",
+   "plan": "ask",
+   "q": "Decide the lesser of North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V044",
+   "plan": "ask",
+   "q": "State the smaller between North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V045",
+   "plan": "ask",
+   "q": "Write down which of North and South is lesser.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V046",
+   "plan": "ask",
+   "q": "Read off the lower of North versus South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V047",
+   "plan": "ask",
+   "q": "View North and South for the smaller one.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V048",
+   "plan": "ask",
+   "q": "Look at North versus South and pick the lesser.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V049",
+   "plan": "ask",
+   "q": "Name the lesser of North and South, plus their span from one to the other.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V050",
+   "plan": "ask",
+   "q": "Identify which of North and South is lower, with the span from one to the other.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V051",
+   "plan": "ask",
+   "q": "The lesser figure of North versus South, and their margin \u2014 state both.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V052",
+   "plan": "ask",
+   "q": "A choice between North and South for the lesser one, and the gap from one to the other, please.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V053",
+   "plan": "ask",
+   "q": "Determine North versus South for the smaller figure, and the distance between them.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V054",
+   "plan": "ask",
+   "q": "Find the lower of North versus South, and their spread from one to the other.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V055",
+   "plan": "ask",
+   "q": "Locate which of North and South sits lower, and the interval from one to the other.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V056",
+   "plan": "ask",
+   "q": "Measure the lesser of North and South, and their distance from one to the other.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V057",
+   "plan": "ask",
+   "q": "Assess North versus South for the lesser figure and their margin.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V058",
+   "plan": "ask",
+   "q": "Judge the lesser of North versus South, and their gap from one to the other.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V059",
+   "plan": "ask",
+   "q": "Decide which of North and South sits lower, and their span from one to the other.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V060",
+   "plan": "ask",
+   "q": "State the smaller of North versus South, and their distance from one to the other.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V061",
+   "plan": "ask",
+   "q": "Write down the lesser of North versus South, and the span from one to the other.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V062",
+   "plan": "ask",
+   "q": "Read off which of North and South sits lower, and their span from one to the other.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V063",
+   "plan": "ask",
+   "q": "View the lesser of North versus South, with their spread from one to the other.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V064",
+   "plan": "ask",
+   "q": "Look at which of North and South is lesser, plus their span from one to the other.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V065",
+   "plan": "ask",
+   "q": "Name the readout of North and of South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V066",
+   "plan": "ask",
+   "q": "Identify the readout at North and at South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V067",
+   "plan": "ask",
+   "q": "The figures for North and South \u2014 state them.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V068",
+   "plan": "ask",
+   "q": "A count of the readings at North and at South, please.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V069",
+   "plan": "ask",
+   "q": "Determine the readout at North and at South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V070",
+   "plan": "ask",
+   "q": "Find what North shows and what South shows.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V071",
+   "plan": "ask",
+   "q": "Locate the level of North and the level of South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V072",
+   "plan": "ask",
+   "q": "Measure North's reading and South's reading.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V073",
+   "plan": "ask",
+   "q": "Assess North's number and South's number.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V074",
+   "plan": "ask",
+   "q": "State what North reads and what South reads.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V075",
+   "plan": "ask",
+   "q": "Name your pick between the gap and the values tied to North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V076",
+   "plan": "ask",
+   "q": "Identify whether you want the span or the readings tied to North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V077",
+   "plan": "ask",
+   "q": "The choice is yours: the margin or the readout for North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V078",
+   "plan": "ask",
+   "q": "A decision on which to report: the spread or the figures tied to North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V079",
+   "plan": "ask",
+   "q": "Determine your preference: the interval or the value for North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V080",
+   "plan": "ask",
+   "q": "Find which measurement you prefer \u2014 the gap or the value \u2014 for North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V081",
+   "plan": "ask",
+   "q": "Locate your choice between the distance and the reading for North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V082",
+   "plan": "ask",
+   "q": "Measure your pick between the span and the level for North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V083",
+   "plan": "ask",
+   "q": "Assess whether you want the margin or the number for North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V084",
+   "plan": "ask",
+   "q": "Judge your choice between the separation and the figure for North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V085",
+   "plan": "ask",
+   "q": "Decide between the gap and the values tied to North and South \u2014 which one?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V086",
+   "plan": "ask",
+   "q": "State your preference between the span and the readout for North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V087",
+   "plan": "ask",
+   "q": "Write down whether you want the margin or the value tied to North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V088",
+   "plan": "ask",
+   "q": "Read off your pick between the spread and the number for North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V089",
+   "plan": "ask",
+   "q": "View your choice between the distance and the figure for North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V090",
+   "plan": "ask",
+   "q": "Look at the gap versus the values tied to North and South \u2014 your pick?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V091",
+   "plan": "ask",
+   "q": "Name whether North stands higher than South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V092",
+   "plan": "ask",
+   "q": "Identify if North exceeds South in measure.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V093",
+   "plan": "ask",
+   "q": "The higher of North versus South \u2014 which one is it?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V094",
+   "plan": "ask",
+   "q": "A check on whether North stands above South, please.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V095",
+   "plan": "ask",
+   "q": "Determine if North tops South in value.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V096",
+   "plan": "ask",
+   "q": "Find whether North ranks above South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V097",
+   "plan": "ask",
+   "q": "Name your pick: a yes or no on North versus South, or the figures?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V098",
+   "plan": "ask",
+   "q": "Identify whether you want a yes/no or the values tied to North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V099",
+   "plan": "ask",
+   "q": "The call is yours: yes or no on North versus South, or both?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V100",
+   "plan": "ask",
+   "q": "A choice between a yes/no answer and the figures for North and South, please.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V101",
+   "plan": "ask",
+   "q": "Determine whether you want yes/no or the figures tied to North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V102",
+   "plan": "ask",
+   "q": "Find whether you want a yes/no or the values tied to North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V103",
+   "plan": "ask",
+   "q": "Locate whether you want yes/no or the figures tied to North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V104",
+   "plan": "ask",
+   "q": "Measure whether you want a binary answer or the readings tied to North and South.",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V105",
+   "plan": "ask",
+   "q": "Name the quality difference tied to North versus South \u2014 can you tell?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V106",
+   "plan": "ask",
+   "q": "Identify the worth of North versus South \u2014 is it known?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V107",
+   "plan": "ask",
+   "q": "The merit of North and South \u2014 can you rank it?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V108",
+   "plan": "ask",
+   "q": "A look at the quality of North versus South \u2014 is it rated?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V109",
+   "plan": "ask",
+   "q": "Determine the worth of North compared to South \u2014 can you say?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V110",
+   "plan": "ask",
+   "q": "Find the rating of North versus South \u2014 is it known?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V111",
+   "plan": "ask",
+   "q": "Locate the quality of North compared to South \u2014 can you tell?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V112",
+   "plan": "ask",
+   "q": "Measure the worth tied to North and South \u2014 is it rated?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V113",
+   "plan": "ask",
+   "q": "Assess the merit tied to North versus South \u2014 can you rank?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V114",
+   "plan": "ask",
+   "q": "Judge the value of North compared to South \u2014 is it known?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V115",
+   "plan": "ask",
+   "q": "Decide the quality of North versus South \u2014 can you tell?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V116",
+   "plan": "ask",
+   "q": "State the worth of North compared to South \u2014 is it known?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V117",
+   "plan": "ask",
+   "q": "Write down the merit of North versus South \u2014 can you rank?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V118",
+   "plan": "ask",
+   "q": "Read off the value tied to North and South \u2014 is it rated?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V119",
+   "plan": "ask",
+   "q": "The reputation of North versus South \u2014 can you assess it?",
+   "variant": "D"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "reason": "uncertain",
+    "status": "ask"
+   },
+   "id": "V120",
+   "plan": "ask",
+   "q": "Determine the standing of North compared to South \u2014 is it known?",
+   "variant": "D"
+  }
+ ],
+ "variant": "D"
+}
