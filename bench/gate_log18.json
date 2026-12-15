@@ -1,0 +1,44 @@
+[
+ {
+  "attempt": 1,
+  "digest": "fcd216f7558b5437c07b4ef8a39a5c3867eff4c648659a6479723dd08ff9b18a",
+  "exact_ids": [
+   1,
+   2,
+   39,
+   91,
+   93,
+   100,
+   101,
+   104,
+   110
+  ],
+  "file": "source18.json",
+  "near_ids": [
+   45,
+   105,
+   114
+  ],
+  "passed": false,
+  "reasons": [
+   "exact normalized duplicates: 9 (primary draw requires 0)",
+   "exact duplicate 1 inside targeted stratum gap",
+   "exact duplicate 2 inside targeted stratum gap",
+   "exact duplicate 39 inside targeted stratum smaller",
+   "shared 4-gram openings 15 above 5%",
+   "stratum polar overlap 5/14 above 25%"
+  ],
+  "reference_prompts": 1036,
+  "scored": false,
+  "strata": {
+   "gap": 16,
+   "gap-values": 16,
+   "output-choice": 16,
+   "polar": 14,
+   "smaller": 16,
+   "smaller-gap": 16,
+   "unsupported": 16,
+   "values": 10
+  }
+ }
+]

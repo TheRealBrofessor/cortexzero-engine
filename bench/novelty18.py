@@ -43,9 +43,22 @@ def _read_json(path):
     return data
 
 
+CURATED=Path(__file__).resolve().parent.parent.parent/'refs'/'reference_pool18.json'
+
+
 def reference_pool(extra_dirs=()):
-    """Every historical prompt: draws, rejected draws, contrasts, demos, training, unit tests."""
+    """Every historical prompt: draws, rejected draws, contrasts, demos, training, unit tests.
+
+    The curated pool at refs/reference_pool18.json is authoritative when present:
+    it was built from every historical draw, rejected draw, contrast set, training
+    phrase and unit-test literal in the study directory. The local scan below
+    supplements it when the curated file is absent.
+    """
     pool={}
+    if CURATED.exists():
+        for form,sources in json.loads(CURATED.read_text()).items():
+            pool[form]=set(sources)
+        return pool
     def add(source,text):
         if not isinstance(text,str) or not text.strip(): return
         pool.setdefault(normalize(text),set()).add(source)
