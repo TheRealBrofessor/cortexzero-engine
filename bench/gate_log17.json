@@ -5,11 +5,15 @@
   {
    "attempt": 1,
    "file": "source17.json",
-   "sha256": "65133309e161ee8678b41e75bbada45c33ec2efcd55379e9b65ad0d096953eed",
+   "sha256": "1b36c7b10fb303a7c9978ba9698675d51f494f9bfc4dfc62d11821a2850bf748",
    "outcome": "rejected",
    "before_scoring": true,
    "reason": "N45 (inverted) was an exact normalized repeat",
-   "archived_as": "rejected/REJECTION.json"
+   "archived_as": "rejected/REJECTION.json",
+   "author_reported_sha256": "65133309e161ee8678b41e75bbada45c33ec2efcd55379e9b65ad0d096953eed",
+   "sha256_source": "computed locally from the delivered file",
+   "digest_matches_author_report": false,
+   "note": "The author reported a digest that does not match the delivered file. The locally computed digest is authoritative and is the one pinned in the rejection record."
   },
   {
    "attempt": 2,
@@ -18,7 +22,10 @@
    "outcome": "rejected",
    "before_scoring": true,
    "reason": "N13 (smaller, targeted stratum) was an exact normalized repeat; N25 (values), N40 and N41 (unclear) were also exact repeats",
-   "archived_as": "rejected/REJECTION2.json"
+   "archived_as": "rejected/REJECTION2.json",
+   "author_reported_sha256": "6ba6e8b7c9a22be5dfbf5a76108dd88cae3fd956e32b107bb1f02dab19020a09",
+   "sha256_source": "computed locally from the delivered file",
+   "digest_matches_author_report": true
   }
  ]
 }
