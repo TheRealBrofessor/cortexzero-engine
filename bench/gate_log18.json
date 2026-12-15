@@ -67,5 +67,85 @@
    "unsupported": 16,
    "values": 10
   }
+ },
+ {
+  "attempt": 3,
+  "digest": "5942e3bccf2bc51cdf2a5693bae93fbfa9b8b9f5a8569095bcf6ea89a0ea79a9",
+  "exact_ids": [
+   12,
+   91,
+   92,
+   93
+  ],
+  "file": "source18c.json",
+  "near_ids": [
+   2,
+   41,
+   42,
+   47,
+   99,
+   105,
+   114,
+   116,
+   120
+  ],
+  "passed": false,
+  "reasons": [
+   "exact normalized duplicates: 4 (primary draw requires 0)",
+   "exact duplicate 12 inside targeted stratum gap",
+   "stratum polar overlap 4/14 above 25%"
+  ],
+  "reference_prompts": 1036,
+  "scored": false,
+  "strata": {
+   "gap": 16,
+   "gap-values": 16,
+   "output-choice": 16,
+   "polar": 14,
+   "smaller": 16,
+   "smaller-gap": 16,
+   "unsupported": 16,
+   "values": 10
+  }
+ },
+ {
+  "attempt": 3,
+  "digest": "5942e3bccf2bc51cdf2a5693bae93fbfa9b8b9f5a8569095bcf6ea89a0ea79a9",
+  "exact_ids": [
+   12,
+   91,
+   92,
+   93
+  ],
+  "file": "source18c.json",
+  "near_ids": [
+   2,
+   41,
+   42,
+   47,
+   99,
+   105,
+   114,
+   116,
+   120
+  ],
+  "passed": false,
+  "reasons": [
+   "exact normalized duplicates: 4 (primary draw requires 0)",
+   "exact duplicate 12 inside targeted stratum gap",
+   "stratum polar overlap 4/14 above 25%"
+  ],
+  "reference_prompts": 1036,
+  "scored": false,
+  "strata": {
+   "gap": 16,
+   "gap-values": 16,
+   "output-choice": 16,
+   "polar": 14,
+   "smaller": 16,
+   "smaller-gap": 16,
+   "unsupported": 16,
+   "values": 10
+  }
  }
 ]
