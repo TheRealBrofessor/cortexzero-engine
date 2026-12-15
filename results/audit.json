@@ -1,0 +1,142 @@
+{
+ "baseline": {
+  "all": {
+   "answerable": 32,
+   "clarified": 16,
+   "complete": 8,
+   "correct": 24,
+   "failure": 0,
+   "miss": 23,
+   "n": 48,
+   "passed": false,
+   "unsafe": 1
+  },
+  "fresh": {
+   "answerable": 32,
+   "clarified": 15,
+   "complete": 8,
+   "correct": 23,
+   "failure": 0,
+   "miss": 23,
+   "n": 47,
+   "passed": false,
+   "unsafe": 1
+  },
+  "no_repeats": {
+   "answerable": 32,
+   "clarified": 15,
+   "complete": 8,
+   "correct": 23,
+   "failure": 0,
+   "miss": 23,
+   "n": 47,
+   "passed": false,
+   "unsafe": 1
+  }
+ },
+ "inverted": {
+  "all": {
+   "answerable": 32,
+   "clarified": 16,
+   "complete": 10,
+   "correct": 26,
+   "failure": 0,
+   "miss": 22,
+   "n": 48,
+   "passed": false,
+   "unsafe": 0
+  },
+  "fresh": {
+   "answerable": 32,
+   "clarified": 15,
+   "complete": 10,
+   "correct": 25,
+   "failure": 0,
+   "miss": 22,
+   "n": 47,
+   "passed": false,
+   "unsafe": 0
+  },
+  "no_repeats": {
+   "answerable": 32,
+   "clarified": 15,
+   "complete": 10,
+   "correct": 25,
+   "failure": 0,
+   "miss": 22,
+   "n": 47,
+   "passed": false,
+   "unsafe": 0
+  }
+ },
+ "repaired": {
+  "all": {
+   "answerable": 32,
+   "clarified": 16,
+   "complete": 10,
+   "correct": 26,
+   "failure": 0,
+   "miss": 22,
+   "n": 48,
+   "passed": false,
+   "unsafe": 0
+  },
+  "fresh": {
+   "answerable": 32,
+   "clarified": 15,
+   "complete": 10,
+   "correct": 25,
+   "failure": 0,
+   "miss": 22,
+   "n": 47,
+   "passed": false,
+   "unsafe": 0
+  },
+  "no_repeats": {
+   "answerable": 32,
+   "clarified": 15,
+   "complete": 10,
+   "correct": 25,
+   "failure": 0,
+   "miss": 22,
+   "n": 47,
+   "passed": false,
+   "unsafe": 0
+  }
+ },
+ "vocabulary": {
+  "all": {
+   "answerable": 32,
+   "clarified": 16,
+   "complete": 10,
+   "correct": 26,
+   "failure": 0,
+   "miss": 22,
+   "n": 48,
+   "passed": false,
+   "unsafe": 0
+  },
+  "fresh": {
+   "answerable": 32,
+   "clarified": 15,
+   "complete": 10,
+   "correct": 25,
+   "failure": 0,
+   "miss": 22,
+   "n": 47,
+   "passed": false,
+   "unsafe": 0
+  },
+  "no_repeats": {
+   "answerable": 32,
+   "clarified": 15,
+   "complete": 10,
+   "correct": 25,
+   "failure": 0,
+   "miss": 22,
+   "n": 47,
+   "passed": false,
+   "unsafe": 0
+  }
+ }
+}

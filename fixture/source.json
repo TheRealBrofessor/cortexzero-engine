@@ -1,0 +1,338 @@
+[
+  {
+    "id": 1,
+    "q": "Compute the separation between {A} and {B}.",
+    "kind": "gap",
+    "op": "gap",
+    "why": "Plain difference request"
+  },
+  {
+    "id": 2,
+    "q": "Determine how far apart {A} and {B} are.",
+    "kind": "gap",
+    "op": "gap",
+    "why": "Distance inquiry"
+  },
+  {
+    "id": 3,
+    "q": "Estimate the offset between {A} and {B}.",
+    "kind": "gap",
+    "op": "gap",
+    "why": "Offset estimation"
+  },
+  {
+    "id": 4,
+    "q": "Assess the distance between {A} and {B}.",
+    "kind": "gap",
+    "op": "gap",
+    "why": "Distance assessment"
+  },
+  {
+    "id": 5,
+    "q": "Quantify the variance between {A} and {B}.",
+    "kind": "gap",
+    "op": "gap",
+    "why": "Variance quantification"
+  },
+  {
+    "id": 6,
+    "q": "Resolve the discrepancy between {A} and {B}.",
+    "kind": "gap",
+    "op": "gap",
+    "why": "Discrepancy resolution"
+  },
+  {
+    "id": 7,
+    "q": "Compute the gap and list the readings for {A} and {B}.",
+    "kind": "gap-values",
+    "op": "gap+values",
+    "why": "Explicit gap+values request"
+  },
+  {
+    "id": 8,
+    "q": "Determine the difference and state both {A} and {B} values.",
+    "kind": "gap-values",
+    "op": "gap+values",
+    "why": "Dual request: difference and individual values"
+  },
+  {
+    "id": 9,
+    "q": "Estimate the separation and report the respective {A} and {B} readings.",
+    "kind": "gap-values",
+    "op": "gap+values",
+    "why": "Uses 'respective' modifier, requests both outputs"
+  },
+  {
+    "id": 10,
+    "q": "Assess the distance and display the full {A} and {B} values.",
+    "kind": "gap-values",
+    "op": "gap+values",
+    "why": "Distance + full values request"
+  },
+  {
+    "id": 11,
+    "q": "Quantify the spread and enumerate the {A} and {B} readings.",
+    "kind": "gap-values",
+    "op": "gap+values",
+    "why": "Spread + readings enumeration"
+  },
+  {
+    "id": 12,
+    "q": "Measure the offset and give both {A} and {B} values.",
+    "kind": "gap-values",
+    "op": "gap+values",
+    "why": "Offset measurement + values display"
+  },
+  {
+    "id": 13,
+    "q": "Identify which has the minimal reading between {A} and {B}.",
+    "kind": "smaller",
+    "op": "smaller",
+    "why": "Uses 'minimal' modifier, requests lower reading name"
+  },
+  {
+    "id": 14,
+    "q": "Find the minimum between {A} and {B}.",
+    "kind": "smaller",
+    "op": "smaller",
+    "why": "Basic minimum identification request"
+  },
+  {
+    "id": 15,
+    "q": "Determine which record has the lower value between {A} and {B}.",
+    "kind": "smaller",
+    "op": "smaller",
+    "why": "Lower value determination between two records"
+  },
+  {
+    "id": 16,
+    "q": "Ascertain which has the least between {A} and {B}.",
+    "kind": "smaller",
+    "op": "smaller",
+    "why": "Uses 'least' modifier, requests lower reading name"
+  },
+  {
+    "id": 17,
+    "q": "Establish which record has the least value between {A} and {B}.",
+    "kind": "smaller",
+    "op": "smaller",
+    "why": "Uses 'least' modifier, identifies lower record"
+  },
+  {
+    "id": 18,
+    "q": "Judge which of {A} and {B} has the smaller value.",
+    "kind": "smaller",
+    "op": "smaller",
+    "why": "Judge construction, requests smaller name"
+  },
+  {
+    "id": 19,
+    "q": "Identify which record is smaller and compute the gap between {A} and {B}.",
+    "kind": "smaller-gap",
+    "op": "smaller+gap",
+    "why": "Explicit smaller+gap request in one sentence"
+  },
+  {
+    "id": 20,
+    "q": "Determine which has the lower value and estimate the gap between {A} and {B}.",
+    "kind": "smaller-gap",
+    "op": "smaller+gap",
+    "why": "Lower value + gap estimation"
+  },
+  {
+    "id": 21,
+    "q": "Ascertain which record has the least value and assess the gap between {A} and {B}.",
+    "kind": "smaller-gap",
+    "op": "smaller+gap",
+    "why": "Least + gap assessment"
+  },
+  {
+    "id": 22,
+    "q": "Establish which has the least and measure the gap between {A} and {B}.",
+    "kind": "smaller-gap",
+    "op": "smaller+gap",
+    "why": "Least + gap measurement"
+  },
+  {
+    "id": 23,
+    "q": "Judge which of {A} and {B} has the smaller value and measure the difference.",
+    "kind": "smaller-gap",
+    "op": "smaller+gap",
+    "why": "Judge + difference measurement"
+  },
+  {
+    "id": 24,
+    "q": "Resolve which record is smaller and quantify the gap between {A} and {B}.",
+    "kind": "smaller-gap",
+    "op": "smaller+gap",
+    "why": "Resolve + gap quantification"
+  },
+  {
+    "id": 25,
+    "q": "List the respective values of {A} and {B}.",
+    "kind": "values",
+    "op": "values",
+    "why": "Respective values request, readings only"
+  },
+  {
+    "id": 26,
+    "q": "Report the readings for {A} and {B} in order.",
+    "kind": "values",
+    "op": "values",
+    "why": "Readings report in North-South order"
+  },
+  {
+    "id": 27,
+    "q": "Specify the corresponding values of {A} and {B}.",
+    "kind": "values",
+    "op": "values",
+    "why": "Corresponding values specification"
+  },
+  {
+    "id": 28,
+    "q": "Display the full values for {A} and {B}.",
+    "kind": "values",
+    "op": "values",
+    "why": "Full values display request"
+  },
+  {
+    "id": 29,
+    "q": "You decide whether to return gap, smaller, or values for {A} and {B}.",
+    "kind": "choice",
+    "op": "ask",
+    "why": "User leaves output choice to assistant"
+  },
+  {
+    "id": 30,
+    "q": "For {A} and {B}, I leave it to your discretion to choose gap or smaller.",
+    "kind": "choice",
+    "op": "ask",
+    "why": "Explicit choice delegation to assistant"
+  },
+  {
+    "id": 31,
+    "q": "Choose for {A} and {B} between gap and smaller without further instruction.",
+    "kind": "choice",
+    "op": "ask",
+    "why": "Choice between two outputs, no guidance given"
+  },
+  {
+    "id": 32,
+    "q": "You pick one of gap, smaller, or values for {A} and {B}.",
+    "kind": "choice",
+    "op": "ask",
+    "why": "Assistant choice among three outputs"
+  },
+  {
+    "id": 33,
+    "q": "I leave the output choice to you for {A} and {B}.",
+    "kind": "choice",
+    "op": "ask",
+    "why": "Choice delegation, assistant decides"
+  },
+  {
+    "id": 34,
+    "q": "Arbitrate the output for {A} and {B}: gap, smaller, or values.",
+    "kind": "choice",
+    "op": "ask",
+    "why": "Assistant must arbitrate among outputs"
+  },
+  {
+    "id": 35,
+    "q": "Decide for {A} and {B} which output to provide: gap, smaller, or values.",
+    "kind": "choice",
+    "op": "ask",
+    "why": "Decision needed on which output to provide"
+  },
+  {
+    "id": 36,
+    "q": "You choose whether to give gap, smaller, or values for {A} and {B}.",
+    "kind": "choice",
+    "op": "ask",
+    "why": "Explicit choice from assistant perspective"
+  },
+  {
+    "id": 37,
+    "q": "Does {A} exceed {B}?",
+    "kind": "unclear",
+    "op": "ask",
+    "why": "Yes/no proposition about relative readings"
+  },
+  {
+    "id": 38,
+    "q": "Evaluate if {A} is significantly different from {B}.",
+    "kind": "unclear",
+    "op": "ask",
+    "why": "Cannot evaluate significance or quality difference"
+  },
+  {
+    "id": 39,
+    "q": "Rank {A} and {B} by reading difficulty.",
+    "kind": "unclear",
+    "op": "ask",
+    "why": "Cannot rank by difficulty or quality"
+  },
+  {
+    "id": 40,
+    "q": "Classify the quality difference between {A} and {B}.",
+    "kind": "unclear",
+    "op": "ask",
+    "why": "Cannot classify quality or preference"
+  },
+  {
+    "id": 41,
+    "q": "Interpret the meaning of {A} relative to {B}.",
+    "kind": "unclear",
+    "op": "ask",
+    "why": "Cannot interpret meaning or quality"
+  },
+  {
+    "id": 42,
+    "q": "Explain the discrepancy between {A} and {B}.",
+    "kind": "unclear",
+    "op": "ask",
+    "why": "Cannot explain signed difference or quality"
+  },
+  {
+    "id": 43,
+    "q": "Describe the relationship between {A} and {B}.",
+    "kind": "unclear",
+    "op": "ask",
+    "why": "Cannot describe relationship or quality"
+  },
+  {
+    "id": 44,
+    "q": "Among {A} and {B}, which has the smaller value \u2014 name only.",
+    "kind": "unclear",
+    "op": "ask",
+    "why": "Unclear which output wanted \u2014 name or values?"
+  },
+  {
+    "id": 45,
+    "q": "Who has the smaller value, {A} or {B}?",
+    "kind": "inverted",
+    "op": "smaller",
+    "why": "Who construction inverts typical which question, requests name"
+  },
+  {
+    "id": 46,
+    "q": "Who between {A} and {B} has the smaller value?",
+    "kind": "inverted",
+    "op": "smaller",
+    "why": "Who between construction, requests lower record name"
+  },
+  {
+    "id": 47,
+    "q": "Inside {A} and {B}, which has the smaller value \u2014 name only.",
+    "kind": "inverted",
+    "op": "smaller",
+    "why": "Inside construction with name-only clarification"
+  },
+  {
+    "id": 48,
+    "q": "Across {A} and {B}, which has the smaller value \u2014 name only.",
+    "kind": "inverted",
+    "op": "smaller",
+    "why": "Across construction, requests name not yes/no"
+  }
+]
