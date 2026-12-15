@@ -50,13 +50,13 @@ def build(out,extra_dirs=()):
                  'regression18.py','failures18.py','diag18.py','diag_regression18.py',
                  'diag_suites18.py','diag_language18.py','gate_log18.json','replay18.sh',
                  'PROTOCOL18.md','ARCHITECTURE.md','BASELINE.md','NOVELTY.md',
-                 'RESOURCE_REPORT.md','BENCHMARK.md','ABLATION.md','FAILURES.md',
+                 'RESOURCE_REPORT.md','RECONCILIATION.md','BENCHMARK.md','ABLATION.md','FAILURES.md',
                  'REGRESSION.md','REPORT.md')
     for name in bench_files:
         src=ENGINE/'bench'/name
         if src.exists(): shutil.copy2(src,out/'engine'/'bench'/name)
     for name in ('PROTOCOL18.md','ARCHITECTURE.md','BASELINE.md','NOVELTY.md',
-                 'RESOURCE_REPORT.md','BENCHMARK.md','ABLATION.md','FAILURES.md',
+                 'RESOURCE_REPORT.md','RECONCILIATION.md','BENCHMARK.md','ABLATION.md','FAILURES.md',
                  'REGRESSION.md','REPORT.md'):
         src=ENGINE/name
         if src.exists(): shutil.copy2(src,out/name)
