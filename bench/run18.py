@@ -1,6 +1,8 @@
 """Run one R18 variant against a frozen fixture and record the rows."""
-import json,sys
+import json
+import sys
 from pathlib import Path
+
 sys.path.insert(0,str(Path(__file__).resolve().parent.parent))
 from bench.guard18 import run
 
