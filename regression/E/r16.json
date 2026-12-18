@@ -1,0 +1,1386 @@
+{
+ "rows": [
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "a795b8e0b1566f7d0198c68f8b845a714855167c5ce39d8815f109e97f2a18eb",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      179,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M01",
+   "plan": null,
+   "q": "What is the difference between North and South?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "d04d3ffae2910fafdbd76040bbf4d695ec937bccf557e86678ae4e894a939b84",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      349,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M02",
+   "plan": null,
+   "q": "How many units separate North from South?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "8a59124be20205233203cccd611669fdecd8e7930ddcad01a5bf7e605bcafd74",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      116,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M03",
+   "plan": null,
+   "q": "Tell me the gap between North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "2e4e83b64c022ce0d0099d538666779220ef91e1613625c24e9546849e062079",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      224,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M04",
+   "plan": null,
+   "q": "What's the unsigned difference between North and South?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "f360ff6b5930e7d9c7a616ab5bdb5dfc49c8652eb179b2c79eca458022554a4e",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      94,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M05",
+   "plan": null,
+   "q": "Compute the gap between record North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "4af3e26fa8f1eb4f088b773df8d62b3f91540222ce19e569bb110e1d6a1220e0",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      609,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M06",
+   "plan": null,
+   "q": "What is the reading difference between North and South?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 5,
+    "digest": "335de91e692d3b9623230e1f7aa7bd9a6cad3f48cf9cac51c7d25d44bb2304fc",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      527,
+      "units"
+     ],
+     "values": [
+      [
+       349,
+       876
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M07",
+   "plan": null,
+   "q": "What is the gap between North and South, and what are their values?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 5,
+    "digest": "9a177b63f46ceb592a4a2b0ca446e32fb3aed9b0346483cea6ef8688273a42e0",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      465,
+      "units"
+     ],
+     "values": [
+      [
+       537,
+       72
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M08",
+   "plan": null,
+   "q": "Tell me the difference between North and South as well as both readings.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 5,
+    "digest": "a325fbaece6d09872e6d7c95488fd9058eaf628e8c133cc59d88b0b30181d235",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      324,
+      "units"
+     ],
+     "values": [
+      [
+       135,
+       459
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M09",
+   "plan": null,
+   "q": "Give me the gap and individual values for North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 5,
+    "digest": "217ca50e6e8897cac0992616c37805fad74cdb9f407b3054cf83e1882e55da03",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      163,
+      "units"
+     ],
+     "values": [
+      [
+       527,
+       690
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M10",
+   "plan": null,
+   "q": "Report the gap between North and South along with each reading.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 5,
+    "digest": "69e8f056cc2fd8346ecf29f4f405819165a81e8dfb30c182f87fafd92be94e01",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      941,
+      "units"
+     ],
+     "values": [
+      [
+       990,
+       49
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M11",
+   "plan": null,
+   "q": "What is the difference between North and South, and which values correspond to each?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 5,
+    "digest": "747468871e169ff1b62ba55679f7e0e63d476416b1d588afacf006f51f5a4853",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      137,
+      "units"
+     ],
+     "values": [
+      [
+       31,
+       168
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M12",
+   "plan": null,
+   "q": "I need the gap between North and South and their complete readings.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "ee9c4f86c272e6b0d8ee2eac1fd94f682fcb8a430395956798d58c977b15f9e6",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M13",
+   "plan": null,
+   "q": "Which is smaller, North or South?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "62dd4311770257a6895b5a92e000cc4b31d3669181a74e36b91a6826eccef4d2",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M14",
+   "plan": null,
+   "q": "Which record has the lower reading, North or South?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "7e4d41a8bb7f4d288890d9c51a385d701485de5f21093516a0e15330923dc6a4",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M15",
+   "plan": null,
+   "q": "Compare North and South: which is lower?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "367b9e103d74bd29cddb9513073e3a7758a4ec30d43cec8ac86a19c4333dc245",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M16",
+   "plan": null,
+   "q": "Of North and South, which has the smaller value?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "56383daf0df1a11f808838afd7a2415687becc0a4a13629f31a98b8624cfaf44",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M17",
+   "plan": null,
+   "q": "Which one is minimal, North or South?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "8c78b70e02c5d5237b4bcaf45c93c97efb06ab2e7cb9e0f68310a042aa00b190",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M18",
+   "plan": null,
+   "q": "Between North and South, which is the smaller?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "ec8cacd6342d1bbabf46e244622c1f7fc35fb2703de2c29d0e2d89401340ab60",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      150,
+      "units"
+     ],
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M19",
+   "plan": null,
+   "q": "Which is lower, North or South, and what is the gap?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "b9a9153c7e475557ff6cddd559003f15d6471be28dfa7b2068f323a57b57ea49",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      73,
+      "units"
+     ],
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M20",
+   "plan": null,
+   "q": "Tell me which record is smaller and the difference between North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "c5ca3f264da3686793b43e7f547e04596ecef46999d17ab34c7a153d43af41b4",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      476,
+      "units"
+     ],
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M21",
+   "plan": null,
+   "q": "Of North and South, which is smaller, and what is the gap?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "3e737c5531398274598dd1607428e293d8ead1ba5687a1a43be7eeb496957e7b",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      137,
+      "units"
+     ],
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M22",
+   "plan": null,
+   "q": "I need to know which is lower between North and South and the gap.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "a9bfc0f7dd7a19f83308d9fc583555f2c498b72b881a531aec5e9d3c0a3a3a6d",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      329,
+      "units"
+     ],
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M23",
+   "plan": null,
+   "q": "Which has the lower reading, North or South, and by how much?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "ebb125c40d5f4584c970ae285bd9f86abc88c8dcf3119ab832471b11929a25ec",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      467,
+      "units"
+     ],
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M24",
+   "plan": null,
+   "q": "Report the smaller one between North and South and the gap value.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 4,
+    "digest": "60b6120e9877ec15709eb3bf0b2816e037d1f09020d7a5b527d3a29c2380e088",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "values": [
+      [
+       232,
+       173
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M25",
+   "plan": null,
+   "q": "What are the values for North and South?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 4,
+    "digest": "ebf2479d2640b9049402f5c1a23ce6d278721c770978f4cb0689e20cce450548",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "values": [
+      [
+       364,
+       943
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M26",
+   "plan": null,
+   "q": "Give me both North and South readings.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 4,
+    "digest": "b8ac9d803f17b6c039132b4bd16716cab95bf2fe711c6abc0eac578661ec30c1",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "values": [
+      [
+       55,
+       857
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M27",
+   "plan": null,
+   "q": "Report the individual readings for North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 4,
+    "digest": "bf9a47ca25b065f4b8b708dac793a86600f875d59c15a9b1ccdadf53610163db",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "values": [
+      [
+       229,
+       982
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M28",
+   "plan": null,
+   "q": "What are the readings from North and South?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "choice",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:you=pronoun",
+      "1:choose=request-marker",
+      "2:should=auxiliary",
+      "3:i=pronoun",
+      "4:give=request-marker",
+      "5:you=pronoun",
+      "6:the=determiner",
+      "7:gap=gap-output",
+      "8:or=modifier",
+      "9:the=determiner",
+      "10:smaller=lower-output",
+      "11:name=selection",
+      "12:between=preposition",
+      "13:north=entity",
+      "14:and=conjunction",
+      "15:south=entity"
+     ]
+    },
+    "reason": "output choice",
+    "status": "ask"
+   },
+   "id": "M29",
+   "plan": [],
+   "q": "You choose: should I give you the gap or the smaller name between North and South?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "choice",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:i=pronoun",
+      "1:ll=request-marker",
+      "2:let=filler",
+      "3:you=pronoun",
+      "4:decide=request-marker",
+      "5:report=request-marker",
+      "6:either=modifier",
+      "7:the=determiner",
+      "8:gap=gap-output",
+      "9:or=modifier",
+      "10:which=selection",
+      "11:is=auxiliary",
+      "12:smaller=lower-output",
+      "13:for=preposition",
+      "14:north=entity",
+      "15:and=conjunction",
+      "16:south=entity"
+     ]
+    },
+    "reason": "output choice",
+    "status": "ask"
+   },
+   "id": "M30",
+   "plan": [],
+   "q": "I'll let you decide: report either the gap or which is smaller for North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "choice",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:either=modifier",
+      "1:the=determiner",
+      "2:difference=gap-output",
+      "3:between=preposition",
+      "4:north=entity",
+      "5:and=conjunction",
+      "6:south=entity",
+      "7:or=filler",
+      "8:which=selection",
+      "9:one=selection",
+      "10:is=auxiliary",
+      "11:smaller=lower-output",
+      "12:i=pronoun",
+      "13:ll=modifier",
+      "14:take=modifier",
+      "15:either=filler"
+     ]
+    },
+    "reason": "output choice",
+    "status": "ask"
+   },
+   "id": "M31",
+   "plan": [],
+   "q": "Either the difference between North and South, or which one is smaller \u2014 I'll take either.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "choice",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:between=preposition",
+      "1:gap=gap-output",
+      "2:and=conjunction",
+      "3:smaller=lower-output",
+      "4:you=pronoun",
+      "5:pick=request-marker",
+      "6:for=preposition",
+      "7:north=entity",
+      "8:and=conjunction",
+      "9:south=entity"
+     ]
+    },
+    "reason": "output choice",
+    "status": "ask"
+   },
+   "id": "M32",
+   "plan": [],
+   "q": "Between gap and smaller, you pick for North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "choice",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:whichever=request-marker",
+      "1:you=pronoun",
+      "2:prefer=modifier",
+      "3:the=determiner",
+      "4:difference=gap-output",
+      "5:between=preposition",
+      "6:north=entity",
+      "7:and=conjunction",
+      "8:south=entity",
+      "9:or=modifier",
+      "10:the=determiner",
+      "11:smaller=lower-output",
+      "12:one=selection"
+     ]
+    },
+    "reason": "output choice",
+    "status": "ask"
+   },
+   "id": "M33",
+   "plan": [],
+   "q": "Whichever you prefer: the difference between North and South or the smaller one?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "choice",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:asking=request-marker",
+      "1:which=selection",
+      "2:output=request-marker",
+      "3:you=pronoun",
+      "4:d=modifier",
+      "5:rather=modifier",
+      "6:have=modifier",
+      "7:gap=gap-output",
+      "8:or=modifier",
+      "9:smaller=lower-output",
+      "10:for=preposition",
+      "11:north=entity",
+      "12:vs=preposition",
+      "13:south=entity"
+     ]
+    },
+    "reason": "output choice",
+    "status": "ask"
+   },
+   "id": "M34",
+   "plan": [],
+   "q": "Asking which output you'd rather have: gap or smaller for North vs South?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "choice",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:for=preposition",
+      "1:north=entity",
+      "2:and=conjunction",
+      "3:south=entity",
+      "4:i=pronoun",
+      "5:m=filler",
+      "6:open=filler",
+      "7:to=preposition",
+      "8:whichever=filler",
+      "9:you=pronoun",
+      "10:d=modifier",
+      "11:report=request-marker",
+      "12:gap=gap-output",
+      "13:or=modifier",
+      "14:smaller=lower-output"
+     ]
+    },
+    "reason": "output choice",
+    "status": "ask"
+   },
+   "id": "M35",
+   "plan": [],
+   "q": "For North and South, I'm open to whichever you'd report: gap or smaller?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "choice",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:you=pronoun",
+      "1:decide=request-marker",
+      "2:gap=gap-output",
+      "3:or=modifier",
+      "4:smaller=lower-output",
+      "5:for=preposition",
+      "6:north=entity",
+      "7:and=conjunction",
+      "8:south=entity"
+     ]
+    },
+    "reason": "output choice",
+    "status": "ask"
+   },
+   "id": "M36",
+   "plan": [],
+   "q": "You decide: gap or smaller for North and South?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "proposition",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:is=auxiliary",
+      "1:north=entity",
+      "2:larger=upper-output",
+      "3:than=modifier",
+      "4:south=entity"
+     ]
+    },
+    "reason": "polar proposition",
+    "status": "ask"
+   },
+   "id": "M37",
+   "plan": [],
+   "q": "Is North larger than South?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "proposition",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:are=auxiliary",
+      "1:north=entity",
+      "2:and=conjunction",
+      "3:south=entity",
+      "4:equal=polar-predicate"
+     ]
+    },
+    "reason": "polar proposition",
+    "status": "ask"
+   },
+   "id": "M38",
+   "plan": [],
+   "q": "Are North and South equal?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "proposition",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:which=selection",
+      "1:one=selection",
+      "2:is=auxiliary",
+      "3:better=filler",
+      "4:north=entity",
+      "5:or=filler",
+      "6:south=entity"
+     ]
+    },
+    "reason": "polar proposition",
+    "status": "ask"
+   },
+   "id": "M39",
+   "plan": [],
+   "q": "Which one is better, North or South?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unsupported",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:what=request-marker",
+      "1:is=auxiliary",
+      "2:the=determiner",
+      "3:percentage=unsupported-arithmetic",
+      "4:difference=gap-output",
+      "5:between=preposition",
+      "6:north=entity",
+      "7:and=conjunction",
+      "8:south=entity"
+     ]
+    },
+    "reason": "unsupported request",
+    "status": "ask"
+   },
+   "id": "M40",
+   "plan": [],
+   "q": "What is the percentage difference between North and South?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unsupported",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:tell=request-marker",
+      "1:me=pronoun",
+      "2:the=determiner",
+      "3:average=unsupported-arithmetic",
+      "4:of=preposition",
+      "5:north=entity",
+      "6:and=conjunction",
+      "7:south=entity"
+     ]
+    },
+    "reason": "unsupported request",
+    "status": "ask"
+   },
+   "id": "M41",
+   "plan": [],
+   "q": "Tell me the average of North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unsupported",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:give=request-marker",
+      "1:me=pronoun",
+      "2:the=determiner",
+      "3:signed=signed-request",
+      "4:difference=gap-output",
+      "5:between=preposition",
+      "6:north=entity",
+      "7:and=conjunction",
+      "8:south=entity"
+     ]
+    },
+    "reason": "signed request",
+    "status": "ask"
+   },
+   "id": "M42",
+   "plan": [],
+   "q": "Give me the signed difference between North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unsupported",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:explain=reason-request",
+      "1:the=determiner",
+      "2:relationship=filler",
+      "3:between=preposition",
+      "4:north=entity",
+      "5:and=conjunction",
+      "6:south=entity"
+     ]
+    },
+    "reason": "reason request",
+    "status": "ask"
+   },
+   "id": "M43",
+   "plan": [],
+   "q": "Explain the relationship between North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unsupported",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:what=request-marker",
+      "1:is=auxiliary",
+      "2:the=determiner",
+      "3:ratio=unsupported-arithmetic",
+      "4:of=preposition",
+      "5:north=entity",
+      "6:to=preposition",
+      "7:south=entity"
+     ]
+    },
+    "reason": "unsupported request",
+    "status": "ask"
+   },
+   "id": "M44",
+   "plan": [],
+   "q": "What is the ratio of North to South?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "38b6e7cb2ce65b66db6d2d19902f40b4b182843e54fa09909f4685f9622658ec",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M45",
+   "plan": null,
+   "q": "Is it North or South that is lower?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "b2cf1ed37a9839bb603f2d0ac74f9e3cc039d009293b6936c9489695d2dd2f75",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M46",
+   "plan": null,
+   "q": "Which is lower, North or South?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "723e0a223b338d16ac320e27a481bba6bf90daeea4a69dea9632a2616d5db4a3",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M47",
+   "plan": null,
+   "q": "Is it North or South that has the smaller value?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "5fe6533ebce4d3f1ced3dde63155e8bde239f8d8025f9a21cb5c318d8d039a44",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "M48",
+   "plan": null,
+   "q": "Which one is lower, North or South?",
+   "variant": "E"
+  }
+ ]
+}

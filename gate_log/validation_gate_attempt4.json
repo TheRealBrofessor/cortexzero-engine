@@ -1,0 +1,52 @@
+{
+ "digest": "795abcbb16604ed71099f9e1a292e423d1b25505e1372c162f7905e7820363cd",
+ "exact": [],
+ "n": 120,
+ "near": [
+  {
+   "form": "assess the distance lying between aa and bb",
+   "id": 9,
+   "kind": "gap",
+   "prior": "assess the distance between aa and bb",
+   "ratio": 0.925,
+   "sources": [
+    "round17/archive/engine/fixture/questions.json",
+    "round17/archive/engine/fixture/source.json",
+    "round17/archive/engine/results-repeat/baseline.json",
+    "round17/archive/engine/results-repeat/inverted.json",
+    "round17/archive/engine/results-repeat/repaired.json",
+    "round17/archive/engine/results-repeat/vocabulary.json",
+    "round17/archive/engine/results/baseline.json",
+    "round17/archive/engine/results/inverted.json",
+    "round17/archive/engine/results/repaired.json",
+    "round17/archive/engine/results/vocabulary.json",
+    "round17/archive/source17c.json",
+    "round17/engine/fixture/questions.json",
+    "round17/engine/fixture/source.json",
+    "round17/engine/results-repeat/baseline.json",
+    "round17/engine/results-repeat/inverted.json",
+    "round17/engine/results-repeat/repaired.json",
+    "round17/engine/results-repeat/vocabulary.json",
+    "round17/engine/results/baseline.json",
+    "round17/engine/results/inverted.json",
+    "round17/engine/results/repaired.json",
+    "round17/engine/results/vocabulary.json",
+    "round17/source17c.json"
+   ]
+  }
+ ],
+ "passed": true,
+ "reasons": [],
+ "reference_prompts": 1036,
+ "repeats": 2,
+ "strata": {
+  "gap": 16,
+  "gap-values": 16,
+  "output-choice": 16,
+  "polar": 14,
+  "smaller": 16,
+  "smaller-gap": 16,
+  "unsupported": 16,
+  "values": 10
+ }
+}

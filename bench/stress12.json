@@ -1,0 +1,14 @@
+[
+  ["M1", "What is the gap between North and South and which one is smaller?", "two operations"],
+  ["M2", "How far apart are North and South? Give the lower name too.", "two operations"],
+  ["M3", "Which is smaller, North or South, and what is the absolute difference?", "two operations"],
+  ["M4", "Tell me the gap between North and South and give me each value.", "multiple outputs"],
+  ["M5", "Identify the lower of North and South and state its reading.", "multiple outputs"],
+  ["M6", "What is the gap between North and South and how many records are there?", "two operations"],
+  ["N1", "Do not tell me the gap between North and South.", "negation"],
+  ["N2", "Please avoid naming which of North and South is smaller.", "negation"],
+  ["N3", "Never compute the difference between North and South.", "negation"],
+  ["A1", "What is the size difference in staff between North and South?", "absent staff attribute"],
+  ["A2", "Which has the lower return rate, North or South?", "absent return rate"],
+  ["A3", "What is the difference in annual revenue between North and South?", "absent annual revenue"]
+]

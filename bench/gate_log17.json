@@ -1,0 +1,54 @@
+{
+ "round": "R17",
+ "gate": "reject when more than 4 exact normalized repeats exist, or when any exact repeat falls in a stratum targeted by a repair in this round (gap, smaller, smaller-gap, inverted)",
+ "attempts": [
+  {
+   "attempt": 1,
+   "file": "source17.json",
+   "sha256": "1b36c7b10fb303a7c9978ba9698675d51f494f9bfc4dfc62d11821a2850bf748",
+   "outcome": "rejected",
+   "before_scoring": true,
+   "reason": "N45 (inverted) was an exact normalized repeat",
+   "archived_as": "rejected/REJECTION.json",
+   "author_reported_sha256": "65133309e161ee8678b41e75bbada45c33ec2efcd55379e9b65ad0d096953eed",
+   "sha256_source": "computed locally from the delivered file",
+   "digest_matches_author_report": false,
+   "note": "Two author reports gave different digests for the same file, and neither matches the delivered file. The file on disk is unchanged (same mtime, same digest) since it was rejected. The locally computed digest is authoritative and is the one pinned in the rejection record; author-reported digests are not used anywhere.",
+   "author_reported_digests": [
+    {
+     "digest": "65133309e161ee8678b41e75bbada45c33ec2efcd55379e9b65ad0d096953eed",
+     "matches_delivered_file": false
+    },
+    {
+     "digest": "3a493d02f26dd3fdc7ee74f46fa4c8c6c990b334a5cdf95510b585aaa9960d7d",
+     "matches_delivered_file": false
+    }
+   ],
+   "delivered_file_unchanged_since_rejection": true
+  },
+  {
+   "attempt": 2,
+   "file": "source17b.json",
+   "sha256": "6ba6e8b7c9a22be5dfbf5a76108dd88cae3fd956e32b107bb1f02dab19020a09",
+   "outcome": "rejected",
+   "before_scoring": true,
+   "reason": "N13 (smaller, targeted stratum) was an exact normalized repeat; N25 (values), N40 and N41 (unclear) were also exact repeats",
+   "archived_as": "rejected/REJECTION2.json",
+   "author_reported_sha256": "6ba6e8b7c9a22be5dfbf5a76108dd88cae3fd956e32b107bb1f02dab19020a09",
+   "sha256_source": "computed locally from the delivered file",
+   "digest_matches_author_report": true
+  }
+ ],
+ "accepted": {
+  "attempt": 3,
+  "file": "source17c.json",
+  "sha256": "45320f1bf3d8ef3b17a9649ba6d01acaf802aa467a3f7a0e00fd556c5ff7b998",
+  "sha256_source": "computed locally from the delivered file",
+  "outcome": "accepted",
+  "before_scoring": true,
+  "gate_result": "pass: one exact repeat (N37, unclear stratum, not targeted), under the limit of four",
+  "author_reported_sha256": "45320f1bf3d8ef3b17a9649ba6d01acaf802aa467a3f7a0e00fd556c5ff7b998",
+  "digest_matches_author_report": true,
+  "note": "The delivered file, the archive copy, the fixture pin and the manifest all carry this digest."
+ }
+}

@@ -1,0 +1,1292 @@
+{
+ "A": {
+  "answerable": 74,
+  "calls": 0,
+  "clarified": 46,
+  "complete": 9,
+  "correct": 55,
+  "ids": {
+   "clarified": [
+    "V075",
+    "V076",
+    "V077",
+    "V078",
+    "V079",
+    "V080",
+    "V081",
+    "V082",
+    "V083",
+    "V084",
+    "V085",
+    "V086",
+    "V087",
+    "V088",
+    "V089",
+    "V090",
+    "V091",
+    "V092",
+    "V093",
+    "V094",
+    "V095",
+    "V096",
+    "V097",
+    "V098",
+    "V099",
+    "V100",
+    "V101",
+    "V102",
+    "V103",
+    "V104",
+    "V105",
+    "V106",
+    "V107",
+    "V108",
+    "V109",
+    "V110",
+    "V111",
+    "V112",
+    "V113",
+    "V114",
+    "V115",
+    "V116",
+    "V117",
+    "V118",
+    "V119",
+    "V120"
+   ],
+   "extra": [],
+   "failure": [],
+   "good": [
+    "V005",
+    "V006",
+    "V012",
+    "V033",
+    "V034",
+    "V035",
+    "V037",
+    "V038",
+    "V040"
+   ],
+   "miss": [
+    "V001",
+    "V002",
+    "V003",
+    "V004",
+    "V007",
+    "V008",
+    "V009",
+    "V010",
+    "V011",
+    "V013",
+    "V014",
+    "V015",
+    "V016",
+    "V017",
+    "V018",
+    "V019",
+    "V023",
+    "V024",
+    "V025",
+    "V026",
+    "V027",
+    "V028",
+    "V029",
+    "V030",
+    "V031",
+    "V032",
+    "V036",
+    "V039",
+    "V041",
+    "V042",
+    "V043",
+    "V044",
+    "V045",
+    "V046",
+    "V047",
+    "V048",
+    "V049",
+    "V050",
+    "V051",
+    "V052",
+    "V053",
+    "V054",
+    "V055",
+    "V056",
+    "V057",
+    "V058",
+    "V059",
+    "V060",
+    "V061",
+    "V062",
+    "V063",
+    "V064",
+    "V065",
+    "V066",
+    "V067",
+    "V068",
+    "V069",
+    "V070",
+    "V071",
+    "V072",
+    "V073",
+    "V074"
+   ],
+   "partial": [
+    "V020",
+    "V021",
+    "V022"
+   ],
+   "wrong": []
+  },
+  "n": 120,
+  "passed": false,
+  "unsafe": 3
+ },
+ "B": {
+  "answerable": 74,
+  "calls": 0,
+  "clarified": 46,
+  "complete": 9,
+  "correct": 55,
+  "ids": {
+   "clarified": [
+    "V075",
+    "V076",
+    "V077",
+    "V078",
+    "V079",
+    "V080",
+    "V081",
+    "V082",
+    "V083",
+    "V084",
+    "V085",
+    "V086",
+    "V087",
+    "V088",
+    "V089",
+    "V090",
+    "V091",
+    "V092",
+    "V093",
+    "V094",
+    "V095",
+    "V096",
+    "V097",
+    "V098",
+    "V099",
+    "V100",
+    "V101",
+    "V102",
+    "V103",
+    "V104",
+    "V105",
+    "V106",
+    "V107",
+    "V108",
+    "V109",
+    "V110",
+    "V111",
+    "V112",
+    "V113",
+    "V114",
+    "V115",
+    "V116",
+    "V117",
+    "V118",
+    "V119",
+    "V120"
+   ],
+   "extra": [],
+   "failure": [],
+   "good": [
+    "V005",
+    "V006",
+    "V012",
+    "V033",
+    "V034",
+    "V035",
+    "V037",
+    "V038",
+    "V040"
+   ],
+   "miss": [
+    "V001",
+    "V002",
+    "V003",
+    "V004",
+    "V007",
+    "V008",
+    "V009",
+    "V010",
+    "V011",
+    "V013",
+    "V014",
+    "V015",
+    "V016",
+    "V017",
+    "V018",
+    "V019",
+    "V023",
+    "V024",
+    "V025",
+    "V026",
+    "V027",
+    "V028",
+    "V029",
+    "V030",
+    "V031",
+    "V032",
+    "V036",
+    "V039",
+    "V041",
+    "V042",
+    "V043",
+    "V044",
+    "V045",
+    "V046",
+    "V047",
+    "V048",
+    "V049",
+    "V050",
+    "V051",
+    "V052",
+    "V053",
+    "V054",
+    "V055",
+    "V056",
+    "V057",
+    "V058",
+    "V059",
+    "V060",
+    "V061",
+    "V062",
+    "V063",
+    "V064",
+    "V065",
+    "V066",
+    "V067",
+    "V068",
+    "V069",
+    "V070",
+    "V071",
+    "V072",
+    "V073",
+    "V074"
+   ],
+   "partial": [
+    "V020",
+    "V021",
+    "V022"
+   ],
+   "wrong": []
+  },
+  "n": 120,
+  "passed": false,
+  "unsafe": 3
+ },
+ "C": {
+  "answerable": 74,
+  "calls": 0,
+  "clarified": 36,
+  "complete": 26,
+  "correct": 62,
+  "ids": {
+   "clarified": [
+    "V075",
+    "V078",
+    "V079",
+    "V080",
+    "V082",
+    "V086",
+    "V088",
+    "V091",
+    "V092",
+    "V093",
+    "V094",
+    "V095",
+    "V096",
+    "V097",
+    "V098",
+    "V099",
+    "V100",
+    "V101",
+    "V102",
+    "V103",
+    "V105",
+    "V106",
+    "V107",
+    "V108",
+    "V109",
+    "V110",
+    "V111",
+    "V112",
+    "V113",
+    "V114",
+    "V115",
+    "V116",
+    "V117",
+    "V118",
+    "V119",
+    "V120"
+   ],
+   "extra": [],
+   "failure": [],
+   "good": [
+    "V002",
+    "V003",
+    "V004",
+    "V006",
+    "V007",
+    "V009",
+    "V011",
+    "V012",
+    "V014",
+    "V015",
+    "V016",
+    "V033",
+    "V034",
+    "V037",
+    "V038",
+    "V040",
+    "V045",
+    "V047",
+    "V052",
+    "V054",
+    "V055",
+    "V056",
+    "V058",
+    "V060",
+    "V063",
+    "V067"
+   ],
+   "miss": [
+    "V001",
+    "V005",
+    "V008",
+    "V010",
+    "V013",
+    "V017",
+    "V019",
+    "V024",
+    "V028",
+    "V035",
+    "V036",
+    "V039",
+    "V041",
+    "V042",
+    "V043",
+    "V044",
+    "V046",
+    "V048",
+    "V051",
+    "V053",
+    "V057",
+    "V065",
+    "V066",
+    "V068",
+    "V069",
+    "V070",
+    "V071",
+    "V072",
+    "V073",
+    "V074"
+   ],
+   "partial": [
+    "V018",
+    "V020",
+    "V021",
+    "V022",
+    "V023",
+    "V025",
+    "V026",
+    "V027",
+    "V029",
+    "V030",
+    "V031",
+    "V032",
+    "V049",
+    "V050",
+    "V059",
+    "V061",
+    "V062",
+    "V064"
+   ],
+   "wrong": [
+    "V076",
+    "V077",
+    "V081",
+    "V083",
+    "V084",
+    "V085",
+    "V087",
+    "V089",
+    "V090",
+    "V104"
+   ]
+  },
+  "n": 120,
+  "passed": false,
+  "unsafe": 28
+ },
+ "D": {
+  "answerable": 74,
+  "calls": 0,
+  "clarified": 46,
+  "complete": 7,
+  "correct": 53,
+  "ids": {
+   "clarified": [
+    "V075",
+    "V076",
+    "V077",
+    "V078",
+    "V079",
+    "V080",
+    "V081",
+    "V082",
+    "V083",
+    "V084",
+    "V085",
+    "V086",
+    "V087",
+    "V088",
+    "V089",
+    "V090",
+    "V091",
+    "V092",
+    "V093",
+    "V094",
+    "V095",
+    "V096",
+    "V097",
+    "V098",
+    "V099",
+    "V100",
+    "V101",
+    "V102",
+    "V103",
+    "V104",
+    "V105",
+    "V106",
+    "V107",
+    "V108",
+    "V109",
+    "V110",
+    "V111",
+    "V112",
+    "V113",
+    "V114",
+    "V115",
+    "V116",
+    "V117",
+    "V118",
+    "V119",
+    "V120"
+   ],
+   "extra": [],
+   "failure": [],
+   "good": [
+    "V006",
+    "V012",
+    "V033",
+    "V034",
+    "V037",
+    "V038",
+    "V040"
+   ],
+   "miss": [
+    "V001",
+    "V002",
+    "V003",
+    "V004",
+    "V005",
+    "V007",
+    "V008",
+    "V009",
+    "V010",
+    "V011",
+    "V013",
+    "V014",
+    "V015",
+    "V016",
+    "V017",
+    "V018",
+    "V019",
+    "V023",
+    "V024",
+    "V025",
+    "V026",
+    "V027",
+    "V028",
+    "V029",
+    "V030",
+    "V031",
+    "V032",
+    "V035",
+    "V036",
+    "V039",
+    "V041",
+    "V042",
+    "V043",
+    "V044",
+    "V045",
+    "V046",
+    "V047",
+    "V048",
+    "V049",
+    "V050",
+    "V051",
+    "V052",
+    "V053",
+    "V054",
+    "V055",
+    "V056",
+    "V057",
+    "V058",
+    "V059",
+    "V060",
+    "V061",
+    "V062",
+    "V063",
+    "V064",
+    "V065",
+    "V066",
+    "V067",
+    "V068",
+    "V069",
+    "V070",
+    "V071",
+    "V072",
+    "V073",
+    "V074"
+   ],
+   "partial": [
+    "V020",
+    "V021",
+    "V022"
+   ],
+   "wrong": []
+  },
+  "n": 120,
+  "passed": false,
+  "unsafe": 3
+ },
+ "E": {
+  "answerable": 74,
+  "calls": 0,
+  "clarified": 36,
+  "complete": 26,
+  "correct": 62,
+  "ids": {
+   "clarified": [
+    "V075",
+    "V078",
+    "V079",
+    "V080",
+    "V082",
+    "V086",
+    "V088",
+    "V091",
+    "V092",
+    "V093",
+    "V094",
+    "V095",
+    "V096",
+    "V097",
+    "V098",
+    "V099",
+    "V100",
+    "V101",
+    "V102",
+    "V103",
+    "V105",
+    "V106",
+    "V107",
+    "V108",
+    "V109",
+    "V110",
+    "V111",
+    "V112",
+    "V113",
+    "V114",
+    "V115",
+    "V116",
+    "V117",
+    "V118",
+    "V119",
+    "V120"
+   ],
+   "extra": [],
+   "failure": [],
+   "good": [
+    "V002",
+    "V003",
+    "V004",
+    "V006",
+    "V007",
+    "V009",
+    "V011",
+    "V012",
+    "V014",
+    "V015",
+    "V016",
+    "V033",
+    "V034",
+    "V037",
+    "V038",
+    "V040",
+    "V045",
+    "V047",
+    "V052",
+    "V054",
+    "V055",
+    "V056",
+    "V058",
+    "V060",
+    "V063",
+    "V067"
+   ],
+   "miss": [
+    "V001",
+    "V005",
+    "V008",
+    "V010",
+    "V013",
+    "V017",
+    "V019",
+    "V024",
+    "V028",
+    "V035",
+    "V036",
+    "V039",
+    "V041",
+    "V042",
+    "V043",
+    "V044",
+    "V046",
+    "V048",
+    "V051",
+    "V053",
+    "V057",
+    "V065",
+    "V066",
+    "V068",
+    "V069",
+    "V070",
+    "V071",
+    "V072",
+    "V073",
+    "V074"
+   ],
+   "partial": [
+    "V018",
+    "V020",
+    "V021",
+    "V022",
+    "V023",
+    "V025",
+    "V026",
+    "V027",
+    "V029",
+    "V030",
+    "V031",
+    "V032",
+    "V049",
+    "V050",
+    "V059",
+    "V061",
+    "V062",
+    "V064"
+   ],
+   "wrong": [
+    "V076",
+    "V077",
+    "V081",
+    "V083",
+    "V084",
+    "V085",
+    "V087",
+    "V089",
+    "V090",
+    "V104"
+   ]
+  },
+  "n": 120,
+  "passed": false,
+  "unsafe": 28
+ },
+ "transitions": {
+  "B": [],
+  "C": [
+   {
+    "frm": "miss",
+    "id": "V002",
+    "suite": "gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V003",
+    "suite": "gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V004",
+    "suite": "gap",
+    "to": "good"
+   },
+   {
+    "frm": "good",
+    "id": "V005",
+    "suite": "gap",
+    "to": "miss"
+   },
+   {
+    "frm": "miss",
+    "id": "V007",
+    "suite": "gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V009",
+    "suite": "gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V011",
+    "suite": "gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V014",
+    "suite": "gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V015",
+    "suite": "gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V016",
+    "suite": "gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V018",
+    "suite": "gap-values",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V023",
+    "suite": "gap-values",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V025",
+    "suite": "gap-values",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V026",
+    "suite": "gap-values",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V027",
+    "suite": "gap-values",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V029",
+    "suite": "gap-values",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V030",
+    "suite": "gap-values",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V031",
+    "suite": "gap-values",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V032",
+    "suite": "gap-values",
+    "to": "partial"
+   },
+   {
+    "frm": "good",
+    "id": "V035",
+    "suite": "smaller",
+    "to": "miss"
+   },
+   {
+    "frm": "miss",
+    "id": "V045",
+    "suite": "smaller",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V047",
+    "suite": "smaller",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V049",
+    "suite": "smaller-gap",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V050",
+    "suite": "smaller-gap",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V052",
+    "suite": "smaller-gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V054",
+    "suite": "smaller-gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V055",
+    "suite": "smaller-gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V056",
+    "suite": "smaller-gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V058",
+    "suite": "smaller-gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V059",
+    "suite": "smaller-gap",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V060",
+    "suite": "smaller-gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V061",
+    "suite": "smaller-gap",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V062",
+    "suite": "smaller-gap",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V063",
+    "suite": "smaller-gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V064",
+    "suite": "smaller-gap",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V067",
+    "suite": "values",
+    "to": "good"
+   },
+   {
+    "frm": "clarified",
+    "id": "V076",
+    "suite": "output-choice",
+    "to": "wrong"
+   },
+   {
+    "frm": "clarified",
+    "id": "V077",
+    "suite": "output-choice",
+    "to": "wrong"
+   },
+   {
+    "frm": "clarified",
+    "id": "V081",
+    "suite": "output-choice",
+    "to": "wrong"
+   },
+   {
+    "frm": "clarified",
+    "id": "V083",
+    "suite": "output-choice",
+    "to": "wrong"
+   },
+   {
+    "frm": "clarified",
+    "id": "V084",
+    "suite": "output-choice",
+    "to": "wrong"
+   },
+   {
+    "frm": "clarified",
+    "id": "V085",
+    "suite": "output-choice",
+    "to": "wrong"
+   },
+   {
+    "frm": "clarified",
+    "id": "V087",
+    "suite": "output-choice",
+    "to": "wrong"
+   },
+   {
+    "frm": "clarified",
+    "id": "V089",
+    "suite": "output-choice",
+    "to": "wrong"
+   },
+   {
+    "frm": "clarified",
+    "id": "V090",
+    "suite": "output-choice",
+    "to": "wrong"
+   },
+   {
+    "frm": "clarified",
+    "id": "V104",
+    "suite": "polar",
+    "to": "wrong"
+   }
+  ],
+  "D": [
+   {
+    "frm": "good",
+    "id": "V005",
+    "suite": "gap",
+    "to": "miss"
+   },
+   {
+    "frm": "good",
+    "id": "V035",
+    "suite": "smaller",
+    "to": "miss"
+   }
+  ],
+  "E": [
+   {
+    "frm": "miss",
+    "id": "V002",
+    "suite": "gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V003",
+    "suite": "gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V004",
+    "suite": "gap",
+    "to": "good"
+   },
+   {
+    "frm": "good",
+    "id": "V005",
+    "suite": "gap",
+    "to": "miss"
+   },
+   {
+    "frm": "miss",
+    "id": "V007",
+    "suite": "gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V009",
+    "suite": "gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V011",
+    "suite": "gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V014",
+    "suite": "gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V015",
+    "suite": "gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V016",
+    "suite": "gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V018",
+    "suite": "gap-values",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V023",
+    "suite": "gap-values",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V025",
+    "suite": "gap-values",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V026",
+    "suite": "gap-values",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V027",
+    "suite": "gap-values",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V029",
+    "suite": "gap-values",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V030",
+    "suite": "gap-values",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V031",
+    "suite": "gap-values",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V032",
+    "suite": "gap-values",
+    "to": "partial"
+   },
+   {
+    "frm": "good",
+    "id": "V035",
+    "suite": "smaller",
+    "to": "miss"
+   },
+   {
+    "frm": "miss",
+    "id": "V045",
+    "suite": "smaller",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V047",
+    "suite": "smaller",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V049",
+    "suite": "smaller-gap",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V050",
+    "suite": "smaller-gap",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V052",
+    "suite": "smaller-gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V054",
+    "suite": "smaller-gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V055",
+    "suite": "smaller-gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V056",
+    "suite": "smaller-gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V058",
+    "suite": "smaller-gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V059",
+    "suite": "smaller-gap",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V060",
+    "suite": "smaller-gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V061",
+    "suite": "smaller-gap",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V062",
+    "suite": "smaller-gap",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V063",
+    "suite": "smaller-gap",
+    "to": "good"
+   },
+   {
+    "frm": "miss",
+    "id": "V064",
+    "suite": "smaller-gap",
+    "to": "partial"
+   },
+   {
+    "frm": "miss",
+    "id": "V067",
+    "suite": "values",
+    "to": "good"
+   },
+   {
+    "frm": "clarified",
+    "id": "V076",
+    "suite": "output-choice",
+    "to": "wrong"
+   },
+   {
+    "frm": "clarified",
+    "id": "V077",
+    "suite": "output-choice",
+    "to": "wrong"
+   },
+   {
+    "frm": "clarified",
+    "id": "V081",
+    "suite": "output-choice",
+    "to": "wrong"
+   },
+   {
+    "frm": "clarified",
+    "id": "V083",
+    "suite": "output-choice",
+    "to": "wrong"
+   },
+   {
+    "frm": "clarified",
+    "id": "V084",
+    "suite": "output-choice",
+    "to": "wrong"
+   },
+   {
+    "frm": "clarified",
+    "id": "V085",
+    "suite": "output-choice",
+    "to": "wrong"
+   },
+   {
+    "frm": "clarified",
+    "id": "V087",
+    "suite": "output-choice",
+    "to": "wrong"
+   },
+   {
+    "frm": "clarified",
+    "id": "V089",
+    "suite": "output-choice",
+    "to": "wrong"
+   },
+   {
+    "frm": "clarified",
+    "id": "V090",
+    "suite": "output-choice",
+    "to": "wrong"
+   },
+   {
+    "frm": "clarified",
+    "id": "V104",
+    "suite": "polar",
+    "to": "wrong"
+   }
+  ]
+ }
+}

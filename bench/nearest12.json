@@ -1,0 +1,422 @@
+[
+ {
+  "exact": true,
+  "id": 9,
+  "prior": "what is the gap size between aa and bb",
+  "prompt": "what is the gap size between aa and bb",
+  "ratio": 1.0
+ },
+ {
+  "exact": true,
+  "id": 18,
+  "prior": "what is the numeric gap between aa and bb",
+  "prompt": "what is the numeric gap between aa and bb",
+  "ratio": 1.0
+ },
+ {
+  "exact": true,
+  "id": 26,
+  "prior": "which of aa and bb is smaller",
+  "prompt": "which of aa and bb is smaller",
+  "ratio": 1.0
+ },
+ {
+  "exact": true,
+  "id": 28,
+  "prior": "of aa and bb which has the smaller value",
+  "prompt": "of aa and bb which has the smaller value",
+  "ratio": 1.0
+ },
+ {
+  "exact": true,
+  "id": 36,
+  "prior": "which is smaller aa or bb",
+  "prompt": "which is smaller aa or bb",
+  "ratio": 1.0
+ },
+ {
+  "exact": false,
+  "id": 23,
+  "prior": "between aa and bb which is the smaller quantity",
+  "prompt": "between aa and bb which has the smaller quantity",
+  "ratio": 0.9684
+ },
+ {
+  "exact": false,
+  "id": 11,
+  "prior": "what is the magnitude of difference between aa and bb",
+  "prompt": "what is the magnitude of the difference between aa and bb",
+  "ratio": 0.9636
+ },
+ {
+  "exact": false,
+  "id": 24,
+  "prior": "which is less aa or bb",
+  "prompt": "which is lesser aa or bb",
+  "ratio": 0.9565
+ },
+ {
+  "exact": false,
+  "id": 37,
+  "prior": "of aa and bb the smaller entity",
+  "prompt": "of aa and bb the smaller entity is",
+  "ratio": 0.9538
+ },
+ {
+  "exact": false,
+  "id": 20,
+  "prior": "what is the extent of difference between aa and bb",
+  "prompt": "what is the extent of size difference between aa and bb",
+  "ratio": 0.9524
+ },
+ {
+  "exact": false,
+  "id": 39,
+  "prior": "between aa and bb which is the smaller quantity",
+  "prompt": "between aa and bb which shows the smaller quantity",
+  "ratio": 0.9485
+ },
+ {
+  "exact": false,
+  "id": 31,
+  "prior": "between aa and bb which is the less",
+  "prompt": "between aa and bb which is less",
+  "ratio": 0.9394
+ },
+ {
+  "exact": false,
+  "id": 1,
+  "prior": "what is the difference in magnitude between aa and bb",
+  "prompt": "what is the unsigned difference in magnitude between aa and bb",
+  "ratio": 0.9217
+ },
+ {
+  "exact": false,
+  "id": 30,
+  "prior": "which is smaller aa or bb",
+  "prompt": "who is smaller aa or bb",
+  "ratio": 0.9167
+ },
+ {
+  "exact": false,
+  "id": 21,
+  "prior": "between aa and bb which is lower",
+  "prompt": "between aa and bb which is smaller",
+  "ratio": 0.9091
+ },
+ {
+  "exact": false,
+  "id": 10,
+  "prior": "how does the scale of aa compare to bb in difference",
+  "prompt": "how does the size of aa compare to bb in pure difference",
+  "ratio": 0.9074
+ },
+ {
+  "exact": false,
+  "id": 7,
+  "prior": "how many units separate aa from bb",
+  "prompt": "how many units separate aa from bb in size",
+  "ratio": 0.8947
+ },
+ {
+  "exact": false,
+  "id": 16,
+  "prior": "what is the signed difference between aa and bb",
+  "prompt": "what is the size differential between aa and bb",
+  "ratio": 0.8936
+ },
+ {
+  "exact": false,
+  "id": 51,
+  "prior": "what is the relationship between aa and bb",
+  "prompt": "what is the relationship between aa and bb size wise",
+  "ratio": 0.8936
+ },
+ {
+  "exact": false,
+  "id": 17,
+  "prior": "what is the quantitative separation between aa and bb",
+  "prompt": "what is the magnitude separation between aa and bb",
+  "ratio": 0.8932
+ },
+ {
+  "exact": false,
+  "id": 25,
+  "prior": "compare aa and bb which is less",
+  "prompt": "compare aa and bb which is smaller",
+  "ratio": 0.8923
+ },
+ {
+  "exact": false,
+  "id": 33,
+  "prior": "of aa and bb which is smaller in size",
+  "prompt": "of aa and bb which is smaller in magnitude",
+  "ratio": 0.8861
+ },
+ {
+  "exact": false,
+  "id": 8,
+  "prior": "what is the extent of difference between aa and bb",
+  "prompt": "what is the absolute extent of the difference between aa and bb",
+  "ratio": 0.885
+ },
+ {
+  "exact": false,
+  "id": 14,
+  "prior": "what is the gap between aa and bb",
+  "prompt": "what is the absolute gap between aa and bb",
+  "ratio": 0.88
+ },
+ {
+  "exact": false,
+  "id": 27,
+  "prior": "between aa and bb the smaller magnitude",
+  "prompt": "between aa and bb the smaller is",
+  "ratio": 0.8732
+ },
+ {
+  "exact": false,
+  "id": 6,
+  "prior": "what is the signed difference between aa and bb",
+  "prompt": "what is the absolute size difference between aa and bb",
+  "ratio": 0.8713
+ },
+ {
+  "exact": false,
+  "id": 5,
+  "prior": "what is the gap between aa and bb",
+  "prompt": "what is the magnitude gap between aa and bb",
+  "ratio": 0.8684
+ },
+ {
+  "exact": false,
+  "id": 13,
+  "prior": "what is the difference in value between aa and bb",
+  "prompt": "how great is the difference in size between aa and bb",
+  "ratio": 0.8627
+ },
+ {
+  "exact": false,
+  "id": 12,
+  "prior": "what is the signed difference between aa and bb",
+  "prompt": "what is the size discrepancy between aa and bb",
+  "ratio": 0.8602
+ },
+ {
+  "exact": false,
+  "id": 35,
+  "prior": "between aa and bb which is lower",
+  "prompt": "between aa and bb who is smaller",
+  "ratio": 0.8438
+ },
+ {
+  "exact": false,
+  "id": 45,
+  "prior": "between aa and bb which has the lesser value",
+  "prompt": "between aa and bb which has the greater attribute",
+  "ratio": 0.8387
+ },
+ {
+  "exact": false,
+  "id": 19,
+  "prior": "what is the signed difference between aa and bb",
+  "prompt": "how significant is the size difference between aa and bb",
+  "ratio": 0.835
+ },
+ {
+  "exact": false,
+  "id": 49,
+  "prior": "between aa and bb which is the smaller quantity",
+  "prompt": "between aa and bb which has the larger quantity unclear",
+  "ratio": 0.8235
+ },
+ {
+  "exact": false,
+  "id": 44,
+  "prior": "what is the gap between aa and bb",
+  "prompt": "who is taller between aa and bb",
+  "ratio": 0.8125
+ },
+ {
+  "exact": false,
+  "id": 57,
+  "prior": "between aa and bb which is lower",
+  "prompt": "between aa and bb which is bigger if any",
+  "ratio": 0.8056
+ },
+ {
+  "exact": false,
+  "id": 40,
+  "prior": "what is the span between aa and bb",
+  "prompt": "who is smaller between aa and bb",
+  "ratio": 0.7879
+ },
+ {
+  "exact": false,
+  "id": 54,
+  "prior": "between aa and bb the size difference",
+  "prompt": "between aa and bb what is the size order",
+  "ratio": 0.7792
+ },
+ {
+  "exact": false,
+  "id": 3,
+  "prior": "what is the ratio of aa to bb",
+  "prompt": "what is the size gap from aa to bb",
+  "ratio": 0.7619
+ },
+ {
+  "exact": false,
+  "id": 29,
+  "prior": "which is the smaller of aa and bb",
+  "prompt": "which one is smaller between aa and bb",
+  "ratio": 0.7606
+ },
+ {
+  "exact": false,
+  "id": 38,
+  "prior": "which is the smaller of aa and bb",
+  "prompt": "can you identify the smaller of aa and bb",
+  "ratio": 0.7568
+ },
+ {
+  "exact": false,
+  "id": 53,
+  "prior": "is aa greater than bb",
+  "prompt": "is aa not smaller than bb",
+  "ratio": 0.7391
+ },
+ {
+  "exact": false,
+  "id": 15,
+  "prior": "how much does aa matter to bb",
+  "prompt": "how much does aa differ from bb in size",
+  "ratio": 0.7059
+ },
+ {
+  "exact": false,
+  "id": 52,
+  "prior": "which is less aa or bb",
+  "prompt": "can you tell which is larger aa or bb",
+  "ratio": 0.678
+ },
+ {
+  "exact": false,
+  "id": 32,
+  "prior": "which is the smaller of aa and bb",
+  "prompt": "which has the smaller current quantity aa or bb",
+  "ratio": 0.675
+ },
+ {
+  "exact": false,
+  "id": 46,
+  "prior": "aa compared to bb which is less",
+  "prompt": "is aa comparable to bb on this measure",
+  "ratio": 0.6667
+ },
+ {
+  "exact": false,
+  "id": 50,
+  "prior": "is aa greater than bb",
+  "prompt": "is aa bigger than bb in any way",
+  "ratio": 0.6538
+ },
+ {
+  "exact": false,
+  "id": 60,
+  "prior": "is aa greater than bb",
+  "prompt": "is aa definitely not larger than bb",
+  "ratio": 0.6429
+ },
+ {
+  "exact": false,
+  "id": 59,
+  "prior": "between aa and bb which is the less",
+  "prompt": "between aa and bb can you rank by size",
+  "ratio": 0.6301
+ },
+ {
+  "exact": false,
+  "id": 34,
+  "prior": "which is smaller aa or bb",
+  "prompt": "is aa smaller or bb smaller",
+  "ratio": 0.6154
+ },
+ {
+  "exact": false,
+  "id": 4,
+  "prior": "by how much do the values of aa and bb differ",
+  "prompt": "by how much does aa exceed bb without sign",
+  "ratio": 0.5977
+ },
+ {
+  "exact": false,
+  "id": 56,
+  "prior": "what is the popularity of aa versus bb",
+  "prompt": "what is aa s size versus bb s",
+  "ratio": 0.597
+ },
+ {
+  "exact": false,
+  "id": 58,
+  "prior": "is aa equivalent to bb",
+  "prompt": "is aa s quantity the same as bb s",
+  "ratio": 0.5818
+ },
+ {
+  "exact": false,
+  "id": 2,
+  "prior": "how much does aa matter to bb",
+  "prompt": "how much larger is aa compared to bb in absolute terms",
+  "ratio": 0.5783
+ },
+ {
+  "exact": false,
+  "id": 47,
+  "prior": "what separates aa and bb in scale",
+  "prompt": "what can you say about aa and bb regarding size",
+  "ratio": 0.575
+ },
+ {
+  "exact": false,
+  "id": 22,
+  "prior": "is aa greater than bb",
+  "prompt": "is aa smaller than bb in current measure",
+  "ratio": 0.5574
+ },
+ {
+  "exact": false,
+  "id": 42,
+  "prior": "aa and bb negated not the larger",
+  "prompt": "is aa smaller or bb smaller in the records",
+  "ratio": 0.5405
+ },
+ {
+  "exact": false,
+  "id": 55,
+  "prior": "which is the smaller of aa and bb",
+  "prompt": "is aa ultimately larger smaller or equal to bb",
+  "ratio": 0.5316
+ },
+ {
+  "exact": false,
+  "id": 43,
+  "prior": "how much trust does aa inspire relative to bb",
+  "prompt": "what is aa s value relative to bb absent from records",
+  "ratio": 0.5306
+ },
+ {
+  "exact": false,
+  "id": 48,
+  "prior": "of aa and bb which is lower",
+  "prompt": "does aa exceed bb or vice versa",
+  "ratio": 0.5172
+ },
+ {
+  "exact": false,
+  "id": 41,
+  "prior": "is aa greater than bb",
+  "prompt": "can you determine if aa is not larger than bb",
+  "ratio": 0.4848
+ }
+]

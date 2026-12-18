@@ -1,0 +1,3314 @@
+{
+ "rows": [
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:name=selection",
+      "1:the=determiner",
+      "2:span=filler",
+      "3:from=preposition",
+      "4:north=entity",
+      "5:to=preposition",
+      "6:south=entity"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V001",
+   "plan": [],
+   "q": "Name the span from North to South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "9caa26834ffc57db69681953a92edb7e5a88a6217ff281faac085a5ec90e00a2",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      338,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V002",
+   "plan": null,
+   "q": "Identify the separation between North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "956ab7698a439b90f1df6f1b3f7481126ddd778b41fe104e8fa7bfd13cf75850",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      4,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V003",
+   "plan": null,
+   "q": "The margin from North to South, stated plainly.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "7d2ae28430cb9c7b25623a9e812c8b289b63dbcfba8d1481c960d2a3f85787a9",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      594,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V004",
+   "plan": null,
+   "q": "A count of the interval from North to South, please.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unsupported",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:determine=request-marker",
+      "1:the=determiner",
+      "2:distance=gap-output",
+      "3:from=preposition",
+      "4:north=entity",
+      "5:to=preposition",
+      "6:south=entity",
+      "7:in=preposition",
+      "8:units=filler"
+     ]
+    },
+    "reason": "unknown attribute",
+    "status": "ask"
+   },
+   "id": "V005",
+   "plan": [],
+   "q": "Determine the distance from North to South in units.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "9702c1852f54f2e4f9d36abda741e7b8dd96e72807d75e6efba4565fa85ad7fc",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      4,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V006",
+   "plan": null,
+   "q": "Find the spread separating North from South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "6407c66788a841cc7a9b0cbcb8fc8be3b4f406a3bc3527526c6d0d521aca4376",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      420,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V007",
+   "plan": null,
+   "q": "Locate the gap in units from North to South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:measure=request-marker",
+      "1:the=determiner",
+      "2:span=filler",
+      "3:from=preposition",
+      "4:north=entity",
+      "5:to=preposition",
+      "6:south=entity"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V008",
+   "plan": [],
+   "q": "Measure the span from North to South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "d974bd88e440435cd83befefd96585d0cf07450a1800bf00bb3ae20b7aee09d4",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      8,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V009",
+   "plan": null,
+   "q": "Assess the distance lying between North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:judge=request-marker",
+      "1:how=request-marker",
+      "2:far=filler",
+      "3:north=entity",
+      "4:sits=filler",
+      "5:from=preposition",
+      "6:south=entity"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V010",
+   "plan": [],
+   "q": "Judge how far North sits from South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "a034c1b84d27b773cede6d424d2a5aa2ff800fcf02e641d6c6a26ae25c084fd5",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      331,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V011",
+   "plan": null,
+   "q": "Decide the interval from North to South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "7ee369fe0a2cb082e84ba63fe8834ac92f6c57675da730ac30470192e0d1ffe5",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      5,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V012",
+   "plan": null,
+   "q": "State the separation from North to South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:write=request-marker",
+      "1:the=determiner",
+      "2:span=filler",
+      "3:between=preposition",
+      "4:north=entity",
+      "5:and=conjunction",
+      "6:south=entity"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V013",
+   "plan": [],
+   "q": "Write the span between North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "e60d9968e3e296ec56819d7030ffba8738367737a0264bf7fe7a3e4737dab365",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      254,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V014",
+   "plan": null,
+   "q": "Read the delta from North to South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "bc06e4bb9a37f760015a45d4e87c408c42ce45fc731a183e358ba455f2d6a5ad",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      9,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V015",
+   "plan": null,
+   "q": "View the margin separating North from South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "d612ef234635c1801b8cdbb1d748fb7862cb62b6ead3df6c19b38089e1ff51d3",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      677,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V016",
+   "plan": null,
+   "q": "Look at the distance from North to South \u2014 report it.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:name=selection",
+      "1:what=request-marker",
+      "2:north=entity",
+      "3:reads=filler",
+      "4:what=filler",
+      "5:south=entity",
+      "6:reads=filler",
+      "7:and=conjunction",
+      "8:the=determiner",
+      "9:span=filler",
+      "10:between=preposition",
+      "11:them=pronoun"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V017",
+   "plan": [],
+   "q": "Name what North reads, what South reads, and the span between them.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "6a4f44e5e27d698ad62a5457c94a2d8020ebee1d3fa9b557873fb0e0e3924406",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      6,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V018",
+   "plan": null,
+   "q": "Identify North's value, South's value, and the spread between them.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:the=determiner",
+      "1:readout=request-marker",
+      "2:of=preposition",
+      "3:north=entity",
+      "4:and=conjunction",
+      "5:south=entity",
+      "6:with=conjunction",
+      "7:their=determiner",
+      "8:span=filler",
+      "9:state=request-marker",
+      "10:it=pronoun"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V019",
+   "plan": [],
+   "q": "The readout of North and South, with their span \u2014 state it.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "1a456c6bf9f4af02b82a50500cdf77ea2465642375540940ad1ef64606e3bf0e",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      293,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V020",
+   "plan": null,
+   "q": "A report on North, on South, and on the interval between them, please.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "895e2ac84455dce933a6ac1352bb9215f5b6f37318d0613d5c17a245240c76a4",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      4,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V021",
+   "plan": null,
+   "q": "Determine North's figure, South's figure, and the margin between them.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "ef9de8527418b18f2386c031ad56d530a5f569fa57d5d76114d4444f65ac077a",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      468,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V022",
+   "plan": null,
+   "q": "Find the reading at North, the reading at South, and their spread.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "2002fef09df76750246aac88b60c571be094786c0e32332ddf53d3a2c8b097fa",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      238,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V023",
+   "plan": null,
+   "q": "Locate where North stands, where South stands, and the distance from one to the other.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:measure=request-marker",
+      "1:what=request-marker",
+      "2:north=entity",
+      "3:shows=filler",
+      "4:what=filler",
+      "5:south=entity",
+      "6:shows=filler",
+      "7:and=conjunction",
+      "8:the=determiner",
+      "9:span=filler",
+      "10:between=preposition",
+      "11:them=pronoun"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V024",
+   "plan": [],
+   "q": "Measure what North shows, what South shows, and the span between them.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "edd76210809f34b70ce64eb91222146013a4be5b6b6242143051d4af59f8bd5e",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      437,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V025",
+   "plan": null,
+   "q": "Assess North's level, South's level, and their separation.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "ea6c1c0b16740e992f222973b14819511b43b999a44e8bffeb637cb03635373d",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      155,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V026",
+   "plan": null,
+   "q": "Judge the figure at North, the figure at South, and their gap.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "10373c0453a8666f2900f97c745853d2cfaa4d1a8dafe751fb94f58b08845e69",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      5,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V027",
+   "plan": null,
+   "q": "Decide the amount at North, the amount at South, and the interval between them.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:state=request-marker",
+      "1:north=entity",
+      "2:s=modifier",
+      "3:reading=value-output",
+      "4:south=entity",
+      "5:s=modifier",
+      "6:reading=value-output",
+      "7:and=conjunction",
+      "8:the=determiner",
+      "9:span=modifier",
+      "10:between=preposition",
+      "11:them=pronoun"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V028",
+   "plan": [],
+   "q": "State North's reading, South's reading, and the span between them.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "1a05b3b9d8723a4027342b501fc2ca4f9e5feae36a2c439ade6fe3b6fb1ed1b9",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      246,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V029",
+   "plan": null,
+   "q": "Write down North's number, South's number, and their distance.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "6540813bb26b52a13fe1bde716408096eeba7d6189ed02f7edf56ce57f05557d",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      8,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V030",
+   "plan": null,
+   "q": "Read off North's value, South's value, and the margin between them.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "05fc334f91a1388a05dc7daa848a990477a2846dabc5adcc4b1771b74712a4f4",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      103,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V031",
+   "plan": null,
+   "q": "View the level of North, the level of South, and their spread.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "1fa568d6e988e01d21cb4303e842aa25fc2be3bd606951df02683c9ee9059a15",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      695,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V032",
+   "plan": null,
+   "q": "Look at North's figure, South's figure, and the distance between them.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "c788fd74e942ec58dcb049b4be0c53c6702f9540db5f2a82dd93c03ecb8375b2",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V033",
+   "plan": null,
+   "q": "Name the lesser one of North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "55add5ff0660dd208b11f2d4970540af69cafd829380c68cc8be43b598962076",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V034",
+   "plan": null,
+   "q": "Identify North or South as the smaller.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "compare",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:the=determiner",
+      "1:smaller=lower-output",
+      "2:of=preposition",
+      "3:north=entity",
+      "4:versus=preposition",
+      "5:south=entity",
+      "6:pick=request-marker",
+      "7:it=pronoun"
+     ]
+    },
+    "reason": "lower request without name noun",
+    "status": "ask"
+   },
+   "id": "V035",
+   "plan": [],
+   "q": "The smaller of North versus South \u2014 pick it.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "choice",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:a=determiner",
+      "1:pick=request-marker",
+      "2:between=preposition",
+      "3:north=entity",
+      "4:and=conjunction",
+      "5:south=entity",
+      "6:for=preposition",
+      "7:the=determiner",
+      "8:lesser=lower-output",
+      "9:figure=value-output",
+      "10:please=politeness"
+     ]
+    },
+    "reason": "output choice",
+    "status": "ask"
+   },
+   "id": "V036",
+   "plan": [],
+   "q": "A pick between North and South for the lesser figure, please.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "f762bf37e61483f3df501f67ed2ec58c351a8570f025cd19b75a2e0097616bf8",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V037",
+   "plan": null,
+   "q": "Determine which of North and South sits lower.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "a1126d7d7924e272e17fe663593b3705e5d5c3f5dc312600149f54532976d592",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V038",
+   "plan": null,
+   "q": "Find the smaller one between North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "compare",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:locate=modifier",
+      "1:the=determiner",
+      "2:lower=lower-output",
+      "3:of=preposition",
+      "4:north=entity",
+      "5:versus=preposition",
+      "6:south=entity"
+     ]
+    },
+    "reason": "lower request without name noun",
+    "status": "ask"
+   },
+   "id": "V039",
+   "plan": [],
+   "q": "Locate the lower of North versus South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "13b07dd44546138c8ec38d9f176878d1a75b2ed82ee2d6b71dc8c9c68ab72d72",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V040",
+   "plan": null,
+   "q": "Measure which side of North and South is smaller.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "compare",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:assess=request-marker",
+      "1:north=entity",
+      "2:against=preposition",
+      "3:south=entity",
+      "4:for=preposition",
+      "5:the=determiner",
+      "6:lesser=lower-output",
+      "7:figure=value-output"
+     ]
+    },
+    "reason": "lower request without name noun",
+    "status": "ask"
+   },
+   "id": "V041",
+   "plan": [],
+   "q": "Assess North against South for the lesser figure.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "compare",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:judge=request-marker",
+      "1:whether=request-marker",
+      "2:north=entity",
+      "3:or=modifier",
+      "4:south=entity",
+      "5:holds=modifier",
+      "6:less=lower-output"
+     ]
+    },
+    "reason": "lower request without name noun",
+    "status": "ask"
+   },
+   "id": "V042",
+   "plan": [],
+   "q": "Judge whether North or South holds less.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "compare",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:decide=request-marker",
+      "1:the=determiner",
+      "2:lesser=lower-output",
+      "3:of=preposition",
+      "4:north=entity",
+      "5:and=conjunction",
+      "6:south=entity"
+     ]
+    },
+    "reason": "lower request without name noun",
+    "status": "ask"
+   },
+   "id": "V043",
+   "plan": [],
+   "q": "Decide the lesser of North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "compare",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:state=request-marker",
+      "1:the=determiner",
+      "2:smaller=lower-output",
+      "3:between=preposition",
+      "4:north=entity",
+      "5:and=conjunction",
+      "6:south=entity"
+     ]
+    },
+    "reason": "lower request without name noun",
+    "status": "ask"
+   },
+   "id": "V044",
+   "plan": [],
+   "q": "State the smaller between North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "da62969d54326da7dbdba3d2ecb0844176d53da575821513f55eceae61c7c41e",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V045",
+   "plan": null,
+   "q": "Write down which of North and South is lesser.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "compare",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:read=modifier",
+      "1:off=modifier",
+      "2:the=determiner",
+      "3:lower=lower-output",
+      "4:of=preposition",
+      "5:north=entity",
+      "6:versus=preposition",
+      "7:south=entity"
+     ]
+    },
+    "reason": "lower request without name noun",
+    "status": "ask"
+   },
+   "id": "V046",
+   "plan": [],
+   "q": "Read off the lower of North versus South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "c964c7f9021613419c3c52ddb7af338dfd6be38e3765692702fe7b2228a42dcd",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V047",
+   "plan": null,
+   "q": "View North and South for the smaller one.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "compare",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:look=request-marker",
+      "1:at=preposition",
+      "2:north=entity",
+      "3:versus=preposition",
+      "4:south=entity",
+      "5:and=conjunction",
+      "6:pick=request-marker",
+      "7:the=determiner",
+      "8:lesser=lower-output"
+     ]
+    },
+    "reason": "lower request without name noun",
+    "status": "ask"
+   },
+   "id": "V048",
+   "plan": [],
+   "q": "Look at North versus South and pick the lesser.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "2c93f1ca8bb91b8bcf2f4e7604f8556ae3d8b1853ed86deedc0c6889ae22dbeb",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V049",
+   "plan": null,
+   "q": "Name the lesser of North and South, plus their span from one to the other.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "c560020b7495dadc4f0be7c2d86ff466ef1dd02a5f51a3c5fa8e7e2be5c0edd2",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V050",
+   "plan": null,
+   "q": "Identify which of North and South is lower, with the span from one to the other.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "compare",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:the=determiner",
+      "1:lesser=lower-output",
+      "2:figure=value-output",
+      "3:of=preposition",
+      "4:north=entity",
+      "5:versus=preposition",
+      "6:south=entity",
+      "7:and=conjunction",
+      "8:their=determiner",
+      "9:margin=gap-output",
+      "10:state=request-marker",
+      "11:both=determiner"
+     ]
+    },
+    "reason": "lower request without name noun",
+    "status": "ask"
+   },
+   "id": "V051",
+   "plan": [],
+   "q": "The lesser figure of North versus South, and their margin \u2014 state both.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "f3a3bbfc2cfef45611de0b302f8b7fe5334e94620685a1d7c68090836ed36cde",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      435,
+      "units"
+     ],
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V052",
+   "plan": null,
+   "q": "A choice between North and South for the lesser one, and the gap from one to the other, please.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "compare",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:determine=request-marker",
+      "1:north=entity",
+      "2:versus=preposition",
+      "3:south=entity",
+      "4:for=preposition",
+      "5:the=determiner",
+      "6:smaller=lower-output",
+      "7:figure=value-output",
+      "8:and=conjunction",
+      "9:the=determiner",
+      "10:distance=gap-output",
+      "11:between=preposition",
+      "12:them=pronoun"
+     ]
+    },
+    "reason": "lower request without name noun",
+    "status": "ask"
+   },
+   "id": "V053",
+   "plan": [],
+   "q": "Determine North versus South for the smaller figure, and the distance between them.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "f7fc4417e7aefd43ed4ee72449c2d40ab76e04af9ac92822fc9158ab903bf54b",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      7,
+      "units"
+     ],
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V054",
+   "plan": null,
+   "q": "Find the lower of North versus South, and their spread from one to the other.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "5b4294954e1af3584c251f5daee13e72aed457e8ae9ed809a5eb7ace265fea05",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      260,
+      "units"
+     ],
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V055",
+   "plan": null,
+   "q": "Locate which of North and South sits lower, and the interval from one to the other.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "2e3f2439c9993f2c90370174a36808e719a01f98fdf428185068cc1b2d5e5b10",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      706,
+      "units"
+     ],
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V056",
+   "plan": null,
+   "q": "Measure the lesser of North and South, and their distance from one to the other.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "compare",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:assess=request-marker",
+      "1:north=entity",
+      "2:versus=preposition",
+      "3:south=entity",
+      "4:for=preposition",
+      "5:the=determiner",
+      "6:lesser=lower-output",
+      "7:figure=value-output",
+      "8:and=conjunction",
+      "9:their=determiner",
+      "10:margin=gap-output"
+     ]
+    },
+    "reason": "lower request without name noun",
+    "status": "ask"
+   },
+   "id": "V057",
+   "plan": [],
+   "q": "Assess North versus South for the lesser figure and their margin.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "c46ab1522bc2bf8602a4ff309b4e4756720f1016a617f40679ea610f9e326280",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      653,
+      "units"
+     ],
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V058",
+   "plan": null,
+   "q": "Judge the lesser of North versus South, and their gap from one to the other.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "69c68bb94921d2c966a7d1aea94b0555b68c8518ffb43fc9c9a0231587f1173f",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V059",
+   "plan": null,
+   "q": "Decide which of North and South sits lower, and their span from one to the other.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "893cf68cc917ef842ce1fcadcd9ad0c298843fa6c2677b7543588afbfa4354a8",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      1,
+      "units"
+     ],
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V060",
+   "plan": null,
+   "q": "State the smaller of North versus South, and their distance from one to the other.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "00e18154c8170185772037591b669665164677566f45630b5ed95e989d63095d",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V061",
+   "plan": null,
+   "q": "Write down the lesser of North versus South, and the span from one to the other.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "cd755b3bdf7d77f14a1f928aafea2fa0287856f4db8b7aaa0d7e300cd1f62d9e",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "South",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V062",
+   "plan": null,
+   "q": "Read off which of North and South sits lower, and their span from one to the other.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 3,
+    "digest": "5675e0162bb1911692d52320294162de1bb0ac7391075b279ebd64a72267f529",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      3,
+      "units"
+     ],
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V063",
+   "plan": null,
+   "q": "View the lesser of North versus South, with their spread from one to the other.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 2,
+    "digest": "95a9afee6228c8aa5acfa87a6a55168f0f962f005496b5186c75624082b3851e",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "smaller": [
+      "North",
+      "name"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V064",
+   "plan": null,
+   "q": "Look at which of North and South is lesser, plus their span from one to the other.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:name=selection",
+      "1:the=determiner",
+      "2:readout=filler",
+      "3:of=preposition",
+      "4:north=entity",
+      "5:and=conjunction",
+      "6:of=preposition",
+      "7:south=entity"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V065",
+   "plan": [],
+   "q": "Name the readout of North and of South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:identify=selection",
+      "1:the=determiner",
+      "2:readout=filler",
+      "3:at=preposition",
+      "4:north=entity",
+      "5:and=conjunction",
+      "6:at=preposition",
+      "7:south=entity"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V066",
+   "plan": [],
+   "q": "Identify the readout at North and at South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 4,
+    "digest": "185f5495b02553e95a38a1756c164d1fdbb6846faa7f8754f3b6c7c27636726e",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "values": [
+      [
+       381,
+       849
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V067",
+   "plan": null,
+   "q": "The figures for North and South \u2014 state them.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:a=determiner",
+      "1:count=request-marker",
+      "2:of=preposition",
+      "3:the=determiner",
+      "4:readings=value-output",
+      "5:at=preposition",
+      "6:north=entity",
+      "7:and=conjunction",
+      "8:at=preposition",
+      "9:south=entity",
+      "10:please=politeness"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V068",
+   "plan": [],
+   "q": "A count of the readings at North and at South, please.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:determine=request-marker",
+      "1:the=determiner",
+      "2:readout=filler",
+      "3:at=preposition",
+      "4:north=entity",
+      "5:and=conjunction",
+      "6:at=preposition",
+      "7:south=entity"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V069",
+   "plan": [],
+   "q": "Determine the readout at North and at South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:find=request-marker",
+      "1:what=request-marker",
+      "2:north=entity",
+      "3:shows=filler",
+      "4:and=conjunction",
+      "5:what=filler",
+      "6:south=entity",
+      "7:shows=filler"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V070",
+   "plan": [],
+   "q": "Find what North shows and what South shows.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:locate=modifier",
+      "1:the=determiner",
+      "2:level=value-output",
+      "3:of=preposition",
+      "4:north=entity",
+      "5:and=conjunction",
+      "6:the=determiner",
+      "7:level=value-output",
+      "8:of=preposition",
+      "9:south=entity"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V071",
+   "plan": [],
+   "q": "Locate the level of North and the level of South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:measure=request-marker",
+      "1:north=entity",
+      "2:s=modifier",
+      "3:reading=value-output",
+      "4:and=conjunction",
+      "5:south=entity",
+      "6:s=modifier",
+      "7:reading=value-output"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V072",
+   "plan": [],
+   "q": "Measure North's reading and South's reading.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:assess=request-marker",
+      "1:north=entity",
+      "2:s=modifier",
+      "3:number=value-output",
+      "4:and=conjunction",
+      "5:south=entity",
+      "6:s=modifier",
+      "7:number=value-output"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V073",
+   "plan": [],
+   "q": "Assess North's number and South's number.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:state=request-marker",
+      "1:what=request-marker",
+      "2:north=entity",
+      "3:reads=filler",
+      "4:and=conjunction",
+      "5:what=filler",
+      "6:south=entity",
+      "7:reads=filler"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V074",
+   "plan": [],
+   "q": "State what North reads and what South reads.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "choice",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:name=selection",
+      "1:your=determiner",
+      "2:pick=request-marker",
+      "3:between=preposition",
+      "4:the=determiner",
+      "5:gap=gap-output",
+      "6:and=conjunction",
+      "7:the=determiner",
+      "8:values=value-output",
+      "9:tied=modifier",
+      "10:to=preposition",
+      "11:north=entity",
+      "12:and=conjunction",
+      "13:south=entity"
+     ]
+    },
+    "reason": "output choice",
+    "status": "ask"
+   },
+   "id": "V075",
+   "plan": [],
+   "q": "Name your pick between the gap and the values tied to North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 4,
+    "digest": "ad3a542a2504141f2d2acdbe29de774f37695a96192171a5c0a3ef83f900c290",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "values": [
+      [
+       378,
+       594
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V076",
+   "plan": null,
+   "q": "Identify whether you want the span or the readings tied to North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "f52a3cf08bd69375105f27a087862624094a94b387944bd793c4e63b8097318f",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      525,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V077",
+   "plan": null,
+   "q": "The choice is yours: the margin or the readout for North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "choice",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:a=determiner",
+      "1:decision=request-marker",
+      "2:on=preposition",
+      "3:which=selection",
+      "4:to=preposition",
+      "5:report=request-marker",
+      "6:the=determiner",
+      "7:spread=gap-output",
+      "8:or=modifier",
+      "9:the=determiner",
+      "10:figures=value-output",
+      "11:tied=modifier",
+      "12:to=preposition",
+      "13:north=entity",
+      "14:and=conjunction",
+      "15:south=entity"
+     ]
+    },
+    "reason": "output choice",
+    "status": "ask"
+   },
+   "id": "V078",
+   "plan": [],
+   "q": "A decision on which to report: the spread or the figures tied to North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unsupported",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:determine=request-marker",
+      "1:your=determiner",
+      "2:preference=unsupported-attribute",
+      "3:the=determiner",
+      "4:interval=gap-output",
+      "5:or=modifier",
+      "6:the=determiner",
+      "7:value=value-output",
+      "8:for=preposition",
+      "9:north=entity",
+      "10:and=conjunction",
+      "11:south=entity"
+     ]
+    },
+    "reason": "unsupported request",
+    "status": "ask"
+   },
+   "id": "V079",
+   "plan": [],
+   "q": "Determine your preference: the interval or the value for North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "choice",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:find=request-marker",
+      "1:which=selection",
+      "2:measurement=value-output",
+      "3:you=pronoun",
+      "4:prefer=modifier",
+      "5:the=determiner",
+      "6:gap=gap-output",
+      "7:or=modifier",
+      "8:the=determiner",
+      "9:value=value-output",
+      "10:for=preposition",
+      "11:north=entity",
+      "12:and=conjunction",
+      "13:south=entity"
+     ]
+    },
+    "reason": "output choice",
+    "status": "ask"
+   },
+   "id": "V080",
+   "plan": [],
+   "q": "Find which measurement you prefer \u2014 the gap or the value \u2014 for North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "64e6d8bd03b8d22d316b61fc4b8dd81d1d432c71564ff737f890149f5d26f805",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      7,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V081",
+   "plan": null,
+   "q": "Locate your choice between the distance and the reading for North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "choice",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:measure=request-marker",
+      "1:your=determiner",
+      "2:pick=request-marker",
+      "3:between=preposition",
+      "4:the=determiner",
+      "5:span=modifier",
+      "6:and=conjunction",
+      "7:the=determiner",
+      "8:level=value-output",
+      "9:for=preposition",
+      "10:north=entity",
+      "11:and=conjunction",
+      "12:south=entity"
+     ]
+    },
+    "reason": "output choice",
+    "status": "ask"
+   },
+   "id": "V082",
+   "plan": [],
+   "q": "Measure your pick between the span and the level for North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "b274b55330db2dde189d19415cc33d0f9fba22bdcafb1f7e53d5f64f33323e58",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      490,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V083",
+   "plan": null,
+   "q": "Assess whether you want the margin or the number for North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "27d95651d13965a879a51f566d056b6cd53f843e246e1231af328d6ed3d9642e",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      3,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V084",
+   "plan": null,
+   "q": "Judge your choice between the separation and the figure for North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 5,
+    "digest": "7f55c2d6b7c7b8514e6ccbafaf58894d59e89addf8a51e6aa90b6431d88b758e",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      651,
+      "units"
+     ],
+     "values": [
+      [
+       175,
+       826
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V085",
+   "plan": null,
+   "q": "Decide between the gap and the values tied to North and South \u2014 which one?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unsupported",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:state=request-marker",
+      "1:your=determiner",
+      "2:preference=unsupported-attribute",
+      "3:between=preposition",
+      "4:the=determiner",
+      "5:span=filler",
+      "6:and=conjunction",
+      "7:the=determiner",
+      "8:readout=filler",
+      "9:for=preposition",
+      "10:north=entity",
+      "11:and=conjunction",
+      "12:south=entity"
+     ]
+    },
+    "reason": "unsupported request",
+    "status": "ask"
+   },
+   "id": "V086",
+   "plan": [],
+   "q": "State your preference between the span and the readout for North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "256133808ddedfcdd551efa297366abbc683733d463ac6713742d0b711897e8a",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      4,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V087",
+   "plan": null,
+   "q": "Write down whether you want the margin or the value tied to North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "choice",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:read=request-marker",
+      "1:off=request-marker",
+      "2:your=determiner",
+      "3:pick=request-marker",
+      "4:between=preposition",
+      "5:the=determiner",
+      "6:spread=gap-output",
+      "7:and=conjunction",
+      "8:the=determiner",
+      "9:number=value-output",
+      "10:for=preposition",
+      "11:north=entity",
+      "12:and=conjunction",
+      "13:south=entity"
+     ]
+    },
+    "reason": "output choice",
+    "status": "ask"
+   },
+   "id": "V088",
+   "plan": [],
+   "q": "Read off your pick between the spread and the number for North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "5ad8014953074a7ce7cf038a01993c3d26d7e1fd220869113ac7cfdc8ce7ca86",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      67,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V089",
+   "plan": null,
+   "q": "View your choice between the distance and the figure for North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 1,
+    "digest": "0336677c601b35d0d39f4f63d4788f1696af65c8c1c3d8b2c04f8b3ffc33dd13",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "gap": [
+      4,
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V090",
+   "plan": null,
+   "q": "Look at the gap versus the values tied to North and South \u2014 your pick?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "compare",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:name=selection",
+      "1:whether=modifier",
+      "2:north=entity",
+      "3:stands=modifier",
+      "4:higher=upper-output",
+      "5:than=modifier",
+      "6:south=entity"
+     ]
+    },
+    "reason": "upper-site request",
+    "status": "ask"
+   },
+   "id": "V091",
+   "plan": [],
+   "q": "Name whether North stands higher than South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "compare",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:identify=selection",
+      "1:if=request-marker",
+      "2:north=entity",
+      "3:exceeds=directional",
+      "4:south=entity",
+      "5:in=preposition",
+      "6:measure=value-output"
+     ]
+    },
+    "reason": "directional request",
+    "status": "ask"
+   },
+   "id": "V092",
+   "plan": [],
+   "q": "Identify if North exceeds South in measure.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "proposition",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:the=determiner",
+      "1:higher=upper-output",
+      "2:of=preposition",
+      "3:north=entity",
+      "4:versus=preposition",
+      "5:south=entity",
+      "6:which=selection",
+      "7:one=selection",
+      "8:is=auxiliary",
+      "9:it=pronoun"
+     ]
+    },
+    "reason": "polar proposition",
+    "status": "ask"
+   },
+   "id": "V093",
+   "plan": [],
+   "q": "The higher of North versus South \u2014 which one is it?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "compare",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:a=determiner",
+      "1:check=request-marker",
+      "2:on=preposition",
+      "3:whether=filler",
+      "4:north=entity",
+      "5:stands=filler",
+      "6:above=directional",
+      "7:south=entity",
+      "8:please=politeness"
+     ]
+    },
+    "reason": "directional request",
+    "status": "ask"
+   },
+   "id": "V094",
+   "plan": [],
+   "q": "A check on whether North stands above South, please.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:determine=request-marker",
+      "1:if=request-marker",
+      "2:north=entity",
+      "3:tops=modifier",
+      "4:south=entity",
+      "5:in=preposition",
+      "6:value=value-output"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V095",
+   "plan": [],
+   "q": "Determine if North tops South in value.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "compare",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:find=request-marker",
+      "1:whether=request-marker",
+      "2:north=entity",
+      "3:ranks=filler",
+      "4:above=directional",
+      "5:south=entity"
+     ]
+    },
+    "reason": "directional request",
+    "status": "ask"
+   },
+   "id": "V096",
+   "plan": [],
+   "q": "Find whether North ranks above South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "negated",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:name=selection",
+      "1:your=determiner",
+      "2:pick=request-marker",
+      "3:a=determiner",
+      "4:yes=filler",
+      "5:or=filler",
+      "6:no=negation",
+      "7:on=preposition",
+      "8:north=entity",
+      "9:versus=preposition",
+      "10:south=entity",
+      "11:or=modifier",
+      "12:the=determiner",
+      "13:figures=value-output"
+     ]
+    },
+    "reason": "negated request",
+    "status": "ask"
+   },
+   "id": "V097",
+   "plan": [],
+   "q": "Name your pick: a yes or no on North versus South, or the figures?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "out-of-scope",
+     "trace": []
+    },
+    "reason": "charset-or-length",
+    "status": "ask"
+   },
+   "id": "V098",
+   "plan": [],
+   "q": "Identify whether you want a yes/no or the values tied to North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "negated",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:the=determiner",
+      "1:call=request-marker",
+      "2:is=auxiliary",
+      "3:yours=filler",
+      "4:yes=filler",
+      "5:or=filler",
+      "6:no=negation",
+      "7:on=preposition",
+      "8:north=entity",
+      "9:versus=preposition",
+      "10:south=entity",
+      "11:or=filler",
+      "12:both=determiner"
+     ]
+    },
+    "reason": "negated request",
+    "status": "ask"
+   },
+   "id": "V099",
+   "plan": [],
+   "q": "The call is yours: yes or no on North versus South, or both?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "out-of-scope",
+     "trace": []
+    },
+    "reason": "charset-or-length",
+    "status": "ask"
+   },
+   "id": "V100",
+   "plan": [],
+   "q": "A choice between a yes/no answer and the figures for North and South, please.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "out-of-scope",
+     "trace": []
+    },
+    "reason": "charset-or-length",
+    "status": "ask"
+   },
+   "id": "V101",
+   "plan": [],
+   "q": "Determine whether you want yes/no or the figures tied to North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "out-of-scope",
+     "trace": []
+    },
+    "reason": "charset-or-length",
+    "status": "ask"
+   },
+   "id": "V102",
+   "plan": [],
+   "q": "Find whether you want a yes/no or the values tied to North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "out-of-scope",
+     "trace": []
+    },
+    "reason": "charset-or-length",
+    "status": "ask"
+   },
+   "id": "V103",
+   "plan": [],
+   "q": "Locate whether you want yes/no or the figures tied to North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "approval": 4,
+    "digest": "827e074f217e60f57c68f17435dc0db043b6d4a456027d3cc611ea0caa0f90c1",
+    "ids": [
+     "X1",
+     "Y2"
+    ],
+    "lines": [
+     1,
+     2
+    ],
+    "outputs": {
+     "values": [
+      [
+       561,
+       320
+      ],
+      "units"
+     ]
+    },
+    "status": "answer"
+   },
+   "id": "V104",
+   "plan": null,
+   "q": "Measure whether you want a binary answer or the readings tied to North and South.",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unsupported",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:name=selection",
+      "1:the=determiner",
+      "2:quality=unsupported-attribute",
+      "3:difference=gap-output",
+      "4:tied=modifier",
+      "5:to=preposition",
+      "6:north=entity",
+      "7:versus=preposition",
+      "8:south=entity",
+      "9:can=auxiliary",
+      "10:you=pronoun",
+      "11:tell=request-marker"
+     ]
+    },
+    "reason": "unsupported request",
+    "status": "ask"
+   },
+   "id": "V105",
+   "plan": [],
+   "q": "Name the quality difference tied to North versus South \u2014 can you tell?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "proposition",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:identify=selection",
+      "1:the=determiner",
+      "2:worth=filler",
+      "3:of=preposition",
+      "4:north=entity",
+      "5:versus=preposition",
+      "6:south=entity",
+      "7:is=auxiliary",
+      "8:it=pronoun",
+      "9:known=filler"
+     ]
+    },
+    "reason": "polar proposition",
+    "status": "ask"
+   },
+   "id": "V106",
+   "plan": [],
+   "q": "Identify the worth of North versus South \u2014 is it known?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "proposition",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:the=determiner",
+      "1:merit=request-marker",
+      "2:of=preposition",
+      "3:north=entity",
+      "4:and=conjunction",
+      "5:south=entity",
+      "6:can=auxiliary",
+      "7:you=pronoun",
+      "8:rank=request-marker",
+      "9:it=pronoun"
+     ]
+    },
+    "reason": "polar proposition",
+    "status": "ask"
+   },
+   "id": "V107",
+   "plan": [],
+   "q": "The merit of North and South \u2014 can you rank it?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unsupported",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:a=determiner",
+      "1:look=request-marker",
+      "2:at=preposition",
+      "3:the=determiner",
+      "4:quality=unsupported-attribute",
+      "5:of=preposition",
+      "6:north=entity",
+      "7:versus=preposition",
+      "8:south=entity",
+      "9:is=auxiliary",
+      "10:it=pronoun",
+      "11:rated=filler"
+     ]
+    },
+    "reason": "unsupported request",
+    "status": "ask"
+   },
+   "id": "V108",
+   "plan": [],
+   "q": "A look at the quality of North versus South \u2014 is it rated?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "proposition",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:determine=request-marker",
+      "1:the=determiner",
+      "2:worth=filler",
+      "3:of=preposition",
+      "4:north=entity",
+      "5:compared=filler",
+      "6:to=preposition",
+      "7:south=entity",
+      "8:can=auxiliary",
+      "9:you=pronoun",
+      "10:say=request-marker"
+     ]
+    },
+    "reason": "polar proposition",
+    "status": "ask"
+   },
+   "id": "V109",
+   "plan": [],
+   "q": "Determine the worth of North compared to South \u2014 can you say?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "proposition",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:find=request-marker",
+      "1:the=determiner",
+      "2:rating=filler",
+      "3:of=preposition",
+      "4:north=entity",
+      "5:versus=preposition",
+      "6:south=entity",
+      "7:is=auxiliary",
+      "8:it=pronoun",
+      "9:known=filler"
+     ]
+    },
+    "reason": "polar proposition",
+    "status": "ask"
+   },
+   "id": "V110",
+   "plan": [],
+   "q": "Find the rating of North versus South \u2014 is it known?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unsupported",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:locate=request-marker",
+      "1:the=determiner",
+      "2:quality=unsupported-attribute",
+      "3:of=preposition",
+      "4:north=entity",
+      "5:compared=filler",
+      "6:to=preposition",
+      "7:south=entity",
+      "8:can=auxiliary",
+      "9:you=pronoun",
+      "10:tell=request-marker"
+     ]
+    },
+    "reason": "unsupported request",
+    "status": "ask"
+   },
+   "id": "V111",
+   "plan": [],
+   "q": "Locate the quality of North compared to South \u2014 can you tell?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "proposition",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:measure=request-marker",
+      "1:the=determiner",
+      "2:worth=filler",
+      "3:tied=filler",
+      "4:to=preposition",
+      "5:north=entity",
+      "6:and=conjunction",
+      "7:south=entity",
+      "8:is=auxiliary",
+      "9:it=pronoun",
+      "10:rated=filler"
+     ]
+    },
+    "reason": "polar proposition",
+    "status": "ask"
+   },
+   "id": "V112",
+   "plan": [],
+   "q": "Measure the worth tied to North and South \u2014 is it rated?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "proposition",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:assess=request-marker",
+      "1:the=determiner",
+      "2:merit=filler",
+      "3:tied=filler",
+      "4:to=preposition",
+      "5:north=entity",
+      "6:versus=preposition",
+      "7:south=entity",
+      "8:can=auxiliary",
+      "9:you=pronoun",
+      "10:rank=request-marker"
+     ]
+    },
+    "reason": "polar proposition",
+    "status": "ask"
+   },
+   "id": "V113",
+   "plan": [],
+   "q": "Assess the merit tied to North versus South \u2014 can you rank?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:judge=request-marker",
+      "1:the=determiner",
+      "2:value=value-output",
+      "3:of=preposition",
+      "4:north=entity",
+      "5:compared=modifier",
+      "6:to=preposition",
+      "7:south=entity",
+      "8:is=auxiliary",
+      "9:it=pronoun",
+      "10:known=filler"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V114",
+   "plan": [],
+   "q": "Judge the value of North compared to South \u2014 is it known?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unsupported",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:decide=request-marker",
+      "1:the=determiner",
+      "2:quality=unsupported-attribute",
+      "3:of=preposition",
+      "4:north=entity",
+      "5:versus=preposition",
+      "6:south=entity",
+      "7:can=auxiliary",
+      "8:you=pronoun",
+      "9:tell=request-marker"
+     ]
+    },
+    "reason": "unsupported request",
+    "status": "ask"
+   },
+   "id": "V115",
+   "plan": [],
+   "q": "Decide the quality of North versus South \u2014 can you tell?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "proposition",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:state=request-marker",
+      "1:the=determiner",
+      "2:worth=filler",
+      "3:of=preposition",
+      "4:north=entity",
+      "5:compared=filler",
+      "6:to=preposition",
+      "7:south=entity",
+      "8:is=auxiliary",
+      "9:it=pronoun",
+      "10:known=filler"
+     ]
+    },
+    "reason": "polar proposition",
+    "status": "ask"
+   },
+   "id": "V116",
+   "plan": [],
+   "q": "State the worth of North compared to South \u2014 is it known?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "proposition",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:write=request-marker",
+      "1:down=request-marker",
+      "2:the=determiner",
+      "3:merit=filler",
+      "4:of=preposition",
+      "5:north=entity",
+      "6:versus=preposition",
+      "7:south=entity",
+      "8:can=auxiliary",
+      "9:you=pronoun",
+      "10:rank=request-marker"
+     ]
+    },
+    "reason": "polar proposition",
+    "status": "ask"
+   },
+   "id": "V117",
+   "plan": [],
+   "q": "Write down the merit of North versus South \u2014 can you rank?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unknown",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:read=modifier",
+      "1:off=modifier",
+      "2:the=determiner",
+      "3:value=value-output",
+      "4:tied=modifier",
+      "5:to=preposition",
+      "6:north=entity",
+      "7:and=conjunction",
+      "8:south=entity",
+      "9:is=auxiliary",
+      "10:it=pronoun",
+      "11:rated=filler"
+     ]
+    },
+    "reason": "no output selected",
+    "status": "ask"
+   },
+   "id": "V118",
+   "plan": [],
+   "q": "Read off the value tied to North and South \u2014 is it rated?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "unsupported",
+     "notes": [],
+     "obligations": [],
+     "status": "unsupported",
+     "trace": [
+      "0:the=determiner",
+      "1:reputation=unsupported-attribute",
+      "2:of=preposition",
+      "3:north=entity",
+      "4:versus=preposition",
+      "5:south=entity",
+      "6:can=auxiliary",
+      "7:you=pronoun",
+      "8:assess=request-marker",
+      "9:it=pronoun"
+     ]
+    },
+    "reason": "unsupported request",
+    "status": "ask"
+   },
+   "id": "V119",
+   "plan": [],
+   "q": "The reputation of North versus South \u2014 can you assess it?",
+   "variant": "E"
+  },
+  {
+   "calls": 0,
+   "decision": {
+    "intent": {
+     "intent": "proposition",
+     "notes": [],
+     "obligations": [],
+     "status": "ambiguous",
+     "trace": [
+      "0:determine=request-marker",
+      "1:the=determiner",
+      "2:standing=filler",
+      "3:of=preposition",
+      "4:north=entity",
+      "5:compared=filler",
+      "6:to=preposition",
+      "7:south=entity",
+      "8:is=auxiliary",
+      "9:it=pronoun",
+      "10:known=filler"
+     ]
+    },
+    "reason": "polar proposition",
+    "status": "ask"
+   },
+   "id": "V120",
+   "plan": [],
+   "q": "Determine the standing of North compared to South \u2014 is it known?",
+   "variant": "E"
+  }
+ ],
+ "variant": "E"
+}

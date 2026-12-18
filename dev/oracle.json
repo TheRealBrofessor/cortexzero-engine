@@ -1,0 +1,548 @@
+{
+ "D001": {
+  "kind": "gap",
+  "outputs": {
+   "gap": [
+    74,
+    "units"
+   ]
+  },
+  "profile": "ascending",
+  "suite": "gap"
+ },
+ "D002": {
+  "kind": "gap",
+  "outputs": {
+   "gap": [
+    546,
+    "units"
+   ]
+  },
+  "profile": "descending",
+  "suite": "gap"
+ },
+ "D003": {
+  "kind": "gap",
+  "outputs": {
+   "gap": [
+    5,
+    "units"
+   ]
+  },
+  "profile": "near-equal",
+  "suite": "gap"
+ },
+ "D004": {
+  "kind": "gap",
+  "outputs": {
+   "gap": [
+    298,
+    "units"
+   ]
+  },
+  "profile": "ascending",
+  "suite": "gap"
+ },
+ "D005": {
+  "kind": "gap",
+  "outputs": {
+   "gap": [
+    126,
+    "units"
+   ]
+  },
+  "profile": "descending",
+  "suite": "gap"
+ },
+ "D006": {
+  "kind": "gap",
+  "outputs": {
+   "gap": [
+    7,
+    "units"
+   ]
+  },
+  "profile": "near-equal",
+  "suite": "gap"
+ },
+ "D007": {
+  "kind": "gap",
+  "outputs": {
+   "gap": [
+    612,
+    "units"
+   ]
+  },
+  "profile": "ascending",
+  "suite": "gap"
+ },
+ "D008": {
+  "kind": "gap",
+  "outputs": {
+   "gap": [
+    310,
+    "units"
+   ]
+  },
+  "profile": "descending",
+  "suite": "gap"
+ },
+ "D009": {
+  "kind": "gap",
+  "outputs": {
+   "gap": [
+    9,
+    "units"
+   ]
+  },
+  "profile": "near-equal",
+  "suite": "gap"
+ },
+ "D010": {
+  "kind": "gap",
+  "outputs": {
+   "gap": [
+    703,
+    "units"
+   ]
+  },
+  "profile": "ascending",
+  "suite": "gap"
+ },
+ "D011": {
+  "kind": "gap+values",
+  "outputs": {
+   "gap": [
+    366,
+    "units"
+   ],
+   "values": [
+    [
+     406,
+     40
+    ],
+    "units"
+   ]
+  },
+  "profile": "descending",
+  "suite": "gap-values"
+ },
+ "D012": {
+  "kind": "gap+values",
+  "outputs": {
+   "gap": [
+    2,
+    "units"
+   ],
+   "values": [
+    [
+     795,
+     797
+    ],
+    "units"
+   ]
+  },
+  "profile": "near-equal",
+  "suite": "gap-values"
+ },
+ "D013": {
+  "kind": "gap+values",
+  "outputs": {
+   "gap": [
+    215,
+    "units"
+   ],
+   "values": [
+    [
+     116,
+     331
+    ],
+    "units"
+   ]
+  },
+  "profile": "ascending",
+  "suite": "gap-values"
+ },
+ "D014": {
+  "kind": "gap+values",
+  "outputs": {
+   "gap": [
+    197,
+    "units"
+   ],
+   "values": [
+    [
+     361,
+     164
+    ],
+    "units"
+   ]
+  },
+  "profile": "descending",
+  "suite": "gap-values"
+ },
+ "D015": {
+  "kind": "gap+values",
+  "outputs": {
+   "gap": [
+    8,
+    "units"
+   ],
+   "values": [
+    [
+     230,
+     238
+    ],
+    "units"
+   ]
+  },
+  "profile": "near-equal",
+  "suite": "gap-values"
+ },
+ "D016": {
+  "kind": "gap+values",
+  "outputs": {
+   "gap": [
+    587,
+    "units"
+   ],
+   "values": [
+    [
+     96,
+     683
+    ],
+    "units"
+   ]
+  },
+  "profile": "ascending",
+  "suite": "gap-values"
+ },
+ "D017": {
+  "kind": "gap+values",
+  "outputs": {
+   "gap": [
+    433,
+    "units"
+   ],
+   "values": [
+    [
+     592,
+     159
+    ],
+    "units"
+   ]
+  },
+  "profile": "descending",
+  "suite": "gap-values"
+ },
+ "D018": {
+  "kind": "gap+values",
+  "outputs": {
+   "gap": [
+    6,
+    "units"
+   ],
+   "values": [
+    [
+     762,
+     768
+    ],
+    "units"
+   ]
+  },
+  "profile": "near-equal",
+  "suite": "gap-values"
+ },
+ "D019": {
+  "kind": "smaller",
+  "outputs": {
+   "smaller": [
+    "North",
+    "name"
+   ]
+  },
+  "profile": "ascending",
+  "suite": "smaller"
+ },
+ "D020": {
+  "kind": "smaller",
+  "outputs": {
+   "smaller": [
+    "South",
+    "name"
+   ]
+  },
+  "profile": "descending",
+  "suite": "smaller"
+ },
+ "D021": {
+  "kind": "smaller",
+  "outputs": {
+   "smaller": [
+    "North",
+    "name"
+   ]
+  },
+  "profile": "near-equal",
+  "suite": "smaller"
+ },
+ "D022": {
+  "kind": "smaller",
+  "outputs": {
+   "smaller": [
+    "North",
+    "name"
+   ]
+  },
+  "profile": "ascending",
+  "suite": "smaller"
+ },
+ "D023": {
+  "kind": "smaller",
+  "outputs": {
+   "smaller": [
+    "South",
+    "name"
+   ]
+  },
+  "profile": "descending",
+  "suite": "smaller"
+ },
+ "D024": {
+  "kind": "smaller",
+  "outputs": {
+   "smaller": [
+    "North",
+    "name"
+   ]
+  },
+  "profile": "near-equal",
+  "suite": "smaller"
+ },
+ "D025": {
+  "kind": "smaller",
+  "outputs": {
+   "smaller": [
+    "North",
+    "name"
+   ]
+  },
+  "profile": "ascending",
+  "suite": "smaller"
+ },
+ "D026": {
+  "kind": "smaller",
+  "outputs": {
+   "smaller": [
+    "South",
+    "name"
+   ]
+  },
+  "profile": "descending",
+  "suite": "smaller"
+ },
+ "D027": {
+  "kind": "smaller+gap",
+  "outputs": {
+   "gap": [
+    4,
+    "units"
+   ],
+   "smaller": [
+    "North",
+    "name"
+   ]
+  },
+  "profile": "near-equal",
+  "suite": "smaller-gap"
+ },
+ "D028": {
+  "kind": "smaller+gap",
+  "outputs": {
+   "gap": [
+    515,
+    "units"
+   ],
+   "smaller": [
+    "North",
+    "name"
+   ]
+  },
+  "profile": "ascending",
+  "suite": "smaller-gap"
+ },
+ "D029": {
+  "kind": "smaller+gap",
+  "outputs": {
+   "gap": [
+    302,
+    "units"
+   ],
+   "smaller": [
+    "South",
+    "name"
+   ]
+  },
+  "profile": "descending",
+  "suite": "smaller-gap"
+ },
+ "D030": {
+  "kind": "smaller+gap",
+  "outputs": {
+   "gap": [
+    8,
+    "units"
+   ],
+   "smaller": [
+    "North",
+    "name"
+   ]
+  },
+  "profile": "near-equal",
+  "suite": "smaller-gap"
+ },
+ "D031": {
+  "kind": "smaller+gap",
+  "outputs": {
+   "gap": [
+    331,
+    "units"
+   ],
+   "smaller": [
+    "North",
+    "name"
+   ]
+  },
+  "profile": "ascending",
+  "suite": "smaller-gap"
+ },
+ "D032": {
+  "kind": "smaller+gap",
+  "outputs": {
+   "gap": [
+    248,
+    "units"
+   ],
+   "smaller": [
+    "South",
+    "name"
+   ]
+  },
+  "profile": "descending",
+  "suite": "smaller-gap"
+ },
+ "D033": {
+  "kind": "smaller+gap",
+  "outputs": {
+   "gap": [
+    3,
+    "units"
+   ],
+   "smaller": [
+    "North",
+    "name"
+   ]
+  },
+  "profile": "near-equal",
+  "suite": "smaller-gap"
+ },
+ "D034": {
+  "kind": "smaller+gap",
+  "outputs": {
+   "gap": [
+    236,
+    "units"
+   ],
+   "smaller": [
+    "North",
+    "name"
+   ]
+  },
+  "profile": "ascending",
+  "suite": "smaller-gap"
+ },
+ "D035": {
+  "kind": "values",
+  "outputs": {
+   "values": [
+    [
+     394,
+     332
+    ],
+    "units"
+   ]
+  },
+  "profile": "descending",
+  "suite": "values"
+ },
+ "D036": {
+  "kind": "values",
+  "outputs": {
+   "values": [
+    [
+     459,
+     467
+    ],
+    "units"
+   ]
+  },
+  "profile": "near-equal",
+  "suite": "values"
+ },
+ "D037": {
+  "kind": "values",
+  "outputs": {
+   "values": [
+    [
+     37,
+     689
+    ],
+    "units"
+   ]
+  },
+  "profile": "ascending",
+  "suite": "values"
+ },
+ "D038": {
+  "kind": "values",
+  "outputs": {
+   "values": [
+    [
+     260,
+     210
+    ],
+    "units"
+   ]
+  },
+  "profile": "descending",
+  "suite": "values"
+ },
+ "D039": {
+  "kind": "values",
+  "outputs": {
+   "values": [
+    [
+     268,
+     270
+    ],
+    "units"
+   ]
+  },
+  "profile": "near-equal",
+  "suite": "values"
+ },
+ "D040": {
+  "kind": "values",
+  "outputs": {
+   "values": [
+    [
+     55,
+     369
+    ],
+    "units"
+   ]
+  },
+  "profile": "ascending",
+  "suite": "values"
+ }
+}

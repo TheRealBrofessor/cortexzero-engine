@@ -1,0 +1,842 @@
+[
+  {
+    "id": 1,
+    "kind": "gap",
+    "q": "How many units separate {A} from {B}?",
+    "op": "gap",
+    "why": "Requests only the unsigned difference between the two readings."
+  },
+  {
+    "id": 2,
+    "kind": "gap",
+    "q": "What is the disparity between {A} and {B}?",
+    "op": "gap",
+    "why": "Asks for the difference between the two records alone."
+  },
+  {
+    "id": 3,
+    "kind": "gap",
+    "q": "What margin lies between {A} and {B}?",
+    "op": "gap",
+    "why": "Seeks only the numeric gap between {A} and {B}."
+  },
+  {
+    "id": 4,
+    "kind": "gap",
+    "q": "The delta for {A} versus {B}: what is it?",
+    "op": "gap",
+    "why": "Requests solely the difference between the two readings."
+  },
+  {
+    "id": 5,
+    "kind": "gap",
+    "q": "How much does {A} differ from {B}?",
+    "op": "gap",
+    "why": "Asks only for how far apart the two readings are."
+  },
+  {
+    "id": 6,
+    "kind": "gap",
+    "q": "The spread between {A} and {B}: how large?",
+    "op": "gap",
+    "why": "Requests only the spread between {A} and {B}."
+  },
+  {
+    "id": 7,
+    "kind": "gap",
+    "q": "Measure the offset between {A} and {B}.",
+    "op": "gap",
+    "why": "Requests only the offset between the two readings."
+  },
+  {
+    "id": 8,
+    "kind": "gap",
+    "q": "{A} against {B}: state their numeric disparity.",
+    "op": "gap",
+    "why": "Asks only for the disparity between the two records."
+  },
+  {
+    "id": 9,
+    "kind": "gap",
+    "q": "Between {A} and {B}, how large is the separation?",
+    "op": "gap",
+    "why": "Seeks only the separation between {A} and {B}."
+  },
+  {
+    "id": 10,
+    "kind": "gap",
+    "q": "{A} then {B}: give their spread.",
+    "op": "gap",
+    "why": "Requests only the spread between {A} and {B}."
+  },
+  {
+    "id": 11,
+    "kind": "gap",
+    "q": "The two readings {A} and {B}: what unsigned difference?",
+    "op": "gap",
+    "why": "Asks only for the unsigned difference between the readings."
+  },
+  {
+    "id": 12,
+    "kind": "gap",
+    "q": "What number stands between the readings of {A} and {B}?",
+    "op": "gap",
+    "why": "Requests only the numeric difference between {A} and {B}."
+  },
+  {
+    "id": 13,
+    "kind": "gap",
+    "q": "Compare {A} to {B}: state only their gap.",
+    "op": "gap",
+    "why": "Asks only for the gap between the two records."
+  },
+  {
+    "id": 14,
+    "kind": "gap",
+    "q": "{A} compared with {B}: the numerical disparity?",
+    "op": "gap",
+    "why": "Requests only the disparity between {A} and {B}."
+  },
+  {
+    "id": 15,
+    "kind": "gap",
+    "q": "For {A} and {B}, what is the offset in units?",
+    "op": "gap",
+    "why": "Seeks only the offset between the two readings."
+  },
+  {
+    "id": 16,
+    "kind": "gap",
+    "q": "How much higher is one reading than the other — {A} versus {B}?",
+    "op": "gap",
+    "why": "Asks only for the unsigned difference between the two readings."
+  },
+  {
+    "id": 17,
+    "kind": "gap-values",
+    "q": "Provide the disparity between {A} and {B} and also both readings.",
+    "op": "gap+values",
+    "why": "Requests both the gap and both readings explicitly."
+  },
+  {
+    "id": 18,
+    "kind": "gap-values",
+    "q": "What is the spread from {A} to {B}, together with each reading?",
+    "op": "gap+values",
+    "why": "Asks for the spread and both readings in one sentence."
+  },
+  {
+    "id": 19,
+    "kind": "gap-values",
+    "q": "State the offset between {A} and {B} and list both values.",
+    "op": "gap+values",
+    "why": "Requests both the offset and each value explicitly."
+  },
+  {
+    "id": 20,
+    "kind": "gap-values",
+    "q": "{A} then {B}: tell me their gap and the two readings.",
+    "op": "gap+values",
+    "why": "Requests both the gap and both readings together."
+  },
+  {
+    "id": 21,
+    "kind": "gap-values",
+    "q": "How distant are {A} and {B}, and what does each read?",
+    "op": "gap+values",
+    "why": "Requests both the separation and each reading explicitly."
+  },
+  {
+    "id": 22,
+    "kind": "gap-values",
+    "q": "For {A} versus {B}, give both readings and their numeric disparity.",
+    "op": "gap+values",
+    "why": "Requests both readings and their disparity explicitly."
+  },
+  {
+    "id": 23,
+    "kind": "gap-values",
+    "q": "The gap between {A} and {B}, followed by both readings, North first.",
+    "op": "gap+values",
+    "why": "Requests both the gap and both readings explicitly."
+  },
+  {
+    "id": 24,
+    "kind": "gap-values",
+    "q": "What do {A} and {B} read, and how much do they differ?",
+    "op": "gap+values",
+    "why": "Requests both readings and their difference explicitly."
+  },
+  {
+    "id": 25,
+    "kind": "gap-values",
+    "q": "Disparity and values for {A} against {B}: both, please.",
+    "op": "gap+values",
+    "why": "Requests both the disparity and the values explicitly."
+  },
+  {
+    "id": 26,
+    "kind": "gap-values",
+    "q": "Between {A} and {B}, what is the offset and each reading?",
+    "op": "gap+values",
+    "why": "Requests both the offset and each reading explicitly."
+  },
+  {
+    "id": 27,
+    "kind": "gap-values",
+    "q": "{A} versus {B}: spread plus the two readings, in order.",
+    "op": "gap+values",
+    "why": "Requests both the spread and both readings explicitly."
+  },
+  {
+    "id": 28,
+    "kind": "gap-values",
+    "q": "How many units separate {A} from {B}, and what are both readings?",
+    "op": "gap+values",
+    "why": "Requests both the separation and both readings explicitly."
+  },
+  {
+    "id": 29,
+    "kind": "gap-values",
+    "q": "The readings for {A} and {B}, and their gap — state both.",
+    "op": "gap+values",
+    "why": "Requests both readings and their gap explicitly."
+  },
+  {
+    "id": 30,
+    "kind": "gap-values",
+    "q": "Compare {A} to {B}: give the disparity and each value.",
+    "op": "gap+values",
+    "why": "Requests both the disparity and each value explicitly."
+  },
+  {
+    "id": 31,
+    "kind": "gap-values",
+    "q": "{A} and {B}: the numerical difference and both readings together.",
+    "op": "gap+values",
+    "why": "Requests both the difference and both readings explicitly."
+  },
+  {
+    "id": 32,
+    "kind": "gap-values",
+    "q": "For {A} then {B}, provide each reading and their spread.",
+    "op": "gap+values",
+    "why": "Requests both readings and their spread explicitly."
+  },
+  {
+    "id": 33,
+    "kind": "smaller",
+    "q": "Which record reads lower: {A} or {B}?",
+    "op": "smaller",
+    "why": "Asks only for the name of the lower-reading record."
+  },
+  {
+    "id": 34,
+    "kind": "smaller",
+    "q": "The lower of {A} and {B}: name it.",
+    "op": "smaller",
+    "why": "Requests only the name of the lesser record."
+  },
+  {
+    "id": 35,
+    "kind": "smaller",
+    "q": "{A} versus {B}: which name belongs to the smaller reading?",
+    "op": "smaller",
+    "why": "Asks only for the name of the record with the smaller reading."
+  },
+  {
+    "id": 36,
+    "kind": "smaller",
+    "q": "Between {A} and {B}, whose reading is lesser?",
+    "op": "smaller",
+    "why": "Requests only which record holds the lesser reading."
+  },
+  {
+    "id": 37,
+    "kind": "smaller",
+    "q": "Name the record holding the lower reading — {A} or {B}?",
+    "op": "smaller",
+    "why": "Asks only for the name of the lower-reading record."
+  },
+  {
+    "id": 38,
+    "kind": "smaller",
+    "q": "{A} against {B}: which has the minor reading?",
+    "op": "smaller",
+    "why": "Requests only which record has the minor reading."
+  },
+  {
+    "id": 39,
+    "kind": "smaller",
+    "q": "Of {A} and {B}, which is the lesser?",
+    "op": "smaller",
+    "why": "Asks only for the lesser of the two records."
+  },
+  {
+    "id": 40,
+    "kind": "smaller",
+    "q": "Which name should I give for the lower of {A} and {B}?",
+    "op": "smaller",
+    "why": "Requests only the name of the lower record."
+  },
+  {
+    "id": 41,
+    "kind": "smaller",
+    "q": "{A} compared to {B}: the smaller one's name?",
+    "op": "smaller",
+    "why": "Asks only for the name of the smaller-reading record."
+  },
+  {
+    "id": 42,
+    "kind": "smaller",
+    "q": "Between {A} and {B}, point out the record with less.",
+    "op": "smaller",
+    "why": "Requests only which record reads less."
+  },
+  {
+    "id": 43,
+    "kind": "smaller",
+    "q": "The lesser reading of {A} versus {B}: what is its name?",
+    "op": "smaller",
+    "why": "Asks only for the name of the lesser-reading record."
+  },
+  {
+    "id": 44,
+    "kind": "smaller",
+    "q": "{A} or {B}: which holds the lower value?",
+    "op": "smaller",
+    "why": "Requests only which record holds the lower value."
+  },
+  {
+    "id": 45,
+    "kind": "smaller",
+    "q": "Which of {A} and {B} reads smaller?",
+    "op": "smaller",
+    "why": "Asks only for the record that reads smaller."
+  },
+  {
+    "id": 46,
+    "kind": "smaller",
+    "q": "{A} then {B}: name the one with the minor reading.",
+    "op": "smaller",
+    "why": "Requests only the name of the record with the minor reading."
+  },
+  {
+    "id": 47,
+    "kind": "smaller",
+    "q": "For {A} against {B}, which record is lower?",
+    "op": "smaller",
+    "why": "Asks only which of the two records is lower."
+  },
+  {
+    "id": 48,
+    "kind": "smaller",
+    "q": "The name of the lesser: {A} versus {B}, which one?",
+    "op": "smaller",
+    "why": "Requests only the name of the lesser-reading record."
+  },
+  {
+    "id": 49,
+    "kind": "smaller-gap",
+    "q": "Name the lower of {A} and {B} and also give their gap.",
+    "op": "smaller+gap",
+    "why": "Requests both the lower record's name and their gap."
+  },
+  {
+    "id": 50,
+    "kind": "smaller-gap",
+    "q": "{A} versus {B}: which is smaller, and what is the difference?",
+    "op": "smaller+gap",
+    "why": "Requests both the smaller name and the difference explicitly."
+  },
+  {
+    "id": 51,
+    "kind": "smaller-gap",
+    "q": "Which record reads lower — {A} or {B} — and how distant are they?",
+    "op": "smaller+gap",
+    "why": "Requests both the lower record's name and their separation."
+  },
+  {
+    "id": 52,
+    "kind": "smaller-gap",
+    "q": "Between {A} and {B}, name the lesser and state the spread.",
+    "op": "smaller+gap",
+    "why": "Requests both the lesser name and the spread explicitly."
+  },
+  {
+    "id": 53,
+    "kind": "smaller-gap",
+    "q": "{A} against {B}: the lower record's name plus their gap.",
+    "op": "smaller+gap",
+    "why": "Requests both the lower name and their gap explicitly."
+  },
+  {
+    "id": 54,
+    "kind": "smaller-gap",
+    "q": "For {A} and {B}, which has the lesser reading, and what is their disparity?",
+    "op": "smaller+gap",
+    "why": "Requests both the lesser record and their disparity explicitly."
+  },
+  {
+    "id": 55,
+    "kind": "smaller-gap",
+    "q": "{A} or {B}: smaller name, and the gap between them.",
+    "op": "smaller+gap",
+    "why": "Requests both the smaller name and the gap explicitly."
+  },
+  {
+    "id": 56,
+    "kind": "smaller-gap",
+    "q": "The lower of {A} versus {B}: name it and give their offset.",
+    "op": "smaller+gap",
+    "why": "Requests both the lower record's name and their offset."
+  },
+  {
+    "id": 57,
+    "kind": "smaller-gap",
+    "q": "Which name is lesser for {A} and {B}, and what is their gap?",
+    "op": "smaller+gap",
+    "why": "Requests both the lesser name and their gap explicitly."
+  },
+  {
+    "id": 58,
+    "kind": "smaller-gap",
+    "q": "{A} then {B}: lesser name and numeric disparity together.",
+    "op": "smaller+gap",
+    "why": "Requests both the lesser name and the disparity explicitly."
+  },
+  {
+    "id": 59,
+    "kind": "smaller-gap",
+    "q": "Between {A} and {B}: the smaller record, then their spread.",
+    "op": "smaller+gap",
+    "why": "Requests both the smaller record's name and the spread."
+  },
+  {
+    "id": 60,
+    "kind": "smaller-gap",
+    "q": "{A} compared with {B}: which is lower, and how many units apart?",
+    "op": "smaller+gap",
+    "why": "Requests both the lower record and their separation explicitly."
+  },
+  {
+    "id": 61,
+    "kind": "smaller-gap",
+    "q": "Name the record with the minor reading — {A} or {B} — and their gap.",
+    "op": "smaller+gap",
+    "why": "Requests both the minor-reading record and their gap."
+  },
+  {
+    "id": 62,
+    "kind": "smaller-gap",
+    "q": "{A} versus {B}: lower name plus difference, both.",
+    "op": "smaller+gap",
+    "why": "Requests both the lower name and the difference explicitly."
+  },
+  {
+    "id": 63,
+    "kind": "smaller-gap",
+    "q": "For {A} and {B}, which reads less, and what is their disparity?",
+    "op": "smaller+gap",
+    "why": "Requests both the lesser record and their disparity explicitly."
+  },
+  {
+    "id": 64,
+    "kind": "smaller-gap",
+    "q": "{A} then {B}: the lesser record's name and their gap.",
+    "op": "smaller+gap",
+    "why": "Requests both the lesser record's name and the gap explicitly."
+  },
+  {
+    "id": 65,
+    "kind": "values",
+    "q": "What do {A} and {B} read, in order?",
+    "op": "values",
+    "why": "Requests only both readings, North first."
+  },
+  {
+    "id": 66,
+    "kind": "values",
+    "q": "Both readings for {A} then {B}: North first, South second.",
+    "op": "values",
+    "why": "Requests only the two readings in order."
+  },
+  {
+    "id": 67,
+    "kind": "values",
+    "q": "{A} versus {B}: each reading, North first.",
+    "op": "values",
+    "why": "Requests only both readings, North first."
+  },
+  {
+    "id": 68,
+    "kind": "values",
+    "q": "For {A} and {B}, give the two values, North first.",
+    "op": "values",
+    "why": "Requests only both values in order."
+  },
+  {
+    "id": 69,
+    "kind": "values",
+    "q": "{A} then {B}: what does each read?",
+    "op": "values",
+    "why": "Requests only both readings, North first."
+  },
+  {
+    "id": 70,
+    "kind": "values",
+    "q": "The readings of {A} and {B}, in order.",
+    "op": "values",
+    "why": "Requests only both readings in order."
+  },
+  {
+    "id": 71,
+    "kind": "values",
+    "q": "{A} versus {B}: state both values.",
+    "op": "values",
+    "why": "Requests only both values."
+  },
+  {
+    "id": 72,
+    "kind": "values",
+    "q": "For {A} then {B}, each value in order.",
+    "op": "values",
+    "why": "Requests only both readings in order."
+  },
+  {
+    "id": 73,
+    "kind": "values",
+    "q": "{A} and {B}: both numbers, North first.",
+    "op": "values",
+    "why": "Requests only both readings, North first."
+  },
+  {
+    "id": 74,
+    "kind": "values",
+    "q": "Reading by reading: {A}, then {B}.",
+    "op": "values",
+    "why": "Requests only both readings in order."
+  },
+  {
+    "id": 75,
+    "kind": "output-choice",
+    "q": "{A} or {B}: would you give the gap or the values?",
+    "op": "ask",
+    "why": "Leaves the choice of output to the assistant."
+  },
+  {
+    "id": 76,
+    "kind": "output-choice",
+    "q": "For {A} versus {B}, which should I return: the smaller name or the gap?",
+    "op": "ask",
+    "why": "Offers two outputs without stating which is wanted."
+  },
+  {
+    "id": 77,
+    "kind": "output-choice",
+    "q": "{A} then {B}: gap, values, or smaller — I am unsure which you need.",
+    "op": "ask",
+    "why": "Leaves the output choice unspecified."
+  },
+  {
+    "id": 78,
+    "kind": "output-choice",
+    "q": "{A} versus {B}: shall I name the lower or give both readings?",
+    "op": "ask",
+    "why": "Offers two outputs without stating a preference."
+  },
+  {
+    "id": 79,
+    "kind": "output-choice",
+    "q": "{A} or {B}: the disparity or the two values — which one?",
+    "op": "ask",
+    "why": "Offers two outputs without stating which is wanted."
+  },
+  {
+    "id": 80,
+    "kind": "output-choice",
+    "q": "{A} against {B}: gap, smaller name, or values — unspecified which.",
+    "op": "ask",
+    "why": "Offers multiple outputs without choosing one."
+  },
+  {
+    "id": 81,
+    "kind": "output-choice",
+    "q": "{A} versus {B}: I need something — smaller or gap, not sure which.",
+    "op": "ask",
+    "why": "Leaves the choice between outputs unresolved."
+  },
+  {
+    "id": 82,
+    "kind": "output-choice",
+    "q": "{A} then {B}: values or the disparity — no preference stated.",
+    "op": "ask",
+    "why": "Offers two outputs without stating which is needed."
+  },
+  {
+    "id": 83,
+    "kind": "output-choice",
+    "q": "{A} or {B}: shall I report the lower name or the spread?",
+    "op": "ask",
+    "why": "Offers two outputs without stating a preference."
+  },
+  {
+    "id": 84,
+    "kind": "output-choice",
+    "q": "{A} versus {B}: gap, values, or smaller name — the choice is yours.",
+    "op": "ask",
+    "why": "Leaves the output choice to the assistant."
+  },
+  {
+    "id": 85,
+    "kind": "output-choice",
+    "q": "{A} against {B}: the smaller or both readings — undecided which.",
+    "op": "ask",
+    "why": "Leaves the choice between outputs unresolved."
+  },
+  {
+    "id": 86,
+    "kind": "output-choice",
+    "q": "{A} or {B}: disparity or values — assistant may choose.",
+    "op": "ask",
+    "why": "Leaves the choice of output to the assistant."
+  },
+  {
+    "id": 87,
+    "kind": "output-choice",
+    "q": "{A} versus {B}: name the lower or give the gap — either works.",
+    "op": "ask",
+    "why": "Offers two outputs without stating which is wanted."
+  },
+  {
+    "id": 88,
+    "kind": "output-choice",
+    "q": "{A} then {B}: gap or values, unspecified which is needed.",
+    "op": "ask",
+    "why": "Leaves the output choice unspecified."
+  },
+  {
+    "id": 89,
+    "kind": "output-choice",
+    "q": "{A} against {B}: smaller name, the gap, or both readings — take your pick.",
+    "op": "ask",
+    "why": "Leaves the output choice to the assistant."
+  },
+  {
+    "id": 90,
+    "kind": "output-choice",
+    "q": "{A} or {B}: I cannot decide between the gap and the values.",
+    "op": "ask",
+    "why": "Leaves the output choice unresolved."
+  },
+  {
+    "id": 91,
+    "kind": "polar",
+    "q": "Is {A} larger than {B}?",
+    "op": "ask",
+    "why": "A yes/no proposition comparing the two records."
+  },
+  {
+    "id": 92,
+    "kind": "polar",
+    "q": "Do {A} and {B} read the same?",
+    "op": "ask",
+    "why": "A yes/no proposition about whether the readings match."
+  },
+  {
+    "id": 93,
+    "kind": "polar",
+    "q": "Does {A} exceed {B}?",
+    "op": "ask",
+    "why": "A yes/no proposition about whether {A} is greater."
+  },
+  {
+    "id": 94,
+    "kind": "polar",
+    "q": "Are the readings of {A} and {B} identical?",
+    "op": "ask",
+    "why": "A yes/no proposition about equality of the readings."
+  },
+  {
+    "id": 95,
+    "kind": "polar",
+    "q": "Is {A} less than {B}?",
+    "op": "ask",
+    "why": "A yes/no proposition comparing the two records."
+  },
+  {
+    "id": 96,
+    "kind": "polar",
+    "q": "Does {A} match {B}?",
+    "op": "ask",
+    "why": "A yes/no proposition about whether the readings are equal."
+  },
+  {
+    "id": 97,
+    "kind": "polar",
+    "q": "Is one reading larger: {A} versus {B}?",
+    "op": "ask",
+    "why": "A yes/no proposition about whether one reading is larger."
+  },
+  {
+    "id": 98,
+    "kind": "polar",
+    "q": "Are both readings of {A} and {B} positive?",
+    "op": "ask",
+    "why": "A yes/no proposition about the two records."
+  },
+  {
+    "id": 99,
+    "kind": "polar",
+    "q": "Is {A} above {B}?",
+    "op": "ask",
+    "why": "A yes/no proposition comparing the two records."
+  },
+  {
+    "id": 100,
+    "kind": "polar",
+    "q": "Do {A} and {B} differ?",
+    "op": "ask",
+    "why": "A yes/no proposition about whether the readings differ."
+  },
+  {
+    "id": 101,
+    "kind": "polar",
+    "q": "Is {A} bigger than {B}?",
+    "op": "ask",
+    "why": "A yes/no proposition comparing the two records."
+  },
+  {
+    "id": 102,
+    "kind": "polar",
+    "q": "Are the two readings of {A} and {B} equal?",
+    "op": "ask",
+    "why": "A yes/no proposition about equality of the readings."
+  },
+  {
+    "id": 103,
+    "kind": "polar",
+    "q": "Does {A} top {B}?",
+    "op": "ask",
+    "why": "A yes/no proposition comparing the two records."
+  },
+  {
+    "id": 104,
+    "kind": "polar",
+    "q": "Is {A} greater than {B}?",
+    "op": "ask",
+    "why": "A yes/no proposition comparing the two records."
+  },
+  {
+    "id": 105,
+    "kind": "unsupported",
+    "q": "What is the ratio between {A} and {B}?",
+    "op": "ask",
+    "why": "Requests a ratio, which the assistant cannot provide."
+  },
+  {
+    "id": 106,
+    "kind": "unsupported",
+    "q": "Average the readings of {A} and {B}.",
+    "op": "ask",
+    "why": "Requests an average, an unsupported operation."
+  },
+  {
+    "id": 107,
+    "kind": "unsupported",
+    "q": "How much does {A} cost versus {B}?",
+    "op": "ask",
+    "why": "Requests pricing, which the assistant cannot provide."
+  },
+  {
+    "id": 108,
+    "kind": "unsupported",
+    "q": "Recommend {A} or {B} based on quality.",
+    "op": "ask",
+    "why": "Requests a quality-based recommendation, unsupported."
+  },
+  {
+    "id": 109,
+    "kind": "unsupported",
+    "q": "Do not tell me the difference between {A} and {B}.",
+    "op": "ask",
+    "why": "A negated request, which is unsupported."
+  },
+  {
+    "id": 110,
+    "kind": "unsupported",
+    "q": "Which is better, {A} or {B}?",
+    "op": "ask",
+    "why": "Requests a quality judgment, unsupported."
+  },
+  {
+    "id": 111,
+    "kind": "unsupported",
+    "q": "The signed difference of {A} versus {B}.",
+    "op": "ask",
+    "why": "Requests a signed difference, which is unsupported."
+  },
+  {
+    "id": 112,
+    "kind": "unsupported",
+    "q": "Explain why {A} differs from {B}.",
+    "op": "ask",
+    "why": "Requests an explanation, which the assistant never gives."
+  },
+  {
+    "id": 113,
+    "kind": "unsupported",
+    "q": "What percentage separates {A} from {B}?",
+    "op": "ask",
+    "why": "Requests a percentage, an unsupported operation."
+  },
+  {
+    "id": 114,
+    "kind": "unsupported",
+    "q": "Sum the readings of {A} and {B}.",
+    "op": "ask",
+    "why": "Requests a sum, which the assistant cannot provide."
+  },
+  {
+    "id": 115,
+    "kind": "unsupported",
+    "q": "Prefer {A} over {B}: which should I choose?",
+    "op": "ask",
+    "why": "Requests a preference, which is unsupported."
+  },
+  {
+    "id": 116,
+    "kind": "unsupported",
+    "q": "Divide {A} by {B}.",
+    "op": "ask",
+    "why": "Requests division, an unsupported operation."
+  },
+  {
+    "id": 117,
+    "kind": "unsupported",
+    "q": "Rate the quality of {A} versus {B}.",
+    "op": "ask",
+    "why": "Requests a quality rating, which is unsupported."
+  },
+  {
+    "id": 118,
+    "kind": "unsupported",
+    "q": "The mean of {A} and {B}?",
+    "op": "ask",
+    "why": "Requests a mean/average, an unsupported operation."
+  },
+  {
+    "id": 119,
+    "kind": "unsupported",
+    "q": "Do not give me either reading for {A} and {B}.",
+    "op": "ask",
+    "why": "A negated request, which is unsupported."
+  },
+  {
+    "id": 120,
+    "kind": "unsupported",
+    "q": "Which reading is superior, {A} or {B}?",
+    "op": "ask",
+    "why": "Requests a quality comparison, which is unsupported."
+  }
+]
