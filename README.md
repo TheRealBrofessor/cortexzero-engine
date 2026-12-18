@@ -2,6 +2,10 @@
 
 **More capability. Same model.**
 
+**Research evidence:** [Round 13: complete answers and transfer](bench/round13/README.md) · [Round 14: independent validation](bench/round14/README.md). Both downloads include offline replay instructions. The Round 14 candidate made 38/48 correct decisions but only 22/32 complete answers, with one unsafe partial. It did **not** pass the release gate.
+
+Research branch: [Reviewed procedure memory, InferSSD compatibility and CPU experiments](docs/procedure-memory.md). Opt-in, not a release or a change to default routing.
+
 CortexZero is a help engine that lets a *tiny* language model, about 1 billion parameters, small enough to run
 offline on an ordinary laptop, give reliable, checkable help. The model makes exactly one small decision: *which topic
 is this message about?* Everything after that is ordinary code and human-written data. That includes the answer

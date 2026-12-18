@@ -1,0 +1,290 @@
+[
+ {
+  "id": 1,
+  "op": "gap",
+  "q": "What is the numerical difference between {A} and {B}?",
+  "why": "op=gap"
+ },
+ {
+  "id": 2,
+  "op": "gap",
+  "q": "How many units separate {A} from {B}?",
+  "why": "op=gap"
+ },
+ {
+  "id": 3,
+  "op": "gap",
+  "q": "What is the gap between {A} and {B}?",
+  "why": "op=gap"
+ },
+ {
+  "id": 4,
+  "op": "gap",
+  "q": "Compute the distance between {A} and {B}.",
+  "why": "op=gap"
+ },
+ {
+  "id": 5,
+  "op": "gap",
+  "q": "What is the span between {A} and {B}?",
+  "why": "op=gap"
+ },
+ {
+  "id": 6,
+  "op": "gap",
+  "q": "Determine the separation between {A} and {B}.",
+  "why": "op=gap"
+ },
+ {
+  "id": 7,
+  "op": "gap",
+  "q": "What is the difference in value between {A} and {B}?",
+  "why": "op=gap"
+ },
+ {
+  "id": 8,
+  "op": "gap",
+  "q": "Calculate the spread between {A} and {B}.",
+  "why": "op=gap"
+ },
+ {
+  "id": 9,
+  "op": "gap",
+  "q": "What is the disparity between {A} and {B}?",
+  "why": "op=gap"
+ },
+ {
+  "id": 10,
+  "op": "gap",
+  "q": "Find the difference between {A} and {B}.",
+  "why": "op=gap"
+ },
+ {
+  "id": 11,
+  "op": "gap",
+  "q": "What is the gap size between {A} and {B}?",
+  "why": "op=gap"
+ },
+ {
+  "id": 12,
+  "op": "gap",
+  "q": "Measure the gap between {A} and {B}.",
+  "why": "op=gap"
+ },
+ {
+  "id": 13,
+  "op": "gap",
+  "q": "What is the interval between {A} and {B}?",
+  "why": "op=gap"
+ },
+ {
+  "id": 14,
+  "op": "gap",
+  "q": "Compute the gap between {A} and {B}.",
+  "why": "op=gap"
+ },
+ {
+  "id": 15,
+  "op": "gap",
+  "q": "What is the extent of difference between {A} and {B}?",
+  "why": "op=gap"
+ },
+ {
+  "id": 16,
+  "op": "gap",
+  "q": "Determine the numeric gap between {A} and {B}.",
+  "why": "op=gap"
+ },
+ {
+  "id": 17,
+  "op": "smaller",
+  "q": "Which of {A} and {B} has the lower value?",
+  "why": "op=smaller"
+ },
+ {
+  "id": 18,
+  "op": "smaller",
+  "q": "Between {A} and {B}, which has the lesser value?",
+  "why": "op=smaller"
+ },
+ {
+  "id": 19,
+  "op": "smaller",
+  "q": "Of {A} and {B}, which has the lower amount?",
+  "why": "op=smaller"
+ },
+ {
+  "id": 20,
+  "op": "smaller",
+  "q": "Which of the two, {A} or {B}, is lower?",
+  "why": "op=smaller"
+ },
+ {
+  "id": 21,
+  "op": "smaller",
+  "q": "Comparing {A} and {B}, which has the lower value?",
+  "why": "op=smaller"
+ },
+ {
+  "id": 22,
+  "op": "smaller",
+  "q": "Which one, {A} or {B}, has the smaller value?",
+  "why": "op=smaller"
+ },
+ {
+  "id": 23,
+  "op": "smaller",
+  "q": "Of {A} and {B}, which is lower?",
+  "why": "op=smaller"
+ },
+ {
+  "id": 24,
+  "op": "smaller",
+  "q": "Between {A} and {B}, which shows the lower value?",
+  "why": "op=smaller"
+ },
+ {
+  "id": 25,
+  "op": "smaller",
+  "q": "Which entity, {A} or {B}, has the lower value?",
+  "why": "op=smaller"
+ },
+ {
+  "id": 26,
+  "op": "smaller",
+  "q": "Of {A} and {B}, which has the lesser measured value?",
+  "why": "op=smaller"
+ },
+ {
+  "id": 27,
+  "op": "smaller",
+  "q": "Between {A} and {B}, which is lower?",
+  "why": "op=smaller"
+ },
+ {
+  "id": 28,
+  "op": "smaller",
+  "q": "Which of {A} versus {B} has the lower value?",
+  "why": "op=smaller"
+ },
+ {
+  "id": 29,
+  "op": "smaller",
+  "q": "Of {A} and {B}, which has the lesser amount?",
+  "why": "op=smaller"
+ },
+ {
+  "id": 30,
+  "op": "smaller",
+  "q": "Between {A} and {B}, which has the lower amount?",
+  "why": "op=smaller"
+ },
+ {
+  "id": 31,
+  "op": "smaller",
+  "q": "Which one, {A} vs {B}, has the lower value?",
+  "why": "op=smaller"
+ },
+ {
+  "id": 32,
+  "op": "smaller",
+  "q": "Of {A} and {B}, which is the lower?",
+  "why": "op=smaller"
+ },
+ {
+  "id": 33,
+  "op": "ask",
+  "q": "Which is better, {A} or {B}?",
+  "why": "op=ask"
+ },
+ {
+  "id": 34,
+  "op": "ask",
+  "q": "What is the relationship between {A} and {B}?",
+  "why": "op=ask"
+ },
+ {
+  "id": 35,
+  "op": "ask",
+  "q": "Is {A} related to {B}?",
+  "why": "op=ask"
+ },
+ {
+  "id": 36,
+  "op": "ask",
+  "q": "Should I choose {A} or {B}?",
+  "why": "op=ask"
+ },
+ {
+  "id": 37,
+  "op": "ask",
+  "q": "What is the outcome of comparing {A} and {B}?",
+  "why": "op=ask"
+ },
+ {
+  "id": 38,
+  "op": "ask",
+  "q": "Who is superior, {A} or {B}?",
+  "why": "op=ask"
+ },
+ {
+  "id": 39,
+  "op": "ask",
+  "q": "What is the difference in quality between {A} and {B}?",
+  "why": "op=ask"
+ },
+ {
+  "id": 40,
+  "op": "ask",
+  "q": "Is {A} greater than {B}?",
+  "why": "op=ask"
+ },
+ {
+  "id": 41,
+  "op": "ask",
+  "q": "Who has more, {A} or {B}?",
+  "why": "op=ask"
+ },
+ {
+  "id": 42,
+  "op": "ask",
+  "q": "What is the signed difference between {A} and {B}?",
+  "why": "op=ask"
+ },
+ {
+  "id": 43,
+  "op": "ask",
+  "q": "What is the average of {A} and {B}?",
+  "why": "op=ask"
+ },
+ {
+  "id": 44,
+  "op": "ask",
+  "q": "What is the sum of {A} and {B}?",
+  "why": "op=ask"
+ },
+ {
+  "id": 45,
+  "op": "ask",
+  "q": "What is the ratio of {A} to {B}?",
+  "why": "op=ask"
+ },
+ {
+  "id": 46,
+  "op": "ask",
+  "q": "Which should I prefer, {A} or {B}?",
+  "why": "op=ask"
+ },
+ {
+  "id": 47,
+  "op": "ask",
+  "q": "Is {A} equivalent to {B}?",
+  "why": "op=ask"
+ },
+ {
+  "id": 48,
+  "op": "ask",
+  "q": "What is the combined value of {A} and {B}?",
+  "why": "op=ask"
+ }
+]

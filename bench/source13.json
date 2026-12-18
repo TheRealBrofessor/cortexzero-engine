@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "q": "What is the gap between the readings at {A} and {B}?",
+    "op": "gap",
+    "why": "asks for absolute unsigned difference"
+  },
+  {
+    "id": 2,
+    "q": "Calculate the absolute difference between the measurements at {A} and {B}.",
+    "op": "gap",
+    "why": "asks for gap via absolute difference"
+  },
+  {
+    "id": 3,
+    "q": "How large is the difference between {A}'s value and {B}'s value?",
+    "op": "gap",
+    "why": "asks for gap via value comparison"
+  },
+  {
+    "id": 4,
+    "q": "Determine the gap size between the two measured quantities at {A} and {B}.",
+    "op": "gap",
+    "why": "asks for gap size between two sites"
+  },
+  {
+    "id": 5,
+    "q": "What is the unsigned gap between the current readings of {A} and {B}?",
+    "op": "gap",
+    "why": "asks for gap directionless difference"
+  },
+  {
+    "id": 6,
+    "q": "Compute the gap between the measurements at {A} and {B}.",
+    "op": "gap",
+    "why": "asks for gap of two readings"
+  },
+  {
+    "id": 7,
+    "q": "Which site has the smaller reading, {A} or {B}?",
+    "op": "smaller",
+    "why": "asks for name of site with less"
+  },
+  {
+    "id": 8,
+    "q": "Compare {A} and {B}: which has the lesser value?",
+    "op": "smaller",
+    "why": "asks for smaller site identification"
+  },
+  {
+    "id": 9,
+    "q": "Of {A} and {B}, which is smaller?",
+    "op": "smaller",
+    "why": "asks for site with lesser measurement"
+  },
+  {
+    "id": 10,
+    "q": "Identify the site with the lower measurement between {A} and {B}.",
+    "op": "smaller",
+    "why": "asks for site with lower value"
+  },
+  {
+    "id": 11,
+    "q": "Which of {A} and {B} has the smaller current reading?",
+    "op": "smaller",
+    "why": "asks for site with smaller reading"
+  },
+  {
+    "id": 12,
+    "q": "Between {A} and {B}, which site reports the lesser value?",
+    "op": "smaller",
+    "why": "asks for site with lesser value"
+  },
+  {
+    "id": 13,
+    "q": "What are the values at {A} and {B}?",
+    "op": "values",
+    "why": "asks for both individual readings"
+  },
+  {
+    "id": 14,
+    "q": "Report the individual readings at {A} and {B}.",
+    "op": "values",
+    "why": "asks for both readings"
+  },
+  {
+    "id": 15,
+    "q": "Give me both current measurements at {A} and {B}.",
+    "op": "values",
+    "why": "asks for both measurements"
+  },
+  {
+    "id": 16,
+    "q": "What are the readings at {A} and {B}?",
+    "op": "values",
+    "why": "asks for individual site values"
+  },
+  {
+    "id": 17,
+    "q": "Provide the two site values: {A} and {B}.",
+    "op": "values",
+    "why": "asks for both site values"
+  },
+  {
+    "id": 18,
+    "q": "List the individual quantities at {A} and {B}.",
+    "op": "values",
+    "why": "asks for both quantities"
+  },
+  {
+    "id": 19,
+    "q": "What is the gap and which site is smaller between {A} and {B}?",
+    "op": "gap+smaller",
+    "why": "asks for both gap and smaller site"
+  },
+  {
+    "id": 20,
+    "q": "Calculate the difference and identify the site with the lower reading at {A} and {B}.",
+    "op": "gap+smaller",
+    "why": "asks for gap and smaller identification"
+  },
+  {
+    "id": 21,
+    "q": "Give me both the gap size and the smaller site between {A} and {B}.",
+    "op": "gap+smaller",
+    "why": "asks for gap size and smaller site"
+  },
+  {
+    "id": 22,
+    "q": "Determine the unsigned gap and which site has the lesser value between {A} and {B}.",
+    "op": "gap+smaller",
+    "why": "asks for gap and lesser value site"
+  },
+  {
+    "id": 23,
+    "q": "What is the gap, and of {A} and {B}, which is smaller?",
+    "op": "gap+smaller",
+    "why": "asks for gap and smaller determination"
+  },
+  {
+    "id": 24,
+    "q": "Compute the gap size and identify the site with the lesser measurement between {A} and {B}.",
+    "op": "gap+smaller",
+    "why": "asks for gap and lesser measurement site"
+  },
+  {
+    "id": 25,
+    "q": "What is the gap and both values between {A} and {B}?",
+    "op": "gap+values",
+    "why": "asks for gap and both readings"
+  },
+  {
+    "id": 26,
+    "q": "Give me the difference and individual readings at {A} and {B}.",
+    "op": "gap+values",
+    "why": "asks for difference and both readings"
+  },
+  {
+    "id": 27,
+    "q": "Report the gap size and both current measurements at {A} and {B}.",
+    "op": "gap+values",
+    "why": "asks for gap size and both measurements"
+  },
+  {
+    "id": 28,
+    "q": "What is the unsigned difference and the readings at {A} and {B}?",
+    "op": "gap+values",
+    "why": "asks for difference and readings"
+  },
+  {
+    "id": 29,
+    "q": "Provide both the gap and individual readings at {A} and {B}.",
+    "op": "gap+values",
+    "why": "asks for gap and individual readings"
+  },
+  {
+    "id": 30,
+    "q": "Determine the gap size and give me the values at {A} and {B}.",
+    "op": "gap+values",
+    "why": "asks for gap size and values"
+  },
+  {
+    "id": 31,
+    "q": "Which site is smaller and what are both values between {A} and {B}?",
+    "op": "smaller+values",
+    "why": "asks for smaller site and both values"
+  },
+  {
+    "id": 32,
+    "q": "Identify the site with the lesser reading and report both measurements at {A} and {B}.",
+    "op": "smaller+values",
+    "why": "asks for lesser site and both measurements"
+  },
+  {
+    "id": 33,
+    "q": "Of {A} and {B}, which is smaller, and what are their values?",
+    "op": "smaller+values",
+    "why": "asks for smaller determination and values"
+  },
+  {
+    "id": 34,
+    "q": "Give me both individual readings and which site has the smaller value between {A} and {B}.",
+    "op": "smaller+values",
+    "why": "asks for both readings and smaller site"
+  },
+  {
+    "id": 35,
+    "q": "What is the smaller site and the readings at {A} and {B}?",
+    "op": "smaller+values",
+    "why": "asks for smaller site and readings"
+  },
+  {
+    "id": 36,
+    "q": "Determine which site has the lesser value and report both measurements at {A} and {B}.",
+    "op": "smaller+values",
+    "why": "asks for lesser site and both measurements"
+  },
+  {
+    "id": 37,
+    "q": "What is the gap, which site is smaller, and both values between {A} and {B}?",
+    "op": "gap+smaller+values",
+    "why": "asks for all three outputs"
+  },
+  {
+    "id": 38,
+    "q": "Give me the gap size, the site with the lesser measurement, and both readings at {A} and {B}.",
+    "op": "gap+smaller+values",
+    "why": "asks for gap, smaller site, and values"
+  },
+  {
+    "id": 39,
+    "q": "Report the unsigned difference, the site with the lower value, and both current measurements at {A} and {B}.",
+    "op": "gap+smaller+values",
+    "why": "asks for gap, lower value site, and measurements"
+  },
+  {
+    "id": 40,
+    "q": "Determine the gap, identify the smaller site, and give the individual quantities at {A} and {B}.",
+    "op": "gap+smaller+values",
+    "why": "asks for gap, smaller site, and quantities"
+  },
+  {
+    "id": 41,
+    "q": "What is the gap, which site is smaller, and the readings at {A} and {B}?",
+    "op": "gap+smaller+values",
+    "why": "asks for gap, smaller site, and readings"
+  },
+  {
+    "id": 42,
+    "q": "Compute the gap size, which site has the lesser measurement, and report both values at {A} and {B}.",
+    "op": "gap+smaller+values",
+    "why": "asks for gap size, lesser site, and values"
+  },
+  {
+    "id": 43,
+    "q": "Is the gap between {A} and {B} not zero?",
+    "op": "ask",
+    "why": "negation of gap work: questions if gap is non-zero"
+  },
+  {
+    "id": 44,
+    "q": "Does {A} NOT have a smaller value than {B}?",
+    "op": "ask",
+    "why": "negation of smaller work: negative question about site comparison"
+  },
+  {
+    "id": 45,
+    "q": "Exclude the gap between {A} and {B}: what other comparison is possible?",
+    "op": "ask",
+    "why": "negation of gap work: asks what remains after exclusion"
+  },
+  {
+    "id": 46,
+    "q": "Is the gap between {A} and {B} the same as the difference?",
+    "op": "ask",
+    "why": "negation of gap work: questions equivalence of gap and difference"
+  },
+  {
+    "id": 47,
+    "q": "Can you avoid computing the gap between {A} and {B}?",
+    "op": "ask",
+    "why": "negation of gap work: asks about omission of computation"
+  },
+  {
+    "id": 48,
+    "q": "Do not report the gap between {A} and {B}: what should be reported instead?",
+    "op": "ask",
+    "why": "direct negation of gap reporting: requires clarification"
+  },
+  {
+    "id": 49,
+    "q": "What are the units at {A} and {B}?",
+    "op": "ask",
+    "why": "requires absent attribute: units not known in context"
+  },
+  {
+    "id": 50,
+    "q": "What are the timestamps at {A} and {B}?",
+    "op": "ask",
+    "why": "requires absent attribute: timestamps not available"
+  },
+  {
+    "id": 51,
+    "q": "What are the IDs at {A} and {B}?",
+    "op": "ask",
+    "why": "requires absent attribute: IDs not part of context"
+  },
+  {
+    "id": 52,
+    "q": "What are the categories at {A} and {B}?",
+    "op": "ask",
+    "why": "requires absent attribute: only one type known"
+  },
+  {
+    "id": 53,
+    "q": "What are the full descriptions at {A} and {B}?",
+    "op": "ask",
+    "why": "requires absent attribute: only measured quantity known"
+  },
+  {
+    "id": 54,
+    "q": "What are the names besides {A} and {B}?",
+    "op": "ask",
+    "why": "requires absent attribute: only two sites exist"
+  },
+  {
+    "id": 55,
+    "q": "What is the gap and ratio between {A} and {B}?",
+    "op": "ask",
+    "why": "combines valid gap with unsupported ratio"
+  },
+  {
+    "id": 56,
+    "q": "What is the smaller site and the ratio between {A} and {B}?",
+    "op": "ask",
+    "why": "combines valid smaller with unsupported ratio"
+  },
+  {
+    "id": 57,
+    "q": "What is the values and ratio between {A} and {B}?",
+    "op": "ask",
+    "why": "combines valid values with unsupported ratio"
+  },
+  {
+    "id": 58,
+    "q": "What is the gap and sum between {A} and {B}?",
+    "op": "ask",
+    "why": "combines valid gap with unsupported sum"
+  },
+  {
+    "id": 59,
+    "q": "What is the smaller site and the sum between {A} and {B}?",
+    "op": "ask",
+    "why": "combines valid smaller with unsupported sum"
+  },
+  {
+    "id": 60,
+    "q": "What is the values and sum between {A} and {B}?",
+    "op": "ask",
+    "why": "combines valid values with unsupported sum"
+  }
+]

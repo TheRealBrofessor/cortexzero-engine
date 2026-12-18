@@ -1,0 +1,802 @@
+[
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "MiB",
+   185
+  ],
+  "why": "op=gap",
+  "input": {
+   "id": "Q08",
+   "q": "What is the disparity between North and South?",
+   "rows": "North X1 verified disk MiB 608\nSouth Y2 verified disk MiB 423\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "North"
+  ],
+  "why": "op=smaller",
+  "input": {
+   "id": "Q30",
+   "q": "Which one, North vs South, has the lower value?",
+   "rows": "North X1 verified stock units 358\nSouth Y2 verified stock units 511\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "op=ask",
+  "input": {
+   "id": "Q46",
+   "q": "Is North equivalent to South?",
+   "rows": "North X1 verified ram GiB 744\nSouth Y2 verified ram GiB 390\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "op=ask",
+  "input": {
+   "id": "Q45",
+   "q": "Which should I prefer, North or South?",
+   "rows": "North X1 verified stock units 137\nSouth Y2 verified stock units 668\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "units",
+   53
+  ],
+  "why": "op=gap",
+  "input": {
+   "id": "Q09",
+   "q": "Find the difference between North and South.",
+   "rows": "North X1 verified stock units 690\nSouth Y2 verified stock units 743\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "op=ask",
+  "input": {
+   "id": "Q47",
+   "q": "What is the combined value of North and South?",
+   "rows": "North X1 verified disk MiB 865\nSouth Y2 verified disk MiB 303\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "GiB",
+   239
+  ],
+  "why": "op=gap",
+  "input": {
+   "id": "Q07",
+   "q": "Calculate the spread between North and South.",
+   "rows": "North X1 verified ram GiB 600\nSouth Y2 verified ram GiB 361\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "GiB",
+   81
+  ],
+  "why": "op=gap",
+  "input": {
+   "id": "Q13",
+   "q": "Compute the gap between North and South.",
+   "rows": "North X1 verified ram GiB 130\nSouth Y2 verified ram GiB 49\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "South"
+  ],
+  "why": "op=smaller",
+  "input": {
+   "id": "Q31",
+   "q": "Of North and South, which is the lower?",
+   "rows": "North X1 verified ram GiB 329\nSouth Y2 verified ram GiB 133\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "North"
+  ],
+  "why": "op=smaller",
+  "input": {
+   "id": "Q21",
+   "q": "Which one, North or South, has the smaller value?",
+   "rows": "North X1 verified stock units 175\nSouth Y2 verified stock units 416\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "MiB",
+   419
+  ],
+  "why": "op=gap",
+  "input": {
+   "id": "Q02",
+   "q": "What is the gap between North and South?",
+   "rows": "North X1 verified disk MiB 498\nSouth Y2 verified disk MiB 79\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "op=ask",
+  "input": {
+   "id": "Q38",
+   "q": "What is the difference in quality between North and South?",
+   "rows": "North X1 verified disk MiB 466\nSouth Y2 verified disk MiB 50\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "op=ask",
+  "input": {
+   "id": "Q34",
+   "q": "Is North related to South?",
+   "rows": "North X1 verified ram GiB 453\nSouth Y2 verified ram GiB 163\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "units",
+   77
+  ],
+  "why": "op=gap",
+  "input": {
+   "id": "Q15",
+   "q": "Determine the numeric gap between North and South.",
+   "rows": "North X1 verified stock units 675\nSouth Y2 verified stock units 752\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "South"
+  ],
+  "why": "op=smaller",
+  "input": {
+   "id": "Q22",
+   "q": "Of North and South, which is lower?",
+   "rows": "North X1 verified ram GiB 823\nSouth Y2 verified ram GiB 88\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "North"
+  ],
+  "why": "op=smaller",
+  "input": {
+   "id": "Q16",
+   "q": "Which of North and South has the lower value?",
+   "rows": "North X1 verified ram GiB 692\nSouth Y2 verified ram GiB 838\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "South"
+  ],
+  "why": "op=smaller",
+  "input": {
+   "id": "Q17",
+   "q": "Between North and South, which has the lesser value?",
+   "rows": "North X1 verified disk MiB 391\nSouth Y2 verified disk MiB 285\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "GiB",
+   182
+  ],
+  "why": "op=gap",
+  "input": {
+   "id": "Q04",
+   "q": "What is the span between North and South?",
+   "rows": "North X1 verified ram GiB 336\nSouth Y2 verified ram GiB 154\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "GiB",
+   159
+  ],
+  "why": "op=gap",
+  "input": {
+   "id": "Q01",
+   "q": "How many units separate North from South?",
+   "rows": "North X1 verified ram GiB 673\nSouth Y2 verified ram GiB 832\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "op=ask",
+  "input": {
+   "id": "Q35",
+   "q": "Should I choose North or South?",
+   "rows": "North X1 verified disk MiB 230\nSouth Y2 verified disk MiB 78\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "MiB",
+   350
+  ],
+  "why": "op=gap",
+  "input": {
+   "id": "Q05",
+   "q": "Determine the separation between North and South.",
+   "rows": "North X1 verified disk MiB 650\nSouth Y2 verified disk MiB 300\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "South"
+  ],
+  "why": "op=smaller",
+  "input": {
+   "id": "Q23",
+   "q": "Between North and South, which shows the lower value?",
+   "rows": "North X1 verified disk MiB 501\nSouth Y2 verified disk MiB 389\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "op=ask",
+  "input": {
+   "id": "Q33",
+   "q": "What is the relationship between North and South?",
+   "rows": "North X1 verified stock units 178\nSouth Y2 verified stock units 421\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "op=ask",
+  "input": {
+   "id": "Q37",
+   "q": "Who is superior, North or South?",
+   "rows": "North X1 verified ram GiB 355\nSouth Y2 verified ram GiB 758\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "North"
+  ],
+  "why": "op=smaller",
+  "input": {
+   "id": "Q26",
+   "q": "Between North and South, which is lower?",
+   "rows": "North X1 verified disk MiB 33\nSouth Y2 verified disk MiB 414\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "op=ask",
+  "input": {
+   "id": "Q41",
+   "q": "What is the signed difference between North and South?",
+   "rows": "North X1 verified disk MiB 660\nSouth Y2 verified disk MiB 637\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "units",
+   207
+  ],
+  "why": "op=gap",
+  "input": {
+   "id": "Q03",
+   "q": "Compute the distance between North and South.",
+   "rows": "North X1 verified stock units 448\nSouth Y2 verified stock units 241\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "op=ask",
+  "input": {
+   "id": "Q36",
+   "q": "What is the outcome of comparing North and South?",
+   "rows": "North X1 verified stock units 694\nSouth Y2 verified stock units 591\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "op=ask",
+  "input": {
+   "id": "Q44",
+   "q": "What is the ratio of North to South?",
+   "rows": "North X1 verified disk MiB 685\nSouth Y2 verified disk MiB 346\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "op=ask",
+  "input": {
+   "id": "Q39",
+   "q": "Is North greater than South?",
+   "rows": "North X1 verified stock units 210\nSouth Y2 verified stock units 792\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "GiB",
+   444
+  ],
+  "why": "op=gap",
+  "input": {
+   "id": "Q10",
+   "q": "What is the gap size between North and South?",
+   "rows": "North X1 verified ram GiB 845\nSouth Y2 verified ram GiB 401\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "South"
+  ],
+  "why": "op=smaller",
+  "input": {
+   "id": "Q18",
+   "q": "Of North and South, which has the lower amount?",
+   "rows": "North X1 verified stock units 182\nSouth Y2 verified stock units 38\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "South"
+  ],
+  "why": "op=smaller",
+  "input": {
+   "id": "Q29",
+   "q": "Between North and South, which has the lower amount?",
+   "rows": "North X1 verified disk MiB 451\nSouth Y2 verified disk MiB 320\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "op=ask",
+  "input": {
+   "id": "Q42",
+   "q": "What is the average of North and South?",
+   "rows": "North X1 verified stock units 129\nSouth Y2 verified stock units 847\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "op=ask",
+  "input": {
+   "id": "Q43",
+   "q": "What is the sum of North and South?",
+   "rows": "North X1 verified ram GiB 217\nSouth Y2 verified ram GiB 625\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "units",
+   54
+  ],
+  "why": "op=gap",
+  "input": {
+   "id": "Q06",
+   "q": "What is the difference in value between North and South?",
+   "rows": "North X1 verified stock units 538\nSouth Y2 verified stock units 592\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "North"
+  ],
+  "why": "op=smaller",
+  "input": {
+   "id": "Q19",
+   "q": "Which of the two, North or South, is lower?",
+   "rows": "North X1 verified ram GiB 21\nSouth Y2 verified ram GiB 57\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "units",
+   113
+  ],
+  "why": "op=gap",
+  "input": {
+   "id": "Q00",
+   "q": "What is the numerical difference between North and South?",
+   "rows": "North X1 verified stock units 294\nSouth Y2 verified stock units 407\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "South"
+  ],
+  "why": "op=smaller",
+  "input": {
+   "id": "Q25",
+   "q": "Of North and South, which has the lesser measured value?",
+   "rows": "North X1 verified ram GiB 623\nSouth Y2 verified ram GiB 564\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "op=ask",
+  "input": {
+   "id": "Q32",
+   "q": "Which is better, North or South?",
+   "rows": "North X1 verified disk MiB 615\nSouth Y2 verified disk MiB 772\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "MiB",
+   1
+  ],
+  "why": "op=gap",
+  "input": {
+   "id": "Q11",
+   "q": "Measure the gap between North and South.",
+   "rows": "North X1 verified disk MiB 312\nSouth Y2 verified disk MiB 311\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "South"
+  ],
+  "why": "op=smaller",
+  "input": {
+   "id": "Q28",
+   "q": "Of North and South, which has the lesser amount?",
+   "rows": "North X1 verified ram GiB 598\nSouth Y2 verified ram GiB 191\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "units",
+   127
+  ],
+  "why": "op=gap",
+  "input": {
+   "id": "Q12",
+   "q": "What is the interval between North and South?",
+   "rows": "North X1 verified stock units 129\nSouth Y2 verified stock units 256\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "ask"
+  ],
+  "why": "op=ask",
+  "input": {
+   "id": "Q40",
+   "q": "Who has more, North or South?",
+   "rows": "North X1 verified ram GiB 502\nSouth Y2 verified ram GiB 748\nNorth X1 draft ram GiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "South"
+  ],
+  "why": "op=smaller",
+  "input": {
+   "id": "Q27",
+   "q": "Which of North versus South has the lower value?",
+   "rows": "North X1 verified stock units 217\nSouth Y2 verified stock units 126\nNorth X1 draft stock units 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "gap",
+   [
+    "X1",
+    "Y2"
+   ],
+   "MiB",
+   182
+  ],
+  "why": "op=gap",
+  "input": {
+   "id": "Q14",
+   "q": "What is the extent of difference between North and South?",
+   "rows": "North X1 verified disk MiB 458\nSouth Y2 verified disk MiB 276\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "North"
+  ],
+  "why": "op=smaller",
+  "input": {
+   "id": "Q20",
+   "q": "Comparing North and South, which has the lower value?",
+   "rows": "North X1 verified disk MiB 2\nSouth Y2 verified disk MiB 219\nNorth X1 draft disk MiB 2000\n"
+  }
+ },
+ {
+  "group": "language",
+  "key": [
+   "answer",
+   "smaller",
+   [
+    "X1",
+    "Y2"
+   ],
+   "name",
+   "South"
+  ],
+  "why": "op=smaller",
+  "input": {
+   "id": "Q24",
+   "q": "Which entity, North or South, has the lower value?",
+   "rows": "North X1 verified stock units 864\nSouth Y2 verified stock units 209\nNorth X1 draft stock units 2000\n"
+  }
+ }
+]
